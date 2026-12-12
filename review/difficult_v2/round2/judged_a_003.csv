@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+b6b6a712:en:look2,wrong,no,Names fishermen associated with the lake.
+b6b6a712:en:look3,wrong,no,Names a touring route around the lake.
+b6b6a712:en:look4,wrong,yes,Names a county.
+b6b6a712:fr:look1,wrong,yes,Names an administrative territory in Quebec.
+d95e15ff:ar:look1,wrong,yes,Names The Force Awakens.
+d95e15ff:ar:look2,wrong,yes,Names a Clone Wars spinoff.
+d95e15ff:ar:look3,wrong,yes,Names The Phantom Menace.
+d95e15ff:ar:look4,wrong,yes,Names Return of the Jedi.
+d95e15ff:de:look1,wrong,yes,Names an animated spinoff.
+d95e15ff:de:look2,wrong,no,Means a Star Wars character or figurine.
+d95e15ff:de:look3,correct,yes,Refers to the franchise in this comparison.
+d95e15ff:de:look4,wrong,no,Names an episode of a German crime series.
+d95e15ff:en:look1,correct,yes,Refers to the franchise in this comparison.
+d95e15ff:en:look2,wrong,yes,Names A New Hope.
+d95e15ff:es:look1,correct,yes,Refers to the franchise in this comparison.
+d95e15ff:es:look2,wrong,no,Names an adult parody.
+d95e15ff:es:look3,wrong,yes,Names Attack of the Clones.
+d95e15ff:es:look4,wrong,yes,Names The Last Jedi.
+d95e15ff:fr:look1,wrong,yes,Names an animated spinoff.
+d95e15ff:fr:look2,correct,yes,Refers to the franchise in this comparison.
+d95e15ff:fr:look3,wrong,no,Names a missile defense initiative.
+d95e15ff:fr:look4,wrong,yes,Names Attack of the Clones.
+d52c5125:en:look1,wrong,yes,Debbie Reynolds was born Mary Frances Reynolds.
+d52c5125:en:look2,wrong,no,Names a hotel associated with Debbie Reynolds.
+d52c5125:en:look3,wrong,yes,Names a different person.
+f37ab089:de:look1,wrong,no,Names a route or street.
+f37ab089:en:look1,wrong,no,Names a leadership position.
+f37ab089:en:look2,wrong,yes,Names the watershed that drains into Lake Superior.
+f37ab089:en:look3,wrong,no,Names a brain structure.
+f37ab089:en:look4,wrong,no,Names a passenger train route.
+f37ab089:es:look1,correct,yes,Italian name for the Great Lake in this comparison.
+f37ab089:fr:look1,wrong,yes,Names a Quebec municipality.
+ef22084b:ar:look1,ambiguous,yes,Used for both the TV adaptation and the novel.
+ef22084b:ar:look2,wrong,yes,Names the Seven Kingdoms game adaptation.
+ef22084b:ar:look3,ambiguous,yes,Could mean a book edition or a game adaptation.
+ef22084b:ar:look4,wrong,yes,Names the whole book series.
+ef22084b:de:look1,wrong,yes,Names a strategy video game adaptation.
+ef22084b:de:look2,wrong,yes,Names the board game adaptation.
+ef22084b:en:look1,wrong,yes,Names a strategy video game adaptation.
+ef22084b:en:look2,correct,no,Norwegian title of the novel rarely used in English.
+ef22084b:es:look1,wrong,yes,Names a strategy video game adaptation.
+ef22084b:fr:look1,wrong,yes,Names a strategy video game adaptation.
+ef22084b:fr:look2,ambiguous,yes,Can mean the series or the first book in French.
+a7657b1b:ar:look1,wrong,yes,Names a mobile game based on the series.
+a7657b1b:de:look1,wrong,yes,Names only the first season.
+a7657b1b:de:look2,wrong,yes,Names only the second season.
+a7657b1b:de:look3,wrong,yes,Names only the third season.
+a7657b1b:de:look4,wrong,yes,Names only the fifth season.
+a7657b1b:en:look1,wrong,yes,Names only the first season.
+a7657b1b:en:look2,wrong,yes,Names only the second season.
+a7657b1b:en:look3,wrong,yes,Names only the third season.
+a7657b1b:en:look4,wrong,yes,Names only the fifth season.
+a7657b1b:es:look1,wrong,yes,Names only the fifth season.
+a7657b1b:es:look2,wrong,yes,Names only the fourth season.
+a7657b1b:es:look3,wrong,yes,Names only the first season.
+a7657b1b:es:look4,wrong,yes,Names only the second season.
+a7657b1b:fr:look1,wrong,yes,Names only the first season.
+a7657b1b:fr:look2,wrong,yes,Names only the second season.
+a7657b1b:fr:look3,wrong,yes,Names only the third season.
+a7657b1b:fr:look4,wrong,yes,Names only the fifth season.

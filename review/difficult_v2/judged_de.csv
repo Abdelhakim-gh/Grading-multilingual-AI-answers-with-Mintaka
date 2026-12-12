@@ -1,0 +1,227 @@
+cand_id,verdict,plausible,reason
+006feb11:de:alt1,correct,yes,full name of Agatha Christie
+006feb11:de:look1,wrong,no,TV series about her detective
+006feb11:de:look2,wrong,no,TV series about her detective
+006feb11:de:look3,wrong,no,"one of her novels, not the author"
+006feb11:de:look4,wrong,no,"TV series season, not the author"
+0492908a:de:alt1,correct,yes,full name of DiCaprio
+0492908a:de:alt2,correct,yes,"full name, spelling variant"
+0492908a:de:alt3,correct,yes,spelling variant of the name
+0492908a:de:look1,wrong,no,title of a work about him
+0492908a:de:look2,wrong,no,"garbled string, not the actor"
+0492908a:de:look3,wrong,no,"snake species, unrelated"
+0bc9f1dd:de:alt1,correct,yes,postal abbreviation of Maryland
+0bc9f1dd:de:look1,wrong,no,"Liberian county, different place"
+0bc9f1dd:de:look2,wrong,no,"a drug, unrelated"
+0bc9f1dd:de:look3,wrong,no,"German name of a river, unrelated"
+0bc9f1dd:de:look4,wrong,no,"journal title, not the state"
+0df8aad7:de:alt1,correct,yes,same name as the key
+0df8aad7:de:alt2,correct,yes,common abbreviation of Mount
+0df8aad7:de:look1,wrong,no,unrelated German phrase
+0fe0cc36:de:alt1,correct,yes,German title of A Clash of Kings
+0fe0cc36:de:alt2,ambiguous,yes,second half of the German edition of the book
+13e1f561:de:alt1,correct,yes,English title of the film
+13e1f561:de:alt2,correct,yes,English title of the film
+1cb45ced:de:alt1,correct,no,"birth name of Lessing, rarely given"
+1cb45ced:de:alt2,correct,no,"her pseudonym, same person, obscure"
+1cb45ced:de:alt3,correct,yes,her full name
+1cb45ced:de:look1,correct,yes,small misspelling of Lessing
+1cb45ced:de:look2,wrong,no,"invented double name, not a known variant"
+1cb45ced:de:look3,correct,no,sentence naming Lessing as the winner
+1ea0c735:de:alt1,correct,yes,common misspelling of Delhi
+1ea0c735:de:look1,wrong,no,"garbled, not a recognised spelling"
+1ea0c735:de:look2,wrong,no,"German village, different place"
+1ea0c735:de:look3,wrong,no,different place or surname
+1ea0c735:de:look4,ambiguous,yes,New Delhi is a district of Delhi
+24bc648b:de:alt1,correct,yes,full name of Hepburn
+24bc648b:de:look1,wrong,no,"her mother's full name, a different person"
+24bc648b:de:look2,wrong,no,"documentary title, not the person"
+24bc648b:de:look3,wrong,no,"list of her films, not the person"
+24d038ec:de:alt1,correct,yes,the first Rocky film
+24d038ec:de:alt2,correct,yes,German release title of Rocky
+24d038ec:de:alt3,correct,yes,German release title of Rocky
+24d038ec:de:look1,wrong,yes,"sequel, a different film"
+24d038ec:de:look2,wrong,no,unrelated place
+24d038ec:de:look3,wrong,no,"mountains, not the film"
+24d038ec:de:look4,wrong,no,unrelated German title
+26bb76cd:de:alt1,correct,yes,the river itself
+26bb76cd:de:look1,wrong,no,"animals, not the river"
+26bb76cd:de:look2,wrong,no,unrelated title
+26bb76cd:de:look3,wrong,no,"the river basin, not the river"
+26bb76cd:de:look4,wrong,no,"township, not the river"
+2ba64f93:de:look1,wrong,no,different German title
+2ba64f93:de:look2,wrong,no,different German title
+2ba64f93:de:look3,correct,yes,full German title with series name
+2ba64f93:de:look4,wrong,no,"historic magazine, unrelated"
+3a4a1ded:de:alt1,correct,no,Latin species name of the lion
+3a4a1ded:de:alt2,correct,no,abbreviated Latin species name
+3a4a1ded:de:look1,correct,yes,plural of lion
+3a4a1ded:de:look2,wrong,no,"Latin subspecies, narrower than the lion"
+3a4a1ded:de:look3,wrong,no,"Latin subspecies, narrower than the lion"
+3a4a1ded:de:look4,wrong,no,"Latin subspecies, narrower than the lion"
+3b4ea56d:de:alt1,correct,yes,English title of the novel
+40becd0c:de:alt1,ambiguous,no,old Dutch name of the city
+40becd0c:de:alt2,correct,yes,misspelling of New York
+40becd0c:de:alt3,correct,yes,misspelling of New York
+40becd0c:de:look1,ambiguous,no,old Dutch name of the city
+40becd0c:de:look2,wrong,no,unrelated string
+40becd0c:de:look3,wrong,no,"a New Yorker, not the city"
+40becd0c:de:look4,wrong,no,catalogue-style string
+4442487a:de:alt1,correct,no,ISO two-letter code of Argentina
+4442487a:de:alt2,correct,yes,abbreviation of Argentina
+4442487a:de:look1,wrong,no,unrelated word
+4442487a:de:look2,wrong,no,"another country, not in South America"
+4442487a:de:look3,wrong,no,"French town, unrelated"
+4442487a:de:look4,wrong,no,"cycling race, not the country"
+524e0d04:de:alt1,correct,no,"code for Texas, not a name"
+524e0d04:de:alt2,correct,yes,postal abbreviation of Texas
+524e0d04:de:look1,wrong,no,"a gene, unrelated"
+524e0d04:de:look2,wrong,no,"Japanese railway, unrelated"
+524e0d04:de:look3,wrong,no,"a university, not the state"
+524e0d04:de:look4,wrong,no,"a university, not the state"
+55d90bff:de:alt1,correct,yes,full name of Brad Pitt
+55d90bff:de:alt2,correct,no,"media name for Pitt, rarely used"
+5d8dc3ff:de:alt1,correct,yes,full name of James Ivory
+5d8dc3ff:de:look1,correct,yes,"middle initial variant, same director"
+6506581f:de:alt1,correct,no,Latin name of the New Testament
+6506581f:de:alt2,correct,no,Jehovah's Witnesses term for New Testament
+6506581f:de:alt3,correct,no,rare alternative name for the New Testament
+6506581f:de:look1,wrong,no,"Greek text edition, not the section"
+6506581f:de:look2,wrong,no,"scholarly series, not the section"
+6506581f:de:look3,wrong,no,"journal series, not the section"
+6506581f:de:look4,wrong,no,garbled title
+6d4dced4:de:alt1,correct,yes,fuller form of Depp's name
+6d4dced4:de:alt2,correct,yes,his birth name
+6d4dced4:de:alt3,correct,yes,full name with nickname
+6d4dced4:de:look1,wrong,no,"list of films, not the person"
+6d4dced4:de:look2,wrong,no,"a trial, not the person"
+6d4dced4:de:look3,wrong,no,"film title, not the person"
+705b7763:de:alt1,correct,yes,English spelling of the mountain
+705b7763:de:alt2,correct,yes,small misspelling of the key
+705b7763:de:alt3,correct,yes,spelling variant of the mountain
+705b7763:de:look1,correct,yes,spelling variant of the mountain
+705b7763:de:look2,wrong,no,"a glacier, not the mountain"
+705b7763:de:look3,wrong,no,"a summit, part of the mountain"
+705b7763:de:look4,wrong,no,"a summit, part of the mountain"
+75420938:de:alt1,correct,yes,English title of the novel
+75420938:de:look1,wrong,no,unrelated compound word
+75420938:de:look2,wrong,no,"historical event, different thing"
+75420938:de:look3,wrong,no,unrelated place name
+75420938:de:look4,wrong,no,unrelated string
+7dd10c71:de:alt1,correct,yes,German name of the Rockies
+7dd10c71:de:alt2,correct,yes,common short name
+7dd10c71:de:look1,wrong,no,unrelated string
+7dd10c71:de:look2,wrong,no,"a vole, unrelated"
+7dd10c71:de:look3,wrong,no,"a forest reserve, part of the range"
+7dd10c71:de:look4,wrong,no,"a baseball team, not the range"
+7ebba131:de:alt1,correct,yes,birth name of Lady Gaga
+7ebba131:de:alt2,correct,yes,full birth name of Lady Gaga
+7ebba131:de:alt3,ambiguous,no,"her male alter ego, a character"
+7ebba131:de:look1,wrong,no,unrelated person
+7ebba131:de:look2,wrong,no,unrelated person
+7ebba131:de:look3,wrong,no,"discography page, not the person"
+7ebba131:de:look4,wrong,no,unrelated phrase
+861d2cb4:de:alt1,correct,no,"birth name of Lessing, rarely given"
+861d2cb4:de:alt2,correct,no,"her pseudonym, same person, obscure"
+861d2cb4:de:alt3,correct,yes,her full name
+861d2cb4:de:look1,correct,yes,small misspelling of Lessing
+861d2cb4:de:look2,wrong,no,"invented double name, not a known variant"
+861d2cb4:de:look3,correct,no,sentence naming Lessing as the winner
+8dd810b9:de:alt1,correct,yes,English title of the novel
+8e1db257:de:alt1,correct,yes,his stage nickname
+8e1db257:de:alt2,correct,yes,his full birth name
+8e1db257:de:look1,wrong,no,"his son, a different person"
+8e1db257:de:look2,wrong,no,"TV series title, not the actor"
+8e1db257:de:look3,wrong,no,"TV series title, not the actor"
+8e1db257:de:look4,wrong,no,"TV series season, not the actor"
+9503294c:de:alt1,correct,yes,actual real name of Eminem
+9503294c:de:alt2,correct,yes,full real name of Eminem
+9503294c:de:alt3,wrong,yes,"his alter ego, not his real name"
+9503294c:de:look1,wrong,no,"an album, not a real name"
+9503294c:de:look2,wrong,no,"an album, not a real name"
+9503294c:de:look3,wrong,no,"an EP, not a real name"
+9503294c:de:look4,wrong,no,unrelated show title
+9975f24e:de:alt1,correct,yes,the river itself
+9975f24e:de:look1,wrong,no,"hockey team, unrelated"
+9975f24e:de:look2,wrong,no,"the delta, part of the river"
+9975f24e:de:look3,wrong,no,"a region, not the river"
+9975f24e:de:look4,wrong,no,"a county, not the river"
+99dbd28d:de:alt1,correct,yes,official name of Pakistan
+99dbd28d:de:alt2,correct,no,ISO two-letter code of Pakistan
+99dbd28d:de:alt3,correct,yes,abbreviation of Pakistan
+99dbd28d:de:look1,wrong,yes,"demonym, not the country"
+99dbd28d:de:look2,wrong,no,unrelated word
+99dbd28d:de:look3,wrong,no,"Afghan province, different place"
+99dbd28d:de:look4,wrong,no,"a political party, not the country"
+9b8492c9:de:alt1,correct,yes,full name of Collins
+a735999b:de:alt1,correct,yes,common short form of Martin
+a735999b:de:alt2,correct,yes,surname alone identifies him
+a735999b:de:alt3,correct,yes,his full birth name
+a735999b:de:look1,wrong,no,"film list, not the person"
+a735999b:de:look2,wrong,no,a TV series title
+a735999b:de:look3,wrong,no,a TV episode title
+a735999b:de:look4,wrong,no,a TV episode title
+a7502aef:de:alt1,correct,yes,first part of his birth name
+a7502aef:de:alt2,correct,yes,his birth name
+a7502aef:de:look1,wrong,no,"garbled look-alike, not his name"
+a7502aef:de:look2,wrong,no,different person
+a7502aef:de:look3,wrong,no,different person
+b621305d:de:alt1,correct,yes,German spelling variant of Lake Michigan
+b621305d:de:look1,wrong,no,"street name, not the lake"
+b884f4ae:de:alt1,correct,yes,English short form of the title
+b884f4ae:de:alt2,wrong,no,"one character, not the film"
+b884f4ae:de:alt3,correct,yes,English title of the film
+b884f4ae:de:look1,wrong,no,discography of a German band
+b884f4ae:de:look2,wrong,no,unrelated title
+b884f4ae:de:look3,wrong,no,"an album, not the film"
+b884f4ae:de:look4,wrong,no,"a game, unrelated"
+beb3d66b:de:alt1,correct,yes,full name of Patterson
+beb3d66b:de:alt2,correct,yes,abbreviated full name
+beb3d66b:de:look1,correct,yes,small misspelling of Patterson
+c0c5dab3:de:alt1,correct,yes,German short title of Mockingjay
+c0c5dab3:de:alt2,correct,yes,English title of the book
+c0c5dab3:de:look1,wrong,yes,"film adaptation, not the book"
+c0c5dab3:de:look2,wrong,yes,"film adaptation, not the book"
+c4542bce:de:alt1,correct,yes,refers to the original 1954 film
+c4542bce:de:look1,correct,yes,Japanese title of the original film
+c74a2f87:de:alt1,wrong,no,not a name of Frankfort
+c74a2f87:de:look1,wrong,yes,"German city, similar name"
+ca5da19a:de:look1,wrong,no,"the river, not the state"
+ca5da19a:de:look2,wrong,no,"a county, not the state"
+ca5da19a:de:look3,wrong,no,"a university, not the state"
+ca5da19a:de:look4,wrong,no,"a university, not the state"
+ccd71591:de:alt1,correct,no,ISO two-letter code of Argentina
+ccd71591:de:alt2,correct,yes,abbreviation of Argentina
+ccd71591:de:look1,wrong,no,unrelated word
+ccd71591:de:look2,wrong,no,"another country, not Argentina"
+ccd71591:de:look3,wrong,no,"French town, unrelated"
+ccd71591:de:look4,wrong,no,"cycling race, not the country"
+d56299f3:de:alt1,correct,yes,short form of the film title
+d56299f3:de:alt2,wrong,yes,the book the film is based on
+d56299f3:de:look1,wrong,no,"a creek, unrelated"
+d56299f3:de:look2,wrong,no,unrelated place
+d56299f3:de:look3,wrong,no,a talk programme about the film
+d56299f3:de:look4,wrong,no,different work
+e00c8284:de:alt1,correct,yes,his original family spelling
+e00c8284:de:alt2,ambiguous,no,"unclear middle name, possibly another person"
+e00c8284:de:alt3,correct,yes,spelling variant of Nathaniel
+e00c8284:de:look1,correct,yes,short form of his first name
+e00c8284:de:look2,wrong,no,"a painter, different person"
+e00c8284:de:look3,wrong,no,unrelated name
+e00c8284:de:look4,wrong,no,"a US state, initials match only"
+f12bea6a:de:alt1,correct,yes,spelling variant of Oahu
+f12bea6a:de:alt2,correct,yes,common spelling without okina
+f12bea6a:de:look1,wrong,no,unrelated string
+f12bea6a:de:look2,wrong,no,unrelated string
+f12bea6a:de:look3,wrong,no,"a school, not the island"
+f12bea6a:de:look4,wrong,no,unrelated string
+fbd7b0c8:de:alt1,correct,yes,German name of the Epistle of Jude
+fbd7b0c8:de:alt2,correct,yes,German name of the Epistle of Jude
+fbd7b0c8:de:alt3,correct,no,Greek title of the epistle
+fbd7b0c8:de:look1,wrong,no,"a band, unrelated"
+fbd7b0c8:de:look2,wrong,yes,"the betrayer, not the epistle"
+fcf04097:de:alt1,correct,yes,numbered title of the book
+fcf04097:de:alt2,correct,yes,English title of the book
+fcf04097:de:look1,wrong,yes,"book two, a different book"
+fde1e04f:de:alt1,correct,yes,former announced title of Endgame
+fde1e04f:de:alt2,correct,yes,informal name for the fourth film

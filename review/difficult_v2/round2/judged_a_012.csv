@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+b44df782:en:look3,wrong,no,Tabletop strategy game based on the Tolkien adaptations
+b44df782:es:look1,wrong,no,Title explicitly names a Lord of the Rings strategy game
+b44df782:fr:look1,wrong,no,Title explicitly names a Lord of the Rings battle game
+0d3ac714:en:look1,wrong,yes,Similar geographical name for a stream in Kazakhstan
+0d3ac714:en:look2,wrong,yes,Glacier associated with the mountain is a separate geographical feature
+5620e140:ar:look1,wrong,no,Explicitly names the soundtrack for the film adaptation
+5620e140:ar:look2,correct,yes,Arabic transliteration of the English book title
+5620e140:de:look1,wrong,yes,Anniversary reunion special with a Harry Potter title
+5620e140:fr:look1,wrong,no,Series initials leave the specific book unidentified
+5620e140:fr:look2,wrong,no,Code gives no recognizable title for the requested book
+5620e140:fr:look3,wrong,no,Catalogue style string gives no recognizable book title
+5620e140:fr:look4,wrong,yes,Names the third Harry Potter novel
+1ff38950:de:look1,wrong,yes,Stage name of the Roots guitarist
+1ff38950:de:look2,wrong,yes,Names a different person with the same given name
+1ff38950:en:look1,wrong,no,Names an award dedicated to the actor
+1ff38950:en:look2,wrong,yes,Names the Roots guitarist
+1ff38950:en:look3,wrong,no,Names a theatre dedicated to the actor
+1ff38950:en:look4,wrong,yes,Names a different Kirk with a different surname
+1ff38950:es:look1,wrong,yes,Names the Roots guitarist
+1ff38950:es:look2,wrong,yes,Names a different Kirk with a different surname
+1ff38950:es:look3,wrong,yes,Names a different person with the same given name
+1ff38950:es:look4,wrong,yes,Names a reggae musician with the same given name
+1ff38950:fr:look1,wrong,yes,Names the Roots guitarist
+1ff38950:fr:look2,wrong,yes,Names a different Kirk with a different surname
+1ff38950:fr:look3,wrong,yes,Names a different person with the same given name
+1ff38950:fr:look4,wrong,no,Names the actor's filmography
+bb1f99e2:ar:look1,wrong,yes,Brazil's capital is a different city from Rio de Janeiro
+bb1f99e2:ar:look2,wrong,no,Plural demonym referring to Brazilian people
+bb1f99e2:ar:look3,wrong,no,Names a historical regime while the Arabic question asks for a city
+bb1f99e2:ar:look4,wrong,no,Names a historical regime while the Arabic question asks for a city
+bb1f99e2:de:look1,wrong,yes,Names Brazil's capital city
+bb1f99e2:de:look2,wrong,no,Names a football club
+bb1f99e2:de:look3,wrong,yes,Names the former empire that predates the statue
+bb1f99e2:de:look4,wrong,no,Names an unrelated European city
+bb1f99e2:en:look1,wrong,yes,Names Brazil's capital city
+bb1f99e2:en:look2,wrong,no,Names an unrelated Romanian city
+bb1f99e2:en:look3,wrong,no,Scientific genus name outside the question's subject
+bb1f99e2:en:look4,wrong,no,Scientific genus name outside the question's subject
+bb1f99e2:es:look1,wrong,yes,Names Brazil's capital city
+bb1f99e2:es:look2,wrong,no,Names an unrelated Belgian city
+bb1f99e2:es:look3,wrong,no,Names an unrelated Slovak city
+bb1f99e2:es:look4,wrong,no,Names an unrelated Czech city
+bb1f99e2:fr:look1,correct,yes,Former official name of Brazil
+bb1f99e2:fr:look2,wrong,yes,Plural demonym meaning Brazilian people
+bb1f99e2:fr:look3,wrong,no,Names an unrelated French commune
+bb1f99e2:fr:look4,correct,yes,Historical spelling of Brazil in a country question
+e993d5ec:ar:look1,wrong,yes,Names the fourth novel in the series
+e993d5ec:ar:look2,wrong,yes,Names the first novel in the series
+e993d5ec:ar:look3,wrong,yes,Names the first film adapting the final novel
+e993d5ec:ar:look4,wrong,yes,Names the second film adapting the final novel
+e993d5ec:de:look1,wrong,no,Explicitly names the Harry Potter video games
+e993d5ec:de:look2,wrong,yes,Describes the fictional world depicted in the novels
+e993d5ec:de:look3,wrong,yes,Names the first novel in the series
+e993d5ec:de:look4,wrong,no,Names an Indian state unrelated to either series
+e993d5ec:en:look1,wrong,yes,Names the second novel in the series
+e993d5ec:en:look2,wrong,yes,Names the first novel in the series
+e993d5ec:en:look3,wrong,no,Names an Indian state unrelated to either series
+e993d5ec:en:look4,wrong,no,Names a unit of power unrelated to either series
+e993d5ec:es:look1,wrong,yes,Names the first novel in the series
+e993d5ec:es:look2,wrong,no,Names an Indian state unrelated to either series

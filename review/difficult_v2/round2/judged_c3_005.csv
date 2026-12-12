@@ -1,0 +1,49 @@
+cand_id,verdict,plausible,reason
+b7057db6:fr:look1,wrong,no,Names a list of Clooney's films.
+b7057db6:fr:look2,wrong,no,Names a German politician outside the comparison.
+bab60554:ar:look1,wrong,no,Names a sports club.
+bab60554:ar:look2,wrong,no,Unrelated name with no resemblance to either actor.
+bab60554:ar:look3,wrong,no,Unrelated surname with no resemblance to either actor.
+bab60554:ar:look4,wrong,no,Unrelated name with no resemblance to either actor.
+bab60554:de:look1,wrong,yes,Names a different filmmaker with a similar name.
+bab60554:de:look2,wrong,no,Names a list of Freeman's films.
+bab60554:de:look3,wrong,no,Names a television series presented by Freeman.
+bab60554:de:look4,wrong,no,Names a documentary series presented by Freeman.
+bab60554:en:look1,wrong,yes,Names a different filmmaker with a similar name.
+bab60554:en:look2,wrong,no,Names a list of Freeman's films.
+bab60554:en:look3,wrong,no,Names a documentary about Freeman.
+bab60554:en:look4,wrong,no,Names a documentary series presented by Freeman.
+bab60554:es:look1,wrong,yes,Names a different filmmaker with a similar name.
+bab60554:es:look2,wrong,no,Names a list of Freeman's films.
+bab60554:es:look3,wrong,no,Names a maple cultivar.
+bab60554:es:look4,wrong,no,Names a documentary series presented by Freeman.
+bab60554:fr:look1,wrong,yes,Names a different filmmaker with a similar name.
+bab60554:fr:look2,wrong,no,Names a list of Freeman's films.
+bab60554:fr:look3,wrong,no,Names a maple cultivar.
+bab60554:fr:look4,wrong,no,Names a science documentary series.
+e915c0bd:ar:look1,correct,yes,Arabic spelling variant naming the original film.
+e915c0bd:ar:look2,wrong,yes,Names the fourth film in the series.
+e915c0bd:ar:look3,wrong,yes,Names the second film in the series.
+e915c0bd:ar:look4,wrong,yes,Names the third film in the series.
+e915c0bd:de:look1,wrong,yes,Names the second film in the series.
+e915c0bd:de:look2,wrong,yes,Names the fourth film in the series.
+e915c0bd:de:look3,wrong,no,Unrelated name outside the Die Hard series.
+e915c0bd:de:look4,wrong,no,Names a game whose title refers to a trilogy.
+e915c0bd:en:look1,wrong,no,Names an arcade game.
+e915c0bd:en:look2,wrong,no,Names a game whose title refers to a trilogy.
+e915c0bd:en:look3,wrong,yes,Names a game with a subtitle resembling a film title.
+e915c0bd:en:look4,wrong,no,Names a sequel to the trilogy video game.
+e915c0bd:es:look1,wrong,yes,Names the second film in the series.
+e915c0bd:es:look2,wrong,no,Names a game whose title refers to a trilogy.
+e915c0bd:es:look3,wrong,yes,Names a game with a subtitle resembling a film title.
+e915c0bd:es:look4,wrong,yes,Names the fifth film in the series.
+e915c0bd:fr:look1,wrong,yes,Names a game with a subtitle resembling a film title.
+e915c0bd:fr:look2,wrong,no,Names a game whose title refers to a trilogy.
+e915c0bd:fr:look3,wrong,no,Names a sequel to the trilogy video game.
+e915c0bd:fr:look4,wrong,yes,Names the fourth film in the series.
+f15a5a62:ar:look1,wrong,yes,Names the third Jurassic Park film.
+f15a5a62:ar:look2,wrong,yes,Names a game with a subtitle resembling a film title.
+f15a5a62:de:look1,wrong,yes,Names Crichton's source novel under its German title.
+f15a5a62:es:look1,wrong,yes,Names the third Jurassic Park film.
+f15a5a62:es:look2,wrong,yes,Names a later film in the same franchise.
+f15a5a62:es:look3,wrong,no,Explicitly names a video game.

@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+75fc7534:es:look1,wrong,yes,Senior identifies the actor's father.
+75fc7534:es:look2,wrong,yes,The shared surname belongs to a different person.
+75fc7534:es:look3,wrong,no,This names a reggae duo.
+75fc7534:es:look4,wrong,no,This names a football club.
+75fc7534:fr:look1,wrong,yes,Senior identifies the actor's father.
+75fc7534:fr:look2,wrong,no,A list of film credits identifies a body of work.
+75fc7534:fr:look3,wrong,no,This refers to a list of recordings.
+75fc7534:fr:look4,wrong,no,This names a reggae duo.
+2023362f:ar:look1,wrong,yes,This selects Brazil's Northeast Region.
+2023362f:ar:look2,wrong,no,The country qualifier identifies a region in Cameroon.
+2023362f:de:look1,wrong,no,Spanish adjective with no established Brazilian region name here.
+2023362f:de:look2,correct,yes,Short form for the northern option.
+2023362f:de:look3,correct,yes,English rendering of the northern option.
+2023362f:de:look4,wrong,no,This specifies northern Uganda.
+2023362f:en:look1,correct,yes,The Portuguese name with an English regional descriptor.
+2023362f:en:look2,correct,yes,Short form for the northern option.
+2023362f:en:look3,wrong,no,The country qualifier places the region in Jordan.
+2023362f:en:look4,wrong,no,This names a league.
+2023362f:es:look1,wrong,no,This specifies a region in Uganda.
+2023362f:es:look2,wrong,no,This specifies a region in Manitoba.
+2023362f:es:look3,correct,yes,This directly selects the northern option.
+2023362f:es:look4,wrong,yes,This adds a western qualifier and names a different region.
+2023362f:fr:look1,wrong,yes,This selects Brazil's Northeast Region.
+2023362f:fr:look2,wrong,yes,Portuguese name for Brazil's Northeast Region.
+2023362f:fr:look3,correct,yes,Short form for the northern option.
+2023362f:fr:look4,wrong,no,This names a geographic region outside Brazil.
+0a26774e:de:look1,wrong,yes,This names the first film adaptation.
+0a26774e:de:look2,wrong,yes,This names the second film adaptation.
+0a26774e:en:look1,wrong,yes,This names the first film adaptation.
+0a26774e:en:look2,wrong,yes,This names the second film adaptation.
+0a26774e:es:look1,wrong,yes,This names the second film adaptation.
+0a26774e:es:look2,wrong,yes,This names the first film adaptation.
+0a26774e:fr:look1,wrong,yes,This names the first film adaptation.
+0a26774e:fr:look2,wrong,yes,This names the second film adaptation.
+0a26774e:fr:look3,wrong,no,Unrelated novel by John Wyndham.
+ccfda890:de:look1,wrong,yes,Video game from the same franchise.
+ccfda890:de:look2,wrong,yes,German title of the Tim Powers novel.
+ccfda890:en:look1,wrong,yes,Video game from the same franchise.
+ccfda890:es:look1,wrong,yes,Video game from the same franchise.
+ccfda890:es:look2,wrong,yes,Spanish title of the Tim Powers novel.
+ccfda890:fr:look1,wrong,yes,Video game from the same franchise.
+ccfda890:fr:look2,wrong,yes,French title of the Tim Powers novel.
+169af776:de:look1,wrong,yes,German title of the animated adaptation.
+169af776:de:look2,wrong,yes,This specifies a stage adaptation in dialect.
+169af776:de:look3,wrong,no,This refers to the practice of raising animals.
+169af776:en:look1,wrong,no,This refers to the practice of raising animals.
+169af776:en:look2,wrong,yes,Manor Farm is the setting within Orwell's book.
+169af776:en:look3,wrong,no,The added Botha reference identifies a different work.
+169af776:en:look4,wrong,no,This names a separate discussion of genetic discrimination.
+169af776:es:look1,wrong,no,This refers to the practice of raising livestock.
+169af776:fr:look1,ambiguous,yes,Can mean Orwell's novella or the similarly titled video game.
+278cae5c:de:look1,correct,yes,Original English title of the same film.
+278cae5c:de:look2,correct,yes,Same German film title with different punctuation.
+278cae5c:en:look1,correct,yes,Same film title with different punctuation.
+278cae5c:en:look2,wrong,no,This is a headline about the film's box office debut.
+b9c1239f:de:look1,wrong,no,This names a Himalayan yew.
+b9c1239f:de:look2,wrong,no,This names a Himalayan cedar.
+b9c1239f:de:look3,wrong,no,This names a Himalayan fir.
+b9c1239f:de:look4,wrong,no,This names a Himalayan spruce.
+b9c1239f:en:look1,correct,yes,A small spelling error preserves the intended range.

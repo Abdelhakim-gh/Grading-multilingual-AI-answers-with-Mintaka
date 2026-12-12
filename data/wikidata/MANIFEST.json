@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-11-22T15:19:05.587278+00:00",
+  "endpoint": "https://www.wikidata.org/w/api.php",
+  "languages": [
+    "en",
+    "fr",
+    "ar",
+    "de",
+    "es"
+  ],
+  "counts": {
+    "split": "both",
+    "limit": null,
+    "questions": 1291,
+    "answer_ids": 899,
+    "requests": 3098,
+    "cache_hits": 10803,
+    "failed_attempts": 10,
+    "failures": 0,
+    "searches": 13394,
+    "lookalike_ids": 23926,
+    "missing_answers": 0,
+    "missing_lookalikes": 0
+  },
+  "inputs": {
+    "<REPO>\\data\\frozen\\eligible_dev.jsonl": "5a19ea7ed2b8a84cc67a753ef147ea759a8ffea77f58df5bceeb60c757af32c5",
+    "<REPO>\\data\\frozen\\eligible_test.jsonl": "acd7c5f0f47a481794044510222b4d565265a14697effc3da87b7b200835fb2b"
+  },
+  "outputs": {
+    "<REPO>\\data\\wikidata\\entities.jsonl": "ba6541353f53207cb16d5fc98352ffceda505f3098708ba9d02dddd3b670e7e8",
+    "<REPO>\\data\\wikidata\\search.jsonl": "87257e6b908074a3d4c187f1f1cafbb6dfa3b96ad1b049abe6a4fbe6a5ce2f69"
+  }
+}

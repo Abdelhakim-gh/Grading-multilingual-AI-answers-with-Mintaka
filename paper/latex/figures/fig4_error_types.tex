@@ -1,0 +1,25 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\definecolor{s1}{HTML}{2A78D6}\definecolor{s2}{HTML}{EB6834}\definecolor{s3}{HTML}{1BAF7A}\definecolor{s4}{HTML}{EDA100}
+\definecolor{ink}{HTML}{2B2B28}\definecolor{muted}{HTML}{8A897F}\definecolor{grid}{HTML}{E4E3DD}
+\pgfplotsset{every axis/.append style={axis line style={muted}, tick style={muted}, tick label style={font=\small, text=ink},
+  label style={font=\small, text=ink}, major grid style={grid}, legend style={font=\small, draw=none, fill=none}}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=11.5cm, height=6.2cm, xbar, bar width=9pt, xmin=0, xmax=52, ytick={0,...,5}, ylabel={Error type},
+  yticklabels={{Hedge (two answers)},{Look-alike name},{Related entry},{Invented name},{Doubtful key},{Other entry of the same kind}}, xmajorgrids,
+  xlabel={Wrong answers accepted by at least one model marker (held-out questions, $n=99$)},
+  enlarge y limits=0.1]
+\addplot[fill=s1, draw=none] coordinates {(4,0) (5,1) (10,2) (16,3) (20,4) (44,5)};
+\node[anchor=west, font=\small, text=ink] at (axis cs:4.8,0) {4};
+\node[anchor=west, font=\small, text=ink] at (axis cs:5.8,1) {5};
+\node[anchor=west, font=\small, text=ink] at (axis cs:10.8,2) {10};
+\node[anchor=west, font=\small, text=ink] at (axis cs:16.8,3) {16};
+\node[anchor=west, font=\small, text=ink] at (axis cs:20.8,4) {20};
+\node[anchor=west, font=\small, text=ink] at (axis cs:44.8,5) {44};
+\end{axis}
+\end{tikzpicture}
+\end{document}

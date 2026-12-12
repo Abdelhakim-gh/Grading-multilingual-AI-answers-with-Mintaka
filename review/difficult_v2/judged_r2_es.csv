@@ -1,0 +1,261 @@
+cand_id,verdict,plausible,reason
+0368e873:es:look1,correct,yes,Tony Stark's full given name and surname
+0368e873:es:look2,correct,yes,Identifiable as Anthony Stark despite spelling and initial errors
+0368e873:es:look3,wrong,yes,Names an alternate comics version of Iron Man
+0368e873:es:look4,wrong,no,Title of an unrelated Edgar Allan Poe story
+054a6ac1:es:look1,correct,yes,Full name of Daniel Radcliffe
+054a6ac1:es:look2,wrong,no,Physician unrelated to the Harry Potter series
+054a6ac1:es:look3,wrong,no,The actor's filmography
+054a6ac1:es:look4,wrong,no,Biographical title about the actor
+05adc3d4:es:look1,wrong,yes,Mary Boleyn's sister Anne
+05adc3d4:es:look2,wrong,yes,Mary Boleyn's daughter
+06ac9d7e:es:look1,correct,yes,Minor misspelling of Arya Stark
+06e90b1b:es:look1,wrong,no,Names a county.
+06e90b1b:es:look2,wrong,no,Names the University of Mississippi.
+06e90b1b:es:look3,wrong,no,Names Mississippi State University.
+06e90b1b:es:look4,wrong,no,Names Mississippi Valley State University.
+07cc7c15:es:look1,wrong,yes,Name used by the actor's son
+07cc7c15:es:look2,wrong,no,Depp's list of screen credits
+07cc7c15:es:look3,wrong,no,Names a lawsuit
+082ed764:es:look1,wrong,yes,Separate Captain America film featuring Avengers
+0a26774e:es:look1,wrong,yes,This names the second film adaptation.
+0a26774e:es:look2,wrong,yes,This names the first film adaptation.
+169af776:es:look1,wrong,no,This refers to the practice of raising livestock.
+1ff38950:es:look1,wrong,yes,Names the Roots guitarist
+1ff38950:es:look2,wrong,yes,Names a different Kirk with a different surname
+1ff38950:es:look3,wrong,yes,Names a different person with the same given name
+1ff38950:es:look4,wrong,yes,Names a reggae musician with the same given name
+2023362f:es:look1,wrong,no,This specifies a region in Uganda.
+2023362f:es:look2,wrong,no,This specifies a region in Manitoba.
+2023362f:es:look3,correct,yes,This directly selects the northern option.
+2023362f:es:look4,wrong,yes,This adds a western qualifier and names a different region.
+2225f784:es:look1,wrong,no,Seattle baseball team
+2225f784:es:look2,wrong,no,Seattle football team
+2225f784:es:look3,wrong,no,Seattle soccer team
+2225f784:es:look4,wrong,no,Seattle basketball team
+234bfa40:es:look1,wrong,yes,Reverses the words of the film title.
+2cc1a1f6:es:look1,wrong,no,Names a television broadcaster
+2cc1a1f6:es:look2,wrong,no,Names a university in Tokyo
+2cc1a1f6:es:look3,wrong,no,Names Tokyo's stock exchange
+2cc1a1f6:es:look4,wrong,no,Names a German band
+2d65c2ef:es:look1,wrong,no,Names the film's musical score
+2d65c2ef:es:look2,wrong,no,Names the film's soundtrack album
+2ec551ed:es:look1,wrong,yes,Names a subsidiary summit of Lhotse
+2ec551ed:es:look2,wrong,yes,Names the middle summit of Lhotse
+2ec551ed:es:look3,wrong,no,Names a person
+2edd3bca:es:look1,wrong,yes,Danny Brown is a different named person
+2edd3bca:es:look2,wrong,yes,Names a different Daniel Brown
+2f724f11:es:look1,wrong,yes,Names the first sequel
+2f724f11:es:look2,wrong,yes,Names the second sequel
+2f724f11:es:look3,wrong,yes,Names the entire film trilogy
+303ebc86:es:look1,wrong,no,Names the surrounding conservation area.
+35025fea:es:look1,wrong,yes,Confusable title with a different noun.
+35025fea:es:look2,wrong,no,Newspaper title unrelated to the novel.
+35025fea:es:look3,wrong,no,Horticulture reference work unrelated to the novel.
+362de701:es:look1,wrong,no,Means canal or channel
+362de701:es:look2,wrong,no,Names a language or demonym
+362de701:es:look3,wrong,no,Names the Kannada language or its speakers
+362de701:es:look4,wrong,no,Means house
+395de9c1:es:look1,wrong,no,Generic description of a fictional character
+395de9c1:es:look2,wrong,no,Describes a timeline of the series
+395de9c1:es:look3,wrong,no,Names a reference appendix about the characters
+395de9c1:es:look4,wrong,no,Names a wiki about the franchise
+399a0e89:es:look1,wrong,yes,Names a game designer who adopted Kenobi's surname.
+399a0e89:es:look2,wrong,no,"Names Benin, a country."
+399a0e89:es:look3,wrong,no,Refers to Bengali language or identity.
+399a0e89:es:look4,wrong,no,Names the soundtrack of the Obi-Wan Kenobi series.
+3a0a9ef4:es:look1,wrong,yes,Names the audio graphic novel adaptation.
+3a0a9ef4:es:look2,wrong,no,Names a Brazilian soap opera unrelated to James Bond.
+3c19a6a5:es:look1,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:es:look2,wrong,yes,English title of Episode VIII.
+3c19a6a5:es:look3,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:es:look4,wrong,yes,Spanish title of Episode VIII.
+3fec5e60:es:look1,wrong,no,A list of the actor's film credits
+4055dbdc:es:look1,wrong,no,Refers to Affleck's list of films.
+405b7f13:es:look1,wrong,no,Names a collection of the author's manuscripts and notes.
+42c55b4e:es:look1,wrong,no,Spanish demonym for someone from Egypt
+42c55b4e:es:look2,wrong,no,Means an Egyptologist
+42c55b4e:es:look3,wrong,no,Names the study of ancient Egypt
+42c55b4e:es:look4,wrong,yes,Names the historical Khedivate of Egypt
+430bff30:es:look1,wrong,yes,Hillman is a different surname
+430bff30:es:look2,wrong,yes,Joe Hill Louis was a blues musician
+430bff30:es:look3,wrong,no,Reads as the title of a work
+4c8888da:es:look1,wrong,yes,Names a trumpeter with a similar name.
+4c8888da:es:look2,wrong,no,Names a list of the actor's screen credits.
+4c8888da:es:look3,wrong,yes,Names a DJ with a similar stage name.
+4c8888da:es:look4,wrong,no,Names an Australian rugby player.
+4caf1d97:es:look1,wrong,yes,"Names a different person, an art historian."
+4d3a7c68:es:look1,wrong,yes,County within the state
+4d3a7c68:es:look2,wrong,yes,One island within the state
+4d3a7c68:es:look3,wrong,yes,Name of a legendary Hawaiian navigator and a canoe
+4d3a7c68:es:look4,wrong,yes,Historical Hawaiian kingdom
+4ff2bfb7:es:look1,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:es:look2,wrong,yes,Names the film The Desolation of Smaug.
+4ff2bfb7:es:look3,wrong,no,Names an unrelated Gilmore Girls episode.
+4ff2bfb7:es:look4,wrong,yes,Names the film The Battle of the Five Armies.
+507af740:es:look1,wrong,no,Names a jazz album.
+507af740:es:look2,wrong,no,Names Detroit's American football team.
+507af740:es:look3,wrong,yes,Names a motorsport complex in Aragon.
+507af740:es:look4,wrong,no,Names a basketball team.
+56ef7c69:es:look1,wrong,no,Name of a Quebec political party
+56ef7c69:es:look2,wrong,no,Initialism with no standard meaning as Quebec
+56ef7c69:es:look3,wrong,no,City in the Philippines
+56ef7c69:es:look4,wrong,no,Single letter shown in two cases
+5990982f:es:look1,correct,yes,Hyphenated spelling of Saint Paul in this context.
+5990982f:es:look2,wrong,yes,Names the similarly named Brazilian city.
+5990982f:es:look3,wrong,no,Names a school with a similar name.
+5990982f:es:look4,wrong,yes,Names St. Paul's Bay in Malta.
+68989bc4:es:look1,correct,yes,Original English title of the same book
+6b5e1f02:es:look1,wrong,no,Spanish title of a television series set in Alaska
+6b5e1f02:es:look2,wrong,no,Numbered asteroid name
+6b5e1f02:es:look3,wrong,yes,Japanese prefecture that could be guessed as a regional answer
+6b5e1f02:es:look4,wrong,no,Stage name of a drag performer
+6b8156db:es:look1,wrong,no,A former colonial currency
+6b8156db:es:look2,wrong,no,A military campaign
+6b8156db:es:look3,wrong,yes,Country covering the eastern part of the island
+6b8156db:es:look4,wrong,no,The Indigenous people of the island
+6f0a4de4:es:look1,wrong,yes,Names Johnny Depp's son.
+6f0a4de4:es:look2,wrong,no,Names the actor's filmography.
+6f0a4de4:es:look3,wrong,no,Names a court case involving the actor.
+70f73011:es:look1,wrong,yes,Names a senior United States Navy position.
+70f73011:es:look2,wrong,yes,Spanish rendering of a general military rank.
+70f73011:es:look3,wrong,yes,Spanish rendering of the military rank.
+70f73011:es:look4,wrong,yes,Names a real Coast Guard master chief.
+72d1e6dd:es:look1,wrong,yes,Original English title of the second film.
+72d1e6dd:es:look2,wrong,yes,Original English title of the third film.
+72d1e6dd:es:look3,correct,yes,Spanish film title with the article omitted.
+72d1e6dd:es:look4,wrong,yes,Names the whole trilogy.
+75fc7534:es:look1,wrong,yes,Senior identifies the actor's father.
+75fc7534:es:look2,wrong,yes,The shared surname belongs to a different person.
+75fc7534:es:look3,wrong,no,This names a reggae duo.
+75fc7534:es:look4,wrong,no,This names a football club.
+76b5b8aa:es:alt1,correct,yes,Tom Cruise's full birth name
+76b5b8aa:es:look1,wrong,yes,Names the actor's father.
+76b5b8aa:es:look2,wrong,no,Names a song about the actor.
+76b5b8aa:es:look3,wrong,no,Refers to a list of the actor's film credits.
+76b5b8aa:es:look4,wrong,no,Names a film starring the actor.
+795c7599:es:look1,wrong,no,Names a literary autobiography.
+7db58b99:es:look1,wrong,no,Adjective or language name.
+7db58b99:es:look2,ambiguous,no,Dated wording could identify Russia or a report about it.
+7db58b99:es:look3,wrong,no,Russian rugby organization.
+7db58b99:es:look4,wrong,no,Russian tennis organization.
+84d83120:es:look1,ambiguous,yes,Could be an improvised rendering of the title Amanecer.
+86ca992c:es:look1,correct,yes,Minor spelling variant of Heinlein's pen name Simon York
+86ca992c:es:look2,wrong,no,Names an award bearing Heinlein's name
+86ca992c:es:look3,wrong,yes,Names a Welsh estate owner
+86ca992c:es:look4,wrong,no,Names another person with an English territorial qualifier
+89b57ea5:es:look1,correct,yes,Joking name used for Brad Pitt
+89b57ea5:es:look2,wrong,no,Refers to the actor's list of films
+89b57ea5:es:look3,wrong,no,Refers to Brad Pitt's cousin
+89b57ea5:es:look4,wrong,no,Names a Spanish footballer
+8ce82235:es:look1,ambiguous,yes,Matches the actor's name except for the conflicting middle initial
+8ce82235:es:look2,correct,yes,Dan is a familiar short form of Daniel
+8ce82235:es:look3,wrong,yes,The full name identifies a different person
+8ce82235:es:look4,wrong,no,Unrelated person with the same first name
+946893d5:es:look1,ambiguous,yes,Could mean Scholastic or the academic publishing services company.
+946893d5:es:look2,wrong,yes,Names a reference database on scholastic philosophy.
+946893d5:es:look3,wrong,no,Spanish term for scholastic philosophy.
+946893d5:es:look4,wrong,no,Names an unrelated person.
+98931fad:es:look1,wrong,no,Numbered label fails to name the city itself
+98931fad:es:look2,wrong,no,Numbered label fails to name the city itself
+98931fad:es:look3,wrong,no,Name of Istanbul's Ataturk airport
+98931fad:es:look4,wrong,yes,Province containing the city
+9fe7e72a:es:look1,wrong,yes,The actress's mother and namesake
+9fe7e72a:es:look2,wrong,no,A list of the actress's film credits
+9fe7e72a:es:look3,wrong,no,Title of a documentary about the actress
+a60bcc70:es:look1,wrong,yes,A similarly named art historian is a different person.
+a7657b1b:es:look1,wrong,yes,Names only the fifth season.
+a7657b1b:es:look2,wrong,yes,Names only the fourth season.
+a7657b1b:es:look3,wrong,yes,Names only the first season.
+a7657b1b:es:look4,wrong,yes,Names only the second season.
+ab083e49:es:look1,wrong,no,Names a tomato
+ab083e49:es:look2,wrong,no,Scientific genus name
+ab083e49:es:look3,wrong,yes,Names a Nepalese administrative region
+ab083e49:es:look4,wrong,no,Scientific species name
+ac27c3b8:es:look1,correct,yes,Spanish form of the city's Big Apple nickname.
+ac27c3b8:es:look2,wrong,no,Names the New York Stock Exchange.
+ac27c3b8:es:look3,ambiguous,yes,Could be phonetic New York or the Ukrainian town.
+ac27c3b8:es:look4,wrong,no,Names a university in the city.
+af735686:es:look1,correct,yes,The river's Spanish name with the final s omitted
+af735686:es:look2,wrong,yes,Names the broader Amazon region
+af735686:es:look3,wrong,no,Names an airport
+b0332ca2:es:look1,wrong,no,Spanish word for gold.
+b0332ca2:es:look2,wrong,no,Names Orion.
+b0332ca2:es:look3,wrong,no,Names the University of Oregon.
+b0332ca2:es:look4,wrong,no,Names Oregon State University.
+b44df782:es:look1,wrong,no,Title explicitly names a Lord of the Rings strategy game
+b5a20432:es:look1,wrong,no,Automobile manufacturer.
+b64acbd4:es:look1,wrong,no,Names a combat sports club
+b64acbd4:es:look2,wrong,yes,A separate book analyzing the film
+b64acbd4:es:look3,wrong,no,Unrelated Simpsons episode
+b67659f6:es:look1,wrong,yes,A separate title with a similar opening
+b67659f6:es:look2,wrong,yes,Different work with a similar Spanish title
+b67659f6:es:look3,wrong,yes,Similar English wording gives a different title
+b9c1239f:es:look1,wrong,yes,Single peak within the Himalayas.
+bb1f99e2:es:look1,wrong,yes,Names Brazil's capital city
+bb1f99e2:es:look2,wrong,no,Names an unrelated Belgian city
+bb1f99e2:es:look3,wrong,no,Names an unrelated Slovak city
+bb1f99e2:es:look4,wrong,no,Names an unrelated Czech city
+bcb4e4d7:es:look1,wrong,yes,Subtitle identifies a related video game
+bccea539:es:look1,wrong,no,Title of a film about Twain
+bccea539:es:look2,wrong,yes,Names Mark Twain's wife
+bccea539:es:look3,wrong,no,Rose cultivar named for Twain
+bccea539:es:look4,wrong,no,Picnic shelter at a park named for Twain
+bfe59e33:es:look1,wrong,no,Names an architecture firm unrelated to the film.
+bfe59e33:es:look2,wrong,yes,Names the city where the film is set.
+c2afeaa4:es:look1,correct,yes,Spanish rendering of California's nickname
+c2afeaa4:es:look2,wrong,no,Spanish word for calcium
+c2afeaa4:es:look3,wrong,no,Names the United States Capitol building
+c2afeaa4:es:look4,wrong,yes,Names California's state government
+c999b363:es:look1,wrong,no,Japanese television broadcaster
+c999b363:es:look2,wrong,no,University in Tokyo
+c999b363:es:look3,wrong,no,Stock exchange in Tokyo
+c999b363:es:look4,wrong,no,German rock band
+ccfda890:es:look1,wrong,yes,Video game from the same franchise.
+ccfda890:es:look2,wrong,yes,Spanish title of the Tim Powers novel.
+d454d46a:es:look1,wrong,yes,Names a county within the state
+d454d46a:es:look2,wrong,yes,Names one island within the state
+d454d46a:es:look3,wrong,yes,Names a legendary Hawaiian navigator
+d454d46a:es:look4,wrong,yes,Names the former independent kingdom
+d69279ca:es:look1,wrong,yes,Adds a different surname to the actor’s professional name.
+d8c4cbef:es:look1,wrong,yes,Spanish adjective or demonym for France
+d8c4cbef:es:look2,wrong,yes,Spanish name for francium resembles Francia
+d8c4cbef:es:look3,wrong,yes,Given name easily mistyped for Francia
+d8c4cbef:es:look4,wrong,no,French given name
+d95e15ff:es:alt1,correct,yes,Spanish name for the saga used in the question
+d95e15ff:es:look1,correct,yes,Refers to the franchise in this comparison.
+d95e15ff:es:look2,wrong,no,Names an adult parody.
+d95e15ff:es:look3,wrong,yes,Names Attack of the Clones.
+d95e15ff:es:look4,wrong,yes,Names The Last Jedi.
+d9f6fe84:es:look1,wrong,yes,The final vowel forms a surname or adjective derived from Damavand.
+d9f6fe84:es:look2,wrong,yes,Names the county that shares the mountain's name.
+dc57d98a:es:look1,wrong,yes,A novel by Lorenzo Silva
+dc57d98a:es:look2,wrong,yes,A manga series with a similar title
+e164dd0c:es:look1,correct,yes,Sanskrit name for India
+e164dd0c:es:look2,wrong,yes,Spanish demonym for a person from India
+e164dd0c:es:look3,wrong,yes,Names a US state with a similar spelling
+e164dd0c:es:look4,wrong,yes,Names a South Asian river
+e2319a2c:es:look1,wrong,no,Soundtrack recording with the novella's title
+e974a203:es:look1,wrong,yes,Marcia B. Hall is a different author
+e993d5ec:es:look1,wrong,yes,Names the first novel in the series
+e993d5ec:es:look2,wrong,no,Names an Indian state unrelated to either series
+e993d5ec:es:look3,wrong,no,Unit of power unrelated to either book series.
+e993d5ec:es:look4,wrong,no,Footballer unrelated to either book series.
+ec497230:es:look1,wrong,no,Name of a mollusk or ancient garment
+ec497230:es:look2,ambiguous,yes,Could be a misspelling of Quito or Iquitos
+ec497230:es:look3,wrong,yes,Indigenous people associated with Quito
+ec497230:es:look4,wrong,no,Name of a cup competition
+ee549ecc:es:alt1,correct,yes,Same name with a curly apostrophe
+ee549ecc:es:alt2,correct,yes,Playwright's name with his middle initial
+ee549ecc:es:alt3,correct,yes,Playwright's full name including his middle name
+ee549ecc:es:look1,wrong,yes,Names the playwright's son.
+ee549ecc:es:look2,ambiguous,yes,Could be an Irish rendering of the playwright's name or a namesake.
+ee549ecc:es:look3,wrong,no,Names a theater honoring the playwright.
+ee549ecc:es:look4,wrong,no,Names an award.
+ef22084b:es:alt1,correct,yes,Original English title of the novel
+ef22084b:es:look1,wrong,yes,Names a strategy video game adaptation.
+f37ab089:es:look1,correct,yes,Italian name for the Great Lake in this comparison.
+f845bb2e:es:look1,wrong,yes,Brazil's capital city
+f845bb2e:es:look2,wrong,no,Capital city of Belgium
+f845bb2e:es:look3,wrong,no,Capital city of Slovakia
+f845bb2e:es:look4,wrong,no,City in Czechia

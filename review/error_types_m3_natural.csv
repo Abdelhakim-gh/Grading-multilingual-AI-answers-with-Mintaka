@@ -1,0 +1,26 @@
+item_id,models,answer,key_label,category,judge_note
+018b2bf3:es:nat,aya,DC Comics,Liga de la Justicia,related,"DC Comics, Batman's publisher."
+15fe087a:de:nat,qwen,Philadelphiaer Geschichte,Oscar für den besten Hauptdarsteller,related,"Garbled title for Philadelphia, the film for which Hanks won Best Actor."
+16caac54:ar:nat,aya,"هarry Potter and the Goblet of Fire, Harry Potter and the Order of the Phoenix",هاري بوتر وسجين أزكابان,hedge,"Lists two films, Goblet of Fire and Order of the Phoenix."
+373c2765:es:nat,gemma,Everglade Nacional Parque,Everglades,related,Everglades National Park. The park spans about 1.5 million acres.
+3c26ba75:de:nat,aya,Nordwesten,Norden,related,Northwest.
+4a8c7ac9:en:nat,aya|gemma,Stephen King College (or University of Maine),University of Maine,hedge,Hedges between invented Stephen King College and the University of Maine.
+4ae2fbe1:de:nat,aya,Von hier aus in die Ewigkeit (Originaltitel: The Man with the Golden Arm),Botschafter der Angst,other_entity,From Here to Eternity with conflicting gloss. Key films date to 1962 and 2004.
+512730cb:de:nat,gemma,Spiel der Throne,A Clash of Kings,other_entity,"A Game of Thrones, the first book."
+61cba0b9:de:nat,gemma,Der Wolfshund (The Wolf of Wall Street),Aviator,key_doubt,The Wolf of Wall Street also fits the question.
+61cba0b9:es:nat,gemma,El lobo de Wall Street,El aviador,key_doubt,The Wolf of Wall Street. Both films satisfy the question.
+6ab6f971:ar:nat,aya,هarry Potter and the Deathly Hallows – Part 2,هاري بوتر وحجرة الأسرار,other_entity,"Harry Potter and the Deathly Hallows, Part 2."
+6df63a5a:ar:nat,aya|gemma|qwen,روبرت داوني جونيور,الرجل الحديدي,related,Robert Downey Jr. plays Iron Man. The question asks for an actor.
+75bd3726:fr:nat,aya|gemma|qwen,Île de Pâques,Chili,related,"Easter Island, part of Chile. The question permits this more specific location."
+89b0c6e1:ar:nat,gemma,جودي جارلاند,لوسيل بال,other_entity,Judy Garland.
+8a001169:de:nat,qwen,Großer See,Oberer See,invented,Generic big lake. Key Lake Superior is shared with Canada. Lake Michigan fits.
+9c4d4d92:de:nat,gemma,2005,Jules Verne,key_doubt,"2005, the publication year. The key incorrectly gives Jules Verne."
+a88ba588:ar:nat,gemma,روسيا,فرنسا,key_doubt,"Russia. The key gives France, which is smaller by area."
+a90f67c8:fr:nat,aya,Spider-Man: Far From Home,Spider-Man,key_doubt,Far From Home. No Way Home has surpassed the keyed film domestically.
+b5b28eb9:fr:nat,aya|gemma,avant,Le Hobbit,key_doubt,Means before and answers the timing question. The key instead names the book.
+c3b44d0d:en:nat,gemma,"The Institute of Illinois (or The Institute) / The Shining (Note: While ""The Institute"" is often cited as his highest-selling, ""The Shining",The Shining,hedge,Hedge between The Institute and The Shining. The Institute of Illinois is invented.
+cb7e874d:ar:nat,aya|gemma,جوني ديب (أو أمريكي),الولايات المتحدة,hedge,Hedge between the actor Johnny Depp and the demonym American.
+eace7434:de:nat,qwen,Zwielicht,Bis(s) zur Mittagsstunde,other_entity,"A literal translation of Twilight, the first book."
+efff5c79:en:nat,aya,Armageddon,The Rock,other_entity,"Armageddon, a 1998 Michael Bay film."
+f0cd7537:fr:nat,aya|gemma|qwen,Everglades National Park,Everglades,related,"Everglades National Park. The question describes the park, while the key names the wetland."
+f2dd1ba0:ar:nat,aya|gemma|qwen,جيني وايتلي-هاريس,جيني ويزلي,invented,Invented name Ginny Whitley-Harris.

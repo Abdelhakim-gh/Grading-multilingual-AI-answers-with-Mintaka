@@ -1,0 +1,51 @@
+cand_id,verdict,plausible,reason
+24d038ec:de:look3,wrong,no,Names a mountain range in a question about a film.
+55d90bff:ar:alt1,correct,yes,Arabic spelling variant of Brad Pitt.
+6d4dced4:en:look2,wrong,no,Names a corporation in a question about two actors.
+8dd810b9:fr:alt2,correct,yes,Title of an early French serialization of the novel.
+9975f24e:en:alt2,correct,yes,Common short name for the river in this context.
+ca5da19a:ar:look3,wrong,no,Names a college football team in a question about states.
+4442487a:de:look2,wrong,yes,"Names Armenia, a country outside South America."
+6506581f:en:alt3,correct,yes,Alternate name for this division of the Christian Bible.
+b884f4ae:en:look4,wrong,yes,Names a different Fantastic Four film.
+006feb11:en:look2,wrong,no,Names an adaptation in a question about the author.
+c4542bce:ar:look2,wrong,yes,Names a separate Godzilla film.
+7ebba131:fr:alt2,correct,yes,Lady Gaga's birth name.
+861d2cb4:en:alt1,correct,yes,Doris Lessing's birth name.
+c0c5dab3:ar:alt1,correct,yes,Names Mockingjay and identifies it as a novel.
+99dbd28d:fr:look2,wrong,yes,French demonym for a person from Pakistan.
+9975f24e:fr:alt2,correct,yes,English name of the Mississippi River.
+0df8aad7:es:alt1,correct,yes,English name of the same mountain.
+fbd7b0c8:de:look1,wrong,no,Names a heavy metal band.
+7dd10c71:en:look4,wrong,no,Names a highway in a question about mountain ranges.
+13e1f561:fr:alt2,correct,yes,French film title with the article omitted.
+fde1e04f:fr:alt2,correct,yes,Informal name for the fourth Avengers film.
+26bb76cd:de:look1,wrong,no,Names a hockey team in a question about rivers.
+0df8aad7:ar:alt1,correct,yes,Arabic spelling variant of Mount Rushmore.
+705b7763:es:alt2,correct,yes,Spelling variant of Kanchenjunga.
+4442487a:de:look3,wrong,yes,Names a French city with a similar name.
+fde1e04f:ar:alt2,correct,yes,Identifies the fourth Avengers film by its series number.
+4442487a:ar:alt2,correct,yes,Names the Argentine Republic in Arabic.
+e00c8284:fr:look2,wrong,no,Names a school in a question about an author.
+8dd810b9:es:alt1,correct,yes,Spanish rendering of the novel's original working title.
+a735999b:en:look4,wrong,no,Names a film in a question about the director.
+c0c5dab3:fr:look2,wrong,yes,Names the second part of the film adaptation.
+75420938:en:look1,wrong,no,Names a park in a question about a novel.
+55d90bff:en:alt2,correct,yes,The added surname still leaves Brad Pitt clearly identifiable.
+524e0d04:ar:look1,wrong,yes,Names a city within Texas.
+524e0d04:en:alt3,correct,yes,Full name of the state of Texas.
+3a4a1ded:de:alt1,correct,no,Scientific name for the lion.
+9503294c:fr:look1,wrong,no,Names an album in a question about a rapper's name.
+2ba64f93:ar:alt1,correct,yes,Alternate Arabic title for The Fellowship of the Ring.
+7ebba131:ar:alt2,correct,yes,Arabic spelling variant of Lady Gaga.
+f12bea6a:es:look3,wrong,no,Names a school in a question about islands.
+55d90bff:es:alt3,correct,yes,Brad Pitt's full birth name.
+006feb11:de:look4,wrong,no,Catalogue label for a television season.
+a7502aef:de:alt2,correct,yes,Another name for the actor Vin Diesel.
+705b7763:de:alt1,correct,yes,Alternate spelling of the same mountain name.
+0bc9f1dd:es:look4,wrong,no,Abbreviation for a drug unrelated to United States geography.
+40becd0c:es:look3,ambiguous,yes,Phonetic New York spelling also names a Ukrainian town.
+3b4ea56d:de:alt1,correct,yes,English title of the same novel with different capitalization.
+ccd71591:es:look2,correct,yes,Recognizable misspelling of Argentina in this geography question.
+ccd71591:de:look4,wrong,no,Names a cycling race in a question about countries.
+ca5da19a:es:alt3,correct,yes,Spanish phrase naming the state of Delaware.

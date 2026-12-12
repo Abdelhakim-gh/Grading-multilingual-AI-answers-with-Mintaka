@@ -1,0 +1,67 @@
+{
+  "seed": 20261119,
+  "rules": "rules_v1",
+  "median_sitelink_count": 74.0,
+  "inputs": {
+    "<REPO>\\code\\config\\main.yaml": "370da450b24ca50ac43de9ef4c8e5ce45de7caa7004d758a5d2a9af4f37da0a2",
+    "<REPO>\\data\\frozen\\eligible_test.jsonl": "acd7c5f0f47a481794044510222b4d565265a14697effc3da87b7b200835fb2b",
+    "<REPO>\\data\\frozen\\eligible_dev.jsonl": "5a19ea7ed2b8a84cc67a753ef147ea759a8ffea77f58df5bceeb60c757af32c5",
+    "<REPO>\\data\\wikidata\\entities.jsonl": "d315bdae35fde9bce461562774406d8f654ce8d946540cf8af0ba3c850f33a3e",
+    "<REPO>\\data\\wikidata\\MANIFEST.json": "f4f2214d350c37c2e77b7f0824a1f1cabea9dfe397293cbe6682bd23dab8816e"
+  },
+  "outputs": {
+    "<REPO>\\data\\frozen\\test_sample.csv": "071a7ed45824ce390059957199986e58febeee381497b1194690af95ec6df8c1",
+    "<REPO>\\data\\frozen\\dev_splits.csv": "e39e9582fabb5ab080120f4f2c05d85f4c563ca71cd1552991edc19a5a89dc5b",
+    "<REPO>\\results\\s3_shared_name_table.csv": "09b73bdad15e3eb3607c4bd10e5bb46e258e0bfe1ee84c2b4f157fa7b8b4a36a"
+  },
+  "counts": {
+    "tests": 500,
+    "dev": 63,
+    "part": {
+      "A": 300,
+      "B": 200
+    },
+    "topic": {
+      "films": 166,
+      "books": 167,
+      "geography": 167
+    },
+    "writer": {
+      "aya": 165,
+      "qwen": 165,
+      "gemma": 170
+    },
+    "flag": {
+      "shared_name": 454,
+      "low_fame": 215,
+      "name_varies": 301,
+      "ar_multi": 258
+    },
+    "shared": 200,
+    "dev_split": {
+      "prompt_examples": 3,
+      "trial": 30,
+      "difficult": 30
+    }
+  },
+  "part_a_fill": {
+    "books": {
+      "quota": 100,
+      "available": 122,
+      "initial": 100,
+      "added": 0
+    },
+    "geography": {
+      "quota": 100,
+      "available": 229,
+      "initial": 100,
+      "added": 0
+    },
+    "films": {
+      "quota": 100,
+      "available": 188,
+      "initial": 100,
+      "added": 0
+    }
+  }
+}

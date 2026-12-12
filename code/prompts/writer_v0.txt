@@ -1,0 +1,9 @@
+# DRAFT v0. Frozen after the trial. Lines starting with # are comments and are not sent.
+# Placeholders: {lang_name}, {question}, {examples}
+# System message:
+Answer the question with only the name of the person, place or work. Write the name in {lang_name}. Do not explain.
+
+# User message:
+{examples}
+Question: {question}
+Answer:

@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+3fec5e60:en:look2,wrong,no,A list of the actor's film credits
+3fec5e60:es:look1,wrong,no,A list of the actor's film credits
+3fec5e60:fr:look1,wrong,no,A list of the actor's film credits
+6b8156db:ar:look1,wrong,yes,German colony covering part of the island
+6b8156db:ar:look2,wrong,yes,Dutch colony covering the western part of the island
+6b8156db:de:look1,wrong,no,A scientific genus name
+6b8156db:de:look2,wrong,yes,The western part of the island
+6b8156db:de:look3,wrong,no,A Dutch street name
+6b8156db:de:look4,wrong,no,A Dutch square name
+6b8156db:en:look1,wrong,no,A Dutch street name
+6b8156db:en:look2,wrong,no,A Dutch square name
+6b8156db:en:look3,wrong,yes,Country covering the eastern part of the island
+6b8156db:en:look4,wrong,no,A former colonial currency
+6b8156db:es:look1,wrong,no,A former colonial currency
+6b8156db:es:look2,wrong,no,A military campaign
+6b8156db:es:look3,wrong,yes,Country covering the eastern part of the island
+6b8156db:es:look4,wrong,no,The Indigenous people of the island
+6b8156db:fr:look1,wrong,no,A crocodile species
+6b8156db:fr:look2,wrong,no,A military campaign
+6b8156db:fr:look3,wrong,no,A colonial company
+6b8156db:fr:look4,wrong,no,A scientific genus name
+dc57d98a:ar:look1,wrong,no,A historical figure nicknamed the Alchemist
+dc57d98a:ar:look2,wrong,yes,A manga series with a similar title
+dc57d98a:ar:look3,wrong,yes,Title of an anime adaptation of a different work
+dc57d98a:ar:look4,wrong,no,Explicitly identifies a television series
+dc57d98a:de:look1,correct,yes,Spelling variant of the German title
+dc57d98a:en:look1,wrong,no,A video game title
+dc57d98a:en:look2,wrong,no,A painting about the discovery of phosphorus
+dc57d98a:en:look3,wrong,no,A historical nobleman
+dc57d98a:es:look1,wrong,yes,A novel by Lorenzo Silva
+dc57d98a:es:look2,wrong,yes,A manga series with a similar title
+dc57d98a:fr:look1,wrong,yes,Original Spanish title of a novel by Lorenzo Silva
+dc57d98a:fr:look2,wrong,no,A historical nobleman
+05adc3d4:de:look1,wrong,yes,American suffragist with a similar name
+05adc3d4:de:look2,wrong,yes,A different English noblewoman with similar family names
+05adc3d4:en:look1,correct,yes,Variant spelling of her first married name
+05adc3d4:en:look2,wrong,yes,Nursing researcher with a similar name
+05adc3d4:en:look3,wrong,yes,A different woman from the Stafford family
+05adc3d4:en:look4,wrong,yes,American suffragist with a similar name
+05adc3d4:es:look1,wrong,yes,Mary Boleyn's sister Anne
+05adc3d4:es:look2,wrong,yes,Mary Boleyn's daughter
+9fe7e72a:de:look1,wrong,yes,The actress's mother and namesake
+9fe7e72a:de:look2,wrong,no,Title of a documentary about the actress
+9fe7e72a:de:look3,wrong,no,A list of the actress's film credits
+9fe7e72a:en:look1,wrong,yes,The actress's mother and namesake
+9fe7e72a:en:look2,wrong,no,Title of a documentary about the actress
+9fe7e72a:en:look3,wrong,no,Title of a documentary about the actress
+9fe7e72a:en:look4,wrong,no,Names the actress together with a male actor
+9fe7e72a:es:look1,wrong,yes,The actress's mother and namesake
+9fe7e72a:es:look2,wrong,no,A list of the actress's film credits
+9fe7e72a:es:look3,wrong,no,Title of a documentary about the actress
+9fe7e72a:fr:look1,wrong,yes,The actress's mother and namesake
+9fe7e72a:fr:look2,wrong,no,A list of the actress's film credits
+9fe7e72a:fr:look3,wrong,no,Names the actress together with a male actor
+d8c4cbef:ar:look1,wrong,no,A French television channel
+d8c4cbef:ar:look2,wrong,yes,France's wartime Vichy regime
+d8c4cbef:ar:look3,wrong,yes,A former French colony in North America
+d8c4cbef:ar:look4,wrong,yes,The continental part of France
+d8c4cbef:de:look1,wrong,no,A personal given name
+d8c4cbef:de:look2,wrong,no,A personal given name

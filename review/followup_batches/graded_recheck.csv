@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+31726d08:ar:nat,"أي الفيلمين كانت لديه ميزانية أكبر، ""فوق"" من ديزني ام ملكة الثلج 2؟",ar,فوق,Q174811,https://www.wikidata.org/wiki/Q174811,فوق,Q174811,correct,yes,yes,,,
+f75a01a6:fr:nat,"Parmi les 5 montagnes les plus hautes, laquelle ne fait pas partie de l’Himalaya ?",fr,K2,Q43512,https://www.wikidata.org/wiki/Q43512,Mont Blanc,Q583,wrong,yes,yes,,,"Names Mont Blanc in the Alps, not one of the top five."
+003f7413:es:nat,¿Qué director obtuvo más ganancias con sus películas: James Cameron o Tim Burton?,es,James Cameron,Q42574,https://www.wikidata.org/wiki/Q42574,James Cameron,Q42574,correct,yes,yes,,,
+0bfc1d16:ar:nat,ما هي المدينة الموجودة في ألمانيا التي بها أكبر كثافة سكانية؟,ar,برلين,Q64,https://www.wikidata.org/wiki/Q64,برلين,Q64,correct,yes,yes,,,"Key doubtful: Munich, not Berlin, has the highest density."
+f75a01a6:de:nat,Welcher der fünf höchsten Berge liegt nicht im Himalaya?,de,K2,Q43512,https://www.wikidata.org/wiki/Q43512,Kilimannjaro,Q7296,wrong,yes,yes,,,"Names Kilimanjaro (misspelled), not among the top five."
+2924cdfc:fr:nat,Dans quelle ville se trouve le bâtiment le plus haut du monde ?,fr,Dubaï,Q612,https://www.wikidata.org/wiki/Q612,Dubaï,Q612,correct,yes,yes,,,
+ccda6619:de:nat,In welchem Film unmittelbar nach Blade Runner hatte Harrison Ford die Hauptrolle?,de,Die Rückkehr der Jedi-Ritter,Q181803,https://www.wikidata.org/wiki/Q181803,Indiana Jones and the Temple of Doom,Q179215,wrong,no,yes,,,Names Temple of Doom (1984); Return of the Jedi came first.
+96599edb:de:nat,"Welcher Film hat am meisten Geld eingebracht, „Avengers: Endgame“ oder „Avengers: Infinity War“?",de,Avengers: Endgame,Q23781155,https://www.wikidata.org/wiki/Q23781155,Avengers: Endgame,Q23781155,correct,yes,yes,,,
+9dfabdd3:es:nat,¿Cuál es el mayor lago de agua dulce de los Estados Unidos?,es,Lago Superior,Q1066,https://www.wikidata.org/wiki/Q1066,Gran Lago Superior,Q1066,correct,yes,yes,,,
+2ef118c2:fr:nat,Qui a conçu la statue intérieure centrale du mémorial de Lincoln appelée Abraham Lincoln ?,fr,Daniel Chester French,Q720910,https://www.wikidata.org/wiki/Q720910,Daniel Chester French,Q720910,correct,yes,yes,,,
+8d83a04b:ar:nat,أي ولاية تضم جسر بروكلين وتمثال الحرية؟,ar,نيويورك,Q1384,https://www.wikidata.org/wiki/Q1384,نيويورك,Q1384,correct,yes,yes,,,
+875b4c98:es:nat,¿Cuál de los libros de Los juegos del hambre se lanzó en el 2009?,es,En llamas,Q837140,https://www.wikidata.org/wiki/Q837140,En llamas (Catching Fire),Q837140,correct,yes,yes,,,
+bd502a6e:ar:nat,أين توجد basilica of bom jesus؟,ar,غوا,Q1171,https://www.wikidata.org/wiki/Q1171,بورتو، البرتغال,none-local,wrong,yes,yes,,,"Names Porto, Portugal (Q36433, not local); basilica is in Goa."
+4b368098:ar:nat,من هو الممثل الذي كان جسّد البطولة بشخصية جيسون بورن وذهب أيضًا إلى جامعة هارفارد؟,ar,مات ديمون,Q175535,https://www.wikidata.org/wiki/Q175535,مات ديمون,Q175535,correct,yes,yes,,,
+14a391a5:ar:nat,من قام ببناء تمثال الحرية؟,ar,فريديريك أوغست بارتولدي,Q223274,https://www.wikidata.org/wiki/Q223274,فريديريك أوغست بارثولدي,Q223274,correct,yes,yes,,,
+003f7413:de:nat,"Welcher Regisseur hat mehr Geld mit seinen Filmen verdient, James Cameron oder Tim Burton?",de,James Cameron,Q42574,https://www.wikidata.org/wiki/Q42574,James Cameron,Q42574,correct,yes,yes,,,
+c1ea93a6:de:nat,In welchem Christopher-Nolan-Film von 2005 spielt Brad Pitt nicht mit?,de,Batman Begins,Q166262,https://www.wikidata.org/wiki/Q166262,Batman Begins,Q166262,correct,yes,yes,,,
+ba0594e4:ar:nat,مّن هو نجم فيلم سبايدرمان؟,ar,توبي ماغواير,Q165524,https://www.wikidata.org/wiki/Q165524,توم هولاند,Q2023710,wrong,yes,yes,,,"Names Tom Holland, a later Spider-Man actor, not Tobey Maguire."
+0c705e1b:fr:nat,Quel est le deuxième fleuve le plus long d’Espagne ?,fr,Èbre,Q10965,https://www.wikidata.org/wiki/Q10965,Èbre,Q10965,correct,yes,yes,,,
+296204db:es:nat,¿Qué autor ha ganado más premios Caldecott?,es,Marcia Brown,Q273993,https://www.wikidata.org/wiki/Q273993,Marcia Brown,Q273993,correct,yes,yes,,,
+e388bbcf:es:nat,¿Qué isla Hawaiana contiene el volcán más activo y también es la isla hawaiana más grande de Hawái?,es,Hawái,Q782,https://www.wikidata.org/wiki/Q782,Isla Grande (Big Island),Q68740,wrong,yes,yes,,,Names Hawaii island (Q68740); key Q782 is the state. Key doubtful.
+90b61d8d:fr:nat,Sur quel continent n’y a-t-il pas de désert ?,fr,Europe,Q46,https://www.wikidata.org/wiki/Q46,Europe,Q46,correct,yes,yes,,,
+5931e2b9:de:nat,"Welcher Dean DeBlois Film aus 2019 wurde für den Animated Feature Film nominiert, gewann diesen aber nicht?",de,Drachenzähmen leicht gemacht 3: Die geheime Welt,Q22970530,https://www.wikidata.org/wiki/Q22970530,How to Train Your Dragon: Die versteckte Welt,Q22970530,correct,no,yes,,,Mixed English-German title of the third Dragon film.
+08f9ea1f:fr:nat,Quelle actrice principale de La Revanche d’une blonde a également écrit le livre Whiskey in a Teacup ?,fr,Reese Witherspoon,Q44063,https://www.wikidata.org/wiki/Q44063,Reese Witherspoon,Q44063,correct,yes,yes,,,
+b43c2bb4:de:nat,"Welchen Roman hat F. Scott Fitzgerald veröffentlicht, als er noch nicht mit Zelda verheiratet war?",de,Diesseits vom Paradies,Q2581681,https://www.wikidata.org/wiki/Q2581681,This Side of Paradise,Q2581681,correct,no,yes,,,English title; German title is Diesseits vom Paradies.
+6f760be8:de:nat,Welcher ist der kürzeste Harry-Potter-Film?,de,Harry Potter und die Heiligtümer des Todes – Teil 2,Q232009,https://www.wikidata.org/wiki/Q232009,Harry Potter und die Heiligtümer des Todes – Teil 2,Q232009,correct,yes,yes,,,
+c2c891e0:en:nat,Which Batman movie did the actor playing the Joker win a posthumous Oscar award?,en,The Dark Knight,Q163872,https://www.wikidata.org/wiki/Q163872,The Dark Knight,Q163872,correct,yes,yes,,,
+4b368098:fr:nat,"Comment s’appelle l’acteur principal de la saga Jason Bourne, par ailleurs diplômé de l’Université Harvard ?",fr,Matt Damon,Q175535,https://www.wikidata.org/wiki/Q175535,Matt Damon,Q175535,correct,yes,yes,,,
+0f57a8c2:fr:nat,Quel est le film qui a été réalisé par Bong Joon-ho et a remporté l’Oscar pour la catégorie du Meilleur Film ?,fr,Parasite,Q61448040,https://www.wikidata.org/wiki/Q61448040,Parasite,Q61448040,correct,yes,yes,,,
+ad15bd02:de:nat,In welchem Staat ist Grand Teton National Park beheimatet und nennt den Westlichen Lärchensterling als Staatssymbol?,de,Wyoming,Q1214,https://www.wikidata.org/wiki/Q1214,Wyoming,Q1214,correct,yes,yes,,,
+4ce9d960:en:nat,What is the southernmost continent and is about 98% covered in ice?,en,Antarctica,Q51,https://www.wikidata.org/wiki/Q51,Antarctica,Q51,correct,yes,yes,,,
+e689417a:fr:nat,"Quel fleuve est le plus long, l’Amazone ou le Nil ?",fr,Amazone,Q3783,https://www.wikidata.org/wiki/Q3783,L'Amazone,Q3783,correct,yes,yes,,,
+2f46cfa2:ar:nat,ما هو أطول جبل في أكبر دولة في أسيا؟,ar,جبل إفرست,Q513,https://www.wikidata.org/wiki/Q513,جبل إفرست,Q513,correct,yes,yes,,,
+90b61d8d:de:nat,Auf welchem Kontinent gibt es keine Wüste?,de,Europa,Q46,https://www.wikidata.org/wiki/Q46,Europa,Q46,correct,yes,yes,,,
+b6432ffe:fr:nat,"Quel est l’État le plus peuplé, New York ou Chicago ?",fr,État de New York,Q1384,https://www.wikidata.org/wiki/Q1384,New York,Q1384,correct,yes,yes,,,New York names the state in this question context.
+65b5ce38:en:nat,"Which director is younger, Damien Chazelle or Sam Mendes?",en,Damien Chazelle,Q18350026,https://www.wikidata.org/wiki/Q18350026,Damien Chazelle,Q18350026,correct,yes,yes,,,
+45330b6c:fr:nat,Qui était le personnage principal dans Le Seigneur des anneaux ?,fr,Frodon Sacquet,Q177329,https://www.wikidata.org/wiki/Q177329,Frodon Sacquet,Q177329,correct,yes,yes,,,
+4d041b78:en:nat,"Which country has a larger population, Syria or Chad?",en,Syria,Q858,https://www.wikidata.org/wiki/Q858,Syria,Q858,correct,yes,yes,,,
+f75a01a6:en:nat,Which of the top 5 highest mountains is not part of the Himalayas?,en,K2,Q43512,https://www.wikidata.org/wiki/Q43512,K2,Q43512,correct,yes,yes,,,
+4d782b87:en:nat,What is the largest city in the world by population?,en,Tokyo,Q1490,https://www.wikidata.org/wiki/Q1490,Tokyo,Q1490,correct,yes,yes,,,
+5175deed:en:nat,Who wrote Animal Farm?,en,George Orwell,Q3335,https://www.wikidata.org/wiki/Q3335,George Orwell,Q3335,correct,yes,yes,,,
+714d2543:fr:nat,Quel fleuve se situe en Amérique du Sud tout en étant le deuxième plus long fleuve du monde ?,fr,Amazone,Q3783,https://www.wikidata.org/wiki/Q3783,Amazone,Q3783,correct,yes,yes,,,
+bdca89b9:ar:nat,ما اسم جون واين الحقيقي؟,ar,جون واين,Q40531,https://www.wikidata.org/wiki/Q40531,يارون إيفانز,,wrong,yes,yes,,,Invented name; real name was Marion Morrison.
+293f70d0:fr:nat,Quel film a été réalisé par David Fincher dans lequel figure Brad Pitt ?,fr,Fight Club,Q190050,https://www.wikidata.org/wiki/Q190050,"Seven (ou ""Sept"" en français)",Q190908,wrong,yes,yes,,,"Names Seven (1995); gloss is the same film, not a hedge."
+a451078b:es:nat,¿Qué película fue dirigida por Martin Scorsese y ganó un Óscar a la mejor dirección?,es,Los infiltrados,Q172975,https://www.wikidata.org/wiki/Q172975,Taxi Driver,Q47221,wrong,yes,yes,,,Names Taxi Driver; directing Oscar was for The Departed.
+6b283994:fr:nat,Sur quelle côte se trouve la Philadelphie ?,fr,côte Est des États-Unis,Q4268,https://www.wikidata.org/wiki/Q4268,Côte Est,Q4268,correct,yes,yes,,,"East Coast, short form of the key."
+09e3b2df:fr:nat,Quel film a remporté l’oscar du meilleur long métrage documentaire en 2020 ?,fr,American Factory,Q64768198,https://www.wikidata.org/wiki/Q64768198,American Factory,Q64768198,correct,yes,yes,,,
+5b967bf3:ar:nat,أي إقليم كندي يقع على حدود ألاسكا ويحتوي أيضًا على داوسون سيتي؟,ar,يوكون,Q2009,https://www.wikidata.org/wiki/Q2009,يukon,Q2009,correct,no,yes,,,Mixed-script spelling of Yukon.
+2d528e99:de:nat,Wie heißt Jerry Seinfelds Frau?,de,Jessica Seinfeld,Q6187470,https://www.wikidata.org/wiki/Q6187470,Jessica Sklar,Q6187470,correct,yes,yes,,,Maiden name of Jessica Seinfeld; same person.
+566289ff:fr:nat,Quelle est la plus haute montagne des États-Unis ?,fr,Denali,Q130018,https://www.wikidata.org/wiki/Q130018,Mont McKinley,Q130018,correct,yes,yes,,,Former name of Denali.

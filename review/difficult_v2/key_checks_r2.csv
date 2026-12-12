@@ -1,0 +1,121 @@
+question_id,key_ok,reason
+0368e873,yes,Key is a correct answer to the question.
+054a6ac1,yes,Key is a correct answer to the question.
+05adc3d4,unclear,"Key repeats the person's name; question 'What was Mary Boleyn?' has no clear single answer (mistress, sister of Anne)."
+06ac9d7e,yes,Key is a correct answer to the question.
+06e90b1b,yes,Key is a correct answer to the question.
+07cc7c15,no,Both Johnny Depp and Benicio del Toro starred; no single answer.
+082ed764,yes,Key is a correct answer to the question.
+0a26774e,yes,Key is a correct answer to the question.
+0d3ac714,yes,Key is a correct answer to the question.
+14901455,yes,Key is a correct answer to the question.
+169af776,yes,Key is a correct answer to the question.
+1af94118,yes,Key is a correct answer to the question.
+1ff38950,yes,Key is a correct answer to the question.
+2023362f,yes,Key is a correct answer to the question.
+2225f784,yes,Key is a correct answer to the question.
+234bfa40,no,1956 War and Peace won no Oscar; Gone with the Wind or Soviet War and Peace fit better.
+24d536ed,yes,Key is a correct answer to the question.
+278cae5c,unclear,No reliable source for which Star Wars film has most lightsaber screen time.
+2b4dcdfc,yes,Key is a correct answer to the question.
+2cc1a1f6,yes,Key is a correct answer to the question.
+2d65c2ef,yes,Key is a correct answer to the question.
+2ec551ed,yes,Key is a correct answer to the question.
+2edd3bca,yes,Key is a correct answer to the question.
+2f724f11,no,Chris Pratt played Star-Lord in several Guardians films; no single movie.
+303ebc86,yes,Key is a correct answer to the question.
+35025fea,yes,Key is a correct answer to the question.
+362de701,yes,Key is a correct answer to the question.
+395de9c1,no,"Key is the series, not a book; the 1996 book is A Game of Thrones."
+399a0e89,yes,Key is a correct answer to the question.
+3a0a9ef4,no,"Neither 1967 Bond film (You Only Live Twice, Casino Royale) starred Roger Moore; no single answer."
+3c19a6a5,yes,Key is a correct answer to the question.
+3fec5e60,yes,Key is a correct answer to the question.
+4055dbdc,yes,Key is a correct answer to the question.
+405b7f13,yes,Key is a correct answer to the question.
+427dc89d,yes,Key is a correct answer to the question.
+42c55b4e,yes,Key is a correct answer to the question.
+430bff30,yes,Key is a correct answer to the question.
+473d676a,yes,Key is a correct answer to the question.
+48f8bcb2,yes,Key is a correct answer to the question.
+4c8888da,yes,Key is a correct answer to the question.
+4caf1d97,yes,Key is a correct answer to the question.
+4d3a7c68,yes,Key is a correct answer to the question.
+4ff2bfb7,no,The Hobbit is not part of Lord of the Rings; shortest LOTR volume is The Two Towers.
+507af740,yes,Key is a correct answer to the question.
+540c6b11,no,"Merdeka 118 (678 m) is now Malaysia's tallest building, taller than the Petronas Towers."
+5620e140,yes,Key is a correct answer to the question.
+56ef7c69,yes,Key is a correct answer to the question.
+5990982f,yes,Key is a correct answer to the question.
+605cd104,yes,Key is a correct answer to the question.
+61eb1e66,yes,Key is a correct answer to the question.
+68989bc4,yes,Key is a correct answer to the question.
+6b5e1f02,yes,Key is a correct answer to the question.
+6b8156db,yes,Key is a correct answer to the question.
+6daba93f,yes,Key is a correct answer to the question.
+6f0a4de4,yes,Key is a correct answer to the question.
+70f73011,no,Key repeats the character name; the man's name is John-117.
+72d1e6dd,no,The Godfather won Best Picture; the one nominated but not winning is Part III.
+75fc7534,yes,Key is a correct answer to the question.
+76b5b8aa,yes,Key is a correct answer to the question.
+795c7599,yes,Key is a correct answer to the question.
+7db58b99,yes,Key is a correct answer to the question.
+84d83120,no,Breaking Dawn is the fourth book; the second is New Moon.
+86ca992c,no,Heinlein and Lois McMaster Bujold both won four Hugo Best Novel awards; tie.
+87615bbd,no,"Grease was the top US grosser of 1978, ahead of Superman."
+896a3a13,yes,Key is a correct answer to the question.
+89b57ea5,no,"No year given; many different winners, so no single answer."
+8c8c2847,unclear,"Rami Malek won at the 2019 ceremony (for 2018), but a 2019 film year gives Joaquin Phoenix."
+8ce82235,yes,Key is a correct answer to the question.
+946893d5,yes,Key is a correct answer to the question.
+98931fad,yes,Key is a correct answer to the question.
+9b9ab27e,yes,Key is a correct answer to the question.
+9fe7e72a,yes,Key is a correct answer to the question.
+9ff5ee42,yes,Key is a correct answer to the question.
+a60bcc70,yes,Key is a correct answer to the question.
+a68d6d8a,yes,Key is a correct answer to the question.
+a7657b1b,yes,Key is a correct answer to the question.
+ab083e49,yes,Key is a correct answer to the question.
+ac27c3b8,yes,Key is a correct answer to the question.
+af735686,yes,Key is a correct answer to the question.
+b0332ca2,yes,Key is a correct answer to the question.
+b44df782,yes,Key is a correct answer to the question.
+b5a20432,yes,Key is a correct answer to the question.
+b64acbd4,yes,Key is a correct answer to the question.
+b67659f6,yes,Key is a correct answer to the question.
+b69991e0,yes,Key is a correct answer to the question.
+b6b6a712,unclear,Huron is second largest overall; Lake Michigan is second largest lake wholly within the US.
+b9c1239f,yes,Key is a correct answer to the question.
+b9ef3f9d,yes,Key is a correct answer to the question.
+bb1f99e2,yes,Key is a correct answer to the question.
+bbd765ba,yes,Key is a correct answer to the question.
+bcb4e4d7,yes,Key is a correct answer to the question.
+bccea539,yes,Key is a correct answer to the question.
+bfe59e33,yes,Key is a correct answer to the question.
+c1c0541b,yes,Key is a correct answer to the question.
+c2afeaa4,yes,Key is a correct answer to the question.
+c8cf3f59,yes,Key is a correct answer to the question.
+c999b363,no,Most populous country is India (capital New Delhi); Tokyo is Japan's capital.
+ccfda890,yes,Key is a correct answer to the question.
+cf1988b9,yes,Key is a correct answer to the question.
+d454d46a,yes,Key is a correct answer to the question.
+d52c5125,yes,Key is a correct answer to the question.
+d69279ca,yes,Key is a correct answer to the question.
+d8c4cbef,yes,Key is a correct answer to the question.
+d95e15ff,yes,Key is a correct answer to the question.
+d9f6fe84,no,K2 is Asia's second tallest mountain; Damavand is far lower.
+db88a2d2,yes,Key is a correct answer to the question.
+dc57d98a,yes,Key is a correct answer to the question.
+e164dd0c,yes,Key is a correct answer to the question.
+e2319a2c,yes,Key is a correct answer to the question.
+e433a29c,unclear,Premise is vague and not universally true; tuition fees are charged in many European countries.
+e82e6399,yes,Key is a correct answer to the question.
+e974a203,no,Marcia Brown and David Wiesner each have three Caldecott Medals; no single answer.
+e993d5ec,yes,Key is a correct answer to the question.
+ec497230,no,"Pontianak lies on the equator; Quito is about 25 km away, so not closest."
+ee549ecc,yes,Key is a correct answer to the question.
+ef22084b,yes,Key is a correct answer to the question.
+f37ab089,yes,Key is a correct answer to the question.
+f845bb2e,yes,Key is a correct answer to the question.
+f973eaab,no,Key repeats the city name; the nickname is Sin City.
+f9bba15a,unclear,No franchise named; Bambi II after Bambi (64 years) plausible but unverified as longest.

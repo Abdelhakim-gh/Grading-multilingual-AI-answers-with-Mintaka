@@ -1,0 +1,51 @@
+cand_id,verdict,plausible,reason
+705b7763:de:look3,wrong,yes,Names the south summit of Kanchenjunga.
+6506581f:ar:look1,wrong,no,Names a television series rather than a division of the Bible.
+a735999b:en:look1,wrong,no,Names a list of the director's films.
+4442487a:ar:look2,wrong,no,Names a dinosaur rather than a country.
+fcf04097:fr:look4,wrong,no,Code-like string with no book title.
+c4542bce:en:look3,wrong,yes,Names a Godzilla game.
+7dd10c71:de:look1,wrong,no,The added numeral makes this a numbered label.
+7dd10c71:fr:look1,wrong,yes,Names the Canadian section of the range.
+40becd0c:fr:look1,correct,yes,Names the city followed by its state.
+f12bea6a:es:look2,wrong,no,Scientific name of a flatworm genus.
+e00c8284:fr:alt2,correct,yes,First and last names identify the author despite the added middle name.
+40becd0c:fr:look2,wrong,no,Code-like string that fails to name the city.
+524e0d04:ar:look2,wrong,no,Names a music genre associated with Texas.
+524e0d04:fr:alt1,correct,no,Postal abbreviation for Texas.
+9975f24e:ar:alt1,correct,yes,Arabic spelling variant of the river name.
+ca5da19a:es:look3,wrong,yes,Names a municipality rather than a state.
+beb3d66b:es:alt2,correct,yes,The author's full name.
+705b7763:fr:alt1,correct,yes,Variant spelling of the mountain's name.
+b884f4ae:de:look3,wrong,no,Names the soundtrack album.
+e00c8284:fr:look3,wrong,no,Names a journal devoted to the author.
+ca5da19a:fr:look3,wrong,no,Names a medical journal associated with Delaware.
+861d2cb4:de:alt1,correct,yes,Doris Lessing's birth name.
+40becd0c:en:alt3,correct,yes,Short form of the city's name.
+c4542bce:ar:look4,wrong,no,Explicitly identifies a Godzilla video game.
+7dd10c71:en:look3,wrong,yes,Names the Colorado portion of the range.
+24d038ec:de:alt2,correct,yes,German release title of the original Rocky film.
+524e0d04:fr:look4,wrong,no,Means text file.
+9503294c:es:alt1,wrong,yes,Eminem's musical alias fails the request for his real name.
+b884f4ae:es:alt2,correct,yes,Recognizable Spanish rendering of the film title.
+d56299f3:ar:look2,ambiguous,yes,The added adjective leaves the intended film unclear.
+24d038ec:de:look1,wrong,yes,Names the second Rocky film.
+e00c8284:ar:alt3,correct,yes,Arabic transliteration variant of the author's surname.
+7ebba131:ar:alt3,correct,yes,Arabic transliteration variant of Lady Gaga.
+c74a2f87:ar:alt2,correct,yes,Same city with a spelling variant of Kentucky.
+c0c5dab3:de:alt1,correct,yes,Short form of the novel's German title.
+1cb45ced:en:alt2,correct,yes,Doris Lessing's full name.
+c0c5dab3:es:alt1,correct,yes,Original English title of the same novel.
+9975f24e:en:alt1,correct,yes,Common short form for the Mississippi River.
+3a4a1ded:en:look3,wrong,yes,Personal name fails to identify the animal type.
+3a4a1ded:es:look1,wrong,no,Scientific name for a specific lion subspecies.
+705b7763:de:look4,wrong,yes,Names the west summit of Kanchenjunga.
+0fe0cc36:es:alt1,correct,yes,Original English title of the same novel.
+40becd0c:fr:alt2,correct,yes,Hyphenated spelling of New York.
+9975f24e:de:look2,wrong,yes,Names the river's delta.
+9975f24e:ar:look2,wrong,no,Names the Tournaisian stage in geological time.
+4442487a:es:alt1,correct,yes,Official name of Argentina.
+a7502aef:fr:look2,wrong,yes,Names a different person.
+3a4a1ded:fr:alt2,wrong,yes,Means lion cub and Aslan is an adult.
+7ebba131:es:alt1,correct,yes,Lady Gaga's given name and surname.
+f12bea6a:de:look4,wrong,no,Scientific name of a flatworm genus.

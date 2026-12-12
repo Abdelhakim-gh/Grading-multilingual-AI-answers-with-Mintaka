@@ -1,0 +1,26 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\definecolor{s1}{HTML}{2A78D6}\definecolor{s2}{HTML}{EB6834}\definecolor{s3}{HTML}{1BAF7A}\definecolor{s4}{HTML}{EDA100}
+\definecolor{ink}{HTML}{2B2B28}\definecolor{muted}{HTML}{8A897F}\definecolor{grid}{HTML}{E4E3DD}
+\pgfplotsset{every axis/.append style={axis line style={muted}, tick style={muted}, tick label style={font=\small, text=ink},
+  label style={font=\small, text=ink}, major grid style={grid}, legend style={font=\small, draw=none, fill=none}}}
+\begin{document}
+\begin{tikzpicture}[font=\small, node distance=7mm and 9mm,
+  box/.style={draw=ink, rounded corners=2pt, align=center, inner sep=4pt, text width=30mm},
+  res/.style={draw=ink, rounded corners=2pt, align=center, inner sep=3pt, text width=25mm, fill=grid},
+  arr/.style={-{Stealth[length=2mm]}, ink}]
+\node[box] (ans) {Answer + Mintaka key\\(Wikidata entry)};
+\node[box, below=of ans, text width=38mm] (look) {\textbf{Name check (M2)}\\look the answer up among\\saved Wikidata names};
+\node[res, below left=9mm and -4mm of look] (acc) {\textbf{Accept}\\matches the key's\\entry only};
+\node[res, below=9mm of look] (rej) {\textbf{Reject}\\matches one other\\entry only};
+\node[res, below right=9mm and -4mm of look] (und) {\textbf{Undecided}\\no match, or\\several entries};
+\node[box, below=9mm of und, text width=26mm] (model) {\textbf{Model marker (M3)}\\correct / wrong / unsure};
+\draw[arr] (ans) -- (look);
+\draw[arr] (look) -- (acc); \draw[arr] (look) -- (rej); \draw[arr] (look) -- (und);
+\draw[arr] (und) -- (model);
+\node[font=\small, text=muted, align=left, anchor=west] at ([xshift=-50mm]model.west) {M4 (names first) = M2, then M3\\only for undecided answers.\\M3 alone marks every answer.};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,50 @@
+item_id,question,lang,key_label,key_qid,answer,true_qid,note
+6c433a54:fr:nat,Combien de pays d’Amérique du Sud n’ont pas de gouvernement démocratique ?,fr,Venezuela,Q717,Zéro,,"Gives a number, not the key country."
+662bb176:ar:nat,من أين الممثل الذي قام بدور جيمس بوند في سكايفول؟,ar,تشستر,Q170263,دانيال كريغ (بريطانيا),Q4547,Names actor Daniel Craig with country gloss; key is Chester.
+c1ea93a6:ar:nat,أي فيلم من أفلام كريستوفر نولان لعام 2005 لم يقم ببطولته براد بيت؟,ar,بداية باتمان,Q166262,بداية (Memento),Q190525,"Gloss names Memento (2000), not Batman Begins."
+e388bbcf:ar:nat,ما الجزيرة التي تحتوي على أنشط بركان في ولاية هاواي وما أيضًا أكبر جزيرة في هاواي؟,ar,هاواي,Q782,جزيرة هاواي الكبرى (أو جزيرة هاواي),Q68740,Names the island of Hawaii; key points to the state [rule check: names a different entry]
+85246a9e:es:nat,¿Cuál es la última película de Parque Jurásico?,es,Jurassic World: El reino caído,Q21877685,Parque Jurásico: El Mundo Encadenado,,Invented title; matches neither Jurassic World: Fallen Kingdom nor a real Spanish title.
+bd502a6e:ar:nat,أين توجد basilica of bom jesus؟,ar,غوا,Q1171,بورتو، البرتغال,none-local,"Names Porto, Portugal; basilica is in Goa."
+4560edbc:fr:nat,Quel est le dernier des films Batman réalisés par Christopher Nolan ?,fr,The Dark Knight Rises,Q189330,Le Chevalier sombre,Q163872,"Names The Dark Knight (2008), not The Dark Knight Rises."
+be7b79d6:ar:nat,ما أول فيلم لاستوديو غيبلي لم يكن من إنتاج ميازاكي؟,ar,قبر اليراعات,Q274520,الأطفال والوحوش,,Not identifiable as a Ghibli film; key Grave of the Fireflies
+b700d77d:fr:nat,Quel est le deuxième fleuve le plus long de Chine ?,fr,fleuve Jaune,Q7355,Yangzi Jiang,Q5413,"Yangtze, the longest river; key is Yellow River"
+6a02e0a0:ar:nat,ما أكبر دولة في إفريقيا ليس بها نهر؟,ar,ليبيا,Q1016,موريتانيا,Q1025,"Mauritania, not Libya"
+a451078b:fr:nat,Quel film a été réalisé par Martin Scorsese et a remporté un Oscar du meilleur réalisateur ?,fr,Les Infiltrés,Q172975,Taxi Driver,Q47221,Taxi Driver; Scorsese won Best Director for The Departed
+e388bbcf:en:nat,Which Hawaiian island contains the state's most active volcano and is also the largest Hawaiian island?,en,Hawaii,Q782,Hawaii (Big Island),Q68740,Names Big Island Q68740; key Q782 is the state (key doubtful).
+662bb176:de:nat,"Woher stammt der Schauspieler, der James Bond in „Skyfall“ spielte?",de,Chester,Q170263,England,Q21,"England, a broader place than Chester."
+91d5e6de:ar:nat,من هو زوج كيتي بيري؟,ar,أورلاندو بلوم,Q44467,ورمير فان ويك,,Unreal name; not Orlando Bloom.
+9dfabdd3:de:nat,Was ist der größte Süßwassersee in den USA?,de,Oberer See,Q1066,Großer See,,"Not Lake Superior; generic 'Great Lake', no single entry."
+cb81b171:ar:nat,ما هو أطول أفلام سلسلة هاري بوتر؟,ar,هاري بوتر وحجرة الأسرار,Q102244,هarry Potter and the Deathly Hallows – Part 2,Q232009,Names Deathly Hallows Part 2 in garbled Latin script; key Chamber of Secrets.
+d4f6d631:ar:nat,أي من البحيرات العظمى لا تقع في كندا؟,ar,بحيرة ميشيغين,Q1169,بحيرة إيري,Q5492,"Names Lake Erie, which borders Canada; key is Lake Michigan"
+a9737ee7:de:nat,Welches ist das höchste Gebäude der Hauptstadt Portugals?,de,Vasco-da-Gama-Turm,Q1756313,Torre de Lisboa,,'Torre de Lisboa' is no real name; Portuguese form in German row.
+4500a9c0:es:nat,¿Cuáles películas de La guerra de las galaxias no se hizo en 1980 o después?,es,Star Wars: Episodio IV - Una nueva esperanza,Q17738,"La trilogía original (Episodio IV, V y VI)",Q25540859,"Names the original trilogy, not Episode IV."
+5931e2b9:fr:nat,"Quel film de Dean DeBlois, produit en 2019, a été nominé dans la catégorie du meilleur film d’animation, mais n’a pas remporté le prix ?",fr,Dragons 3 : Le Monde caché,Q22970530,How to Train Your Dragon : Le Monde des Guerriers,,Invented French subtitle; English main title; no such film.
+a9737ee7:ar:nat,ما هي أطول بناية في عاصمة البرتغال؟,ar,برج فاسكو دا غاما,Q1756313,برج بيليم,Q215003,"Belem Tower, not Vasco da Gama Tower"
+d2121d0c:ar:nat,ما هي المدينة الأكثر إكتظاظًا بالسكان في الولايات المتحدة بجانب هاريسبيرج كعاصمة؟,ar,فيلادلفيا,Q1345,نيويورك سيتي,Q60,Names New York City; most populous city of Pennsylvania is Philadelphia.
+d4f6d631:de:nat,Welcher der Großen Seen befindet sich nicht teilweise auf kanadischem Boden?,de,Michigansee,Q1169,Eriesee,Q5492,Lake Erie borders Canada; key Lake Michigan
+0bf97e9f:es:nat,¿Cuál de los tres estados más pequeños de los Estados Unidos no se considera parte del área noreste de los Estados Unidos?,es,Delaware,Q1393,Rhode Island,Q1387,"Names Rhode Island, which is in the Northeast."
+0bf97e9f:de:nat,Welcher der 3 kleinsten Staaten der Vereinigten Staaten gehört nicht zum Nordosten der Vereinigten Staaten?,de,Delaware,Q1393,Rhode Island,Q1387,Rhode Island is in the Northeast; key is Delaware
+6ccdcade:de:nat,Welche aktiven Vulkane in Italien befinden sich nicht auf einer Insel?,de,Vesuv,Q524,Vulkan Vulsini,none-local,"Names Vulsini volcanic complex, not Vesuvius; not in local files."
+a89fa7ea:fr:nat,Qui est le père d’Emilio Estevez ?,fr,Martin Sheen,Q184572,Pete Estevez,,Invented name Pete Estevez; not Martin Sheen's entry.
+6faa0109:de:nat,Welche australische Bundesländer sind mit der australischen Hauptlandmasse nicht verbunden?,de,Tasmanien,Q34366,Tasmanien und Australisches Territorium der Südsee,,Tasmania plus an invented territory; hedge-like list.
+662bb176:fr:nat,Quelle est l’origine de l’acteur qui a joué James Bond dans Skyfall ?,fr,Chester,Q170263,Angleterre,Q21,"England, a broader place than Chester."
+0bf97e9f:en:nat,Which of the top 3 smallest United States is not considered to be in the Northeastern area of the United States?,en,Delaware,Q1393,Rhode Island,Q1387,Rhode Island; key Delaware
+293f70d0:en:nat,Which movie was directed by David Fincher and starred Brad Pitt?,en,Fight Club,Q190050,Se7en,Q190908,"Names Se7en, not Fight Club; key not unique, Fincher/Pitt fits both"
+662bb176:en:nat,Where is the actor who played James Bond in Skyfall from?,en,Chester,Q170263,England,Q21,"Names England, not Chester; key is a city, England contains it."
+a451078b:en:nat,Which movie was directed by Martin Scorsese and won an Academy Award for Best Director?,en,The Departed,Q172975,Taxi Driver,Q47221,Taxi Driver; Scorsese won Best Director for The Departed
+1f20ce07:ar:nat,ما نوع النصب الذي يمثله نصب واشنطن؟,ar,مسلة,Q170980,نصب تذكاري للرئيس الأمريكي جورج واشنطن,Q178114,"Names the Washington Monument itself, not the monument type obelisk"
+0da0a9bc:de:nat,In welchem „Herr der Ringe“-Film kam die Rolle der Eowyn nicht vor?,de,Der Herr der Ringe: Die Gefährten,Q127367,Die zwei Türme,Q164963,"Names The Two Towers, where Eowyn appears"
+f9bdf169:ar:nat,ما هي ثاني أكبرصحراء في أمريكا الشمالية؟,ar,صحراء سونورا,Q189429,الغربي,,"Names nothing real: just ""the western"""
+01d63445:es:nat,¿Qué importante premio no ganó Gabriel Garcia Marquez?,es,Premio Pulitzer,Q46525,Premio Nobel de Literatura,Q37922,"Names Nobel Prize in Literature, which he won."
+3b0e4f5c:ar:nat,أي فيلم من سلسلة أفلام المتحولون هو الأقصر مدة؟,ar,بامبلبي,Q34220038,المتحولون: عصر الانقراض,Q6151665,"Transformers: Age of Extinction, not Bumblebee"
+8a960b7b:de:nat,In welchem Film aus 2007 unter der Regie von Andy Fickman spielt John Cena nicht mit?,de,Daddy ohne Plan,Q685516,Ein Lied für dich,Q26794493,"1933 film A Song for You, not the key"
+887c2db2:fr:nat,Quel film de Pirates des Caraïbes a le plus rapporté ?,fr,Pirates des Caraïbes : Le Secret du coffre maudit,Q161087,Pirates des Caraïbes : La vengeance de Salazar,Q10350033,"Names Dead Men Tell No Tales (Salazar), not Dead Man's Chest."
+bdca89b9:ar:nat,ما اسم جون واين الحقيقي؟,ar,جون واين,Q40531,يارون إيفانز,,"Invented name, not John Wayne's real name (Marion Morrison)."
+19637101:es:nat,¿Uno dónde puede encontrar la Acrópolis?,es,Atenas,Q1524,Grecia,Q41,"Greece, a country; key is Athens"
+c0db4c57:en:nat,Which movie was produced by Steven Spielberg and came out in 2005?,en,Memoirs of a Geisha,Q45839,Munich,none-local,"Munich (2005 film) not found locally; fits question too, but key is Memoirs"
+38fd3c37:fr:nat,Dans quel film de Tim Burton Johnny Depp n’apparaît-il pas ?,fr,Big Eyes,Q10858674,Edward aux mains d'argent,Q217182,Edward Scissorhands stars Depp; question asks film without him
+38fd3c37:en:nat,In which Tim Burton movie does Johnny Depp not appear?,en,Big Eyes,Q10858674,Corpse Bride,Q164417,"Corpse Bride; key Big Eyes; Depp voices Victor, key doubtful"
+b2141624:es:nat,¿Con quién no se casó Bradley Cooper después de salir mientras filmaban Caso 39?,es,Renée Zellweger,Q122614,Irene Mary Smith,,Unidentified name; not Renee Zellweger
+d4f6d631:es:nat,¿Cuál de los Grandes Lagos no se encuentra parcialmente en Canadá?,es,Lago Míchigan,Q1169,Erié,Q5492,"Names Lake Erie, which borders Canada; key is Michigan."
+c1ea93a6:fr:nat,Quel film de Christopher Nolan sorti en 2005 n’a pas pour vedette Brad Pitt ?,fr,Batman Begins,Q166262,Memento,Q190525,Memento (2000); key Batman Begins
+f75a01a6:fr:nat,"Parmi les 5 montagnes les plus hautes, laquelle ne fait pas partie de l’Himalaya ?",fr,K2,Q43512,Mont Blanc,Q583,"Names Mont Blanc, not in top five and not K2"

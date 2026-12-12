@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+d8c4cbef:de:look3,wrong,no,German word for woman
+d8c4cbef:de:look4,wrong,no,French given name
+d8c4cbef:en:look1,wrong,no,Given name with a different pronunciation
+d8c4cbef:en:look2,correct,yes,France with a stray final s
+d8c4cbef:en:look3,wrong,no,French given name
+d8c4cbef:en:look4,correct,yes,France under the republic that existed when the statue was given
+d8c4cbef:es:look1,wrong,yes,Spanish adjective or demonym for France
+d8c4cbef:es:look2,wrong,yes,Spanish name for francium resembles Francia
+d8c4cbef:es:look3,wrong,yes,Given name easily mistyped for Francia
+d8c4cbef:es:look4,wrong,no,French given name
+d8c4cbef:fr:look1,wrong,no,French given name with a different pronunciation
+d8c4cbef:fr:look2,correct,yes,France with a silent extra s
+d8c4cbef:fr:look3,wrong,no,The date points to an earlier republic
+d8c4cbef:fr:look4,wrong,no,Title of an unrelated film
+bcb4e4d7:ar:look1,correct,yes,Arabic rendering of the title shared with the series
+bcb4e4d7:ar:look2,wrong,yes,Subtitle identifies a related game
+bcb4e4d7:ar:look3,ambiguous,yes,Could mean the second edition of the novel or game
+bcb4e4d7:ar:look4,wrong,yes,Title of the entire book series
+bcb4e4d7:de:look1,wrong,yes,Subtitle identifies a related video game
+bcb4e4d7:de:look2,wrong,yes,German title of the board game
+bcb4e4d7:en:look1,wrong,yes,Subtitle identifies a related video game
+bcb4e4d7:en:look2,correct,no,Norwegian title of the novel
+bcb4e4d7:es:look1,wrong,yes,Subtitle identifies a related video game
+bcb4e4d7:fr:look1,wrong,yes,Subtitle identifies a related video game
+bcb4e4d7:fr:look2,correct,yes,French title used for the first novel
+0368e873:ar:look1,wrong,yes,Title of the second Iron Man film
+0368e873:ar:look2,wrong,yes,Title of the third Iron Man film
+0368e873:ar:look3,wrong,yes,Ironside is a different name
+0368e873:ar:look4,correct,yes,Civilian name and superhero name identify one character
+0368e873:de:look1,correct,yes,Tony Stark's full given name and surname
+0368e873:de:look2,correct,yes,The epithet identifies Iron Man in this context
+0368e873:de:look3,wrong,yes,Different superhero name
+0368e873:de:look4,wrong,no,Stage name of a rapper
+0368e873:en:look1,correct,yes,Minor misspelling of the character's surname
+0368e873:en:look2,correct,yes,Extra s in the character's surname
+0368e873:en:look3,correct,yes,Identifiable as Anthony Stark despite the wrong middle initial
+0368e873:en:look4,wrong,yes,Title of the third Iron Man film
+0368e873:es:look1,correct,yes,Tony Stark's full given name and surname
+0368e873:es:look2,correct,yes,Identifiable as Anthony Stark despite spelling and initial errors
+0368e873:es:look3,wrong,yes,Names an alternate comics version of Iron Man
+0368e873:es:look4,wrong,no,Title of an unrelated Edgar Allan Poe story
+0368e873:fr:look1,wrong,yes,Title of the second Iron Man film
+0368e873:fr:look2,wrong,yes,Title of the third Iron Man film
+0368e873:fr:look3,correct,yes,Tony Stark's full given name and surname
+0368e873:fr:look4,wrong,no,Stage name of a rapper
+c999b363:ar:look1,wrong,yes,Citylike form with a different ending from Tokyo
+c999b363:ar:look2,wrong,no,Baseball stadium in Tokyo
+c999b363:ar:look3,wrong,no,Tokyo subway system
+c999b363:ar:look4,wrong,no,Name of a band
+c999b363:de:look1,wrong,no,University in Tokyo
+c999b363:de:look2,wrong,no,Railway station in Tokyo
+c999b363:de:look3,wrong,no,Name of a band
+c999b363:de:look4,wrong,no,University in Tokyo
+c999b363:en:look1,correct,yes,Extra final s on the historical spelling Tokei
+c999b363:en:look2,wrong,no,Art museum in Tokyo
+c999b363:en:look3,wrong,yes,Different Asian place name resembling historical Jedo
+c999b363:en:look4,wrong,no,Unrecognizable as a natural name for Tokyo
+c999b363:es:look1,wrong,no,Japanese television broadcaster
+c999b363:es:look2,wrong,no,University in Tokyo
+c999b363:es:look3,wrong,no,Stock exchange in Tokyo

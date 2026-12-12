@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+7129b2f4:en:look1,wrong,yes,Title of the tie-in virtual reality experience
+7129b2f4:es:look1,wrong,yes,Title of the tie-in virtual reality experience
+7129b2f4:fr:look1,wrong,yes,Title of the tie-in virtual reality experience
+716f17e6:de:look1,wrong,no,Village name unrelated to Kate Hudson
+716f17e6:de:look2,wrong,yes,Similar surname that does not identify Goldie Hawn
+716f17e6:de:look3,wrong,no,Different actor with Hawn as his given name
+716f17e6:de:look4,wrong,no,Stage name of an unrelated musician
+7b7a98eb:ar:look1,wrong,yes,The Force Awakens is Episode VII
+7b7a98eb:ar:look2,wrong,yes,The Clone Wars is a later animated installment
+7b7a98eb:ar:look3,wrong,yes,The Phantom Menace was released later
+7b7a98eb:ar:look4,wrong,yes,Return of the Jedi is a later film
+7b7a98eb:de:look1,correct,yes,German title for Episode IV
+7b7a98eb:de:look2,wrong,yes,Title of an animated television series
+7b7a98eb:de:look3,wrong,no,Generic label for a Star Wars character
+7b7a98eb:de:look4,wrong,no,Refers to the fictional universe as a whole
+7b7a98eb:en:look1,wrong,no,Refers to the fictional universe as a whole
+7b7a98eb:en:look2,wrong,no,Group of three films
+7b7a98eb:en:look3,wrong,yes,Title of the film's novelization
+7b7a98eb:es:look1,wrong,yes,Attack of the Clones is a later film
+7b7a98eb:es:look2,wrong,yes,The Empire Strikes Back followed the original film
+7b7a98eb:es:look3,wrong,yes,The Force Awakens is Episode VII
+7b7a98eb:es:look4,wrong,yes,The Last Jedi is Episode VIII
+7b7a98eb:fr:look1,wrong,yes,The Phantom Menace was released later
+7b7a98eb:fr:look2,wrong,yes,Title of an animated television series
+7b7a98eb:fr:look3,wrong,yes,Revenge of the Sith is a later film
+7b7a98eb:fr:look4,wrong,yes,Attack of the Clones is a later film
+7e51509f:ar:look1,wrong,no,Refers to the new moon in Hinduism
+7e51509f:ar:look2,correct,yes,Arabic term for new moon used as a translated title
+7e51509f:de:look1,wrong,yes,Title of the film score album
+7e51509f:en:look1,wrong,yes,Title of the film score album
+7e51509f:en:look2,wrong,no,Category label for soundtrack releases
+7e51509f:es:look1,wrong,yes,Full Moon is a plausible misremembered title
+7e51509f:es:look2,wrong,yes,Title of the film score album
+7e51509f:es:look3,wrong,no,Unrelated film outside the Twilight series
+7e51509f:fr:look1,wrong,yes,Title of the film score album
+7e51509f:fr:look2,correct,yes,Distinctive subtitle of the French release
+7e51509f:fr:look3,correct,yes,Literal French translation of the film's original subtitle
+7f368fa5:de:look1,wrong,no,Unrelated person outside the named choices
+7f368fa5:de:look2,wrong,no,Unrelated person outside the named choices
+7f368fa5:de:look3,wrong,no,Label for Lady Gaga's discography
+7f368fa5:de:look4,wrong,no,Name of a space launch site
+7f368fa5:en:look1,wrong,no,Unrelated person outside the named choices
+7f368fa5:en:look2,wrong,no,Surname of an unrelated cosmonaut
+7f368fa5:en:look3,wrong,no,Unrelated person outside the named choices
+7f368fa5:en:look4,wrong,no,Unrelated person outside the named choices
+7f368fa5:es:look1,wrong,no,Unrelated person outside the named choices
+7f368fa5:es:look2,wrong,no,Unrelated person outside the named choices
+7f368fa5:es:look3,wrong,no,Title of Lady Gaga's concert residency
+7f368fa5:es:look4,wrong,no,Unrelated person outside the named choices
+7f368fa5:fr:look1,wrong,no,Actress outside the named choices
+7f368fa5:fr:look2,wrong,no,Unrelated person outside the named choices
+7f368fa5:fr:look3,wrong,no,Unrelated person outside the named choices
+7f368fa5:fr:look4,wrong,no,Actress outside the named choices
+8ed4ce4f:en:look1,wrong,no,Label for the film's publicity materials
+8ed4ce4f:fr:look1,wrong,no,Person's name unrelated to the film
+8ed4ce4f:fr:look2,wrong,no,Person's name unrelated to the film
+8ed4ce4f:fr:look3,wrong,no,Name of a publishing company
+9e53da28:es:look1,wrong,no,Name of a drive-in theater
+9e98509e:de:look1,wrong,no,Unrelated town name
+9e98509e:de:look2,wrong,no,Unrelated town name

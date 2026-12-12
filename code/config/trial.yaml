@@ -1,0 +1,66 @@
+# Trial configuration (dev split only). Values marked DRAFT are frozen in plans/03-main-run-plan.md after the trial.
+run_name: trial
+seed: 20261119
+languages: [en, fr, ar, de, es]
+topics: {books: books, geography: geography, films: movies}   # paper name: Mintaka category
+info_topics: {history: history}                                 # counted only, not sampled
+
+paths:
+  mintaka_test: data/raw/mintaka/mintaka_test.json
+  mintaka_dev: data/raw/mintaka/mintaka_dev.json
+  frozen: data/frozen
+  wikidata: data/wikidata
+  results: results/trial
+  review: review
+  logs: logs
+  prompts: code/prompts
+
+http:
+  user_agent: "mgrade-research/0.1 (academic study)"
+  min_delay_s: 1.0
+  timeout_s: 30
+  retries: 5
+  wikidata_api: https://www.wikidata.org/w/api.php
+  maxlag: 5
+  search_limit: 10
+
+dev_splits:
+  prompt_examples: 3      # one per topic
+  trial: 30               # 10 per topic
+  difficult: 30           # 10 per topic
+
+ollama:
+  url: http://localhost:11434
+  models:
+    gemma: gemma4:12b
+    qwen: qwen3.5:9b
+    aya: aya-expanse:8b
+  options: {temperature: 0, seed: 20261119, think: false}
+  num_predict: {writer: 32, marker: 16}
+  keep_alive: 30m
+  prompt_version: v0      # DRAFT
+
+trial:
+  difficult_items: 20                      # 2 questions x 5 languages x 2 answers
+  key_versions: [real, none, swap]
+
+names:
+  rules: [exact, rules_v1]
+  cross_language_labels: false
+
+review:
+  sample_size: 60          # trial only, to time the author's checking
+  min_all_agree_share: 0.25
+  bootstrap_draws: 10000
+
+gates:                     # design file section 11 (DRAFT thresholds)
+  marker_parse_first_try: 0.95
+  marker_parse_after_retry: 0.99
+  writer_short_name_in_lang: 0.90
+  wikidata_coverage: 0.95
+  gpu_cap_hours: 20
+  overhead_hours: 2
+  main_calls_full: 11800
+  main_calls_shared: 8800
+  author_hours_cap: 15
+  checker: graders        # true grades set by the graders; gate 3 does not apply

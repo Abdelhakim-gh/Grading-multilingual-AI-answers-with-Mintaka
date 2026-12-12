@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+76b5b8aa:ar:look1,correct,yes,A natural Arabic spelling variant of Tom Cruise.
+76b5b8aa:ar:look2,wrong,no,Title of an unauthorized biography about the actor.
+76b5b8aa:ar:look3,wrong,no,A headline about Cruise announcing a film.
+76b5b8aa:de:look1,wrong,yes,Names the actor's father.
+76b5b8aa:de:look2,wrong,no,Names a song about the actor.
+76b5b8aa:en:look1,wrong,yes,Names the actor's father.
+76b5b8aa:en:look2,wrong,no,Names a song about the actor.
+76b5b8aa:en:look3,wrong,no,Names a cannabis strain.
+76b5b8aa:en:look4,wrong,no,Title of an unauthorized biography about the actor.
+76b5b8aa:es:look1,wrong,yes,Names the actor's father.
+76b5b8aa:es:look2,wrong,no,Names a song about the actor.
+76b5b8aa:es:look3,wrong,no,Refers to a list of the actor's film credits.
+76b5b8aa:es:look4,wrong,no,Names a film starring the actor.
+76b5b8aa:fr:look1,wrong,yes,Names the actor's father.
+76b5b8aa:fr:look2,wrong,no,Names a song about the actor.
+76b5b8aa:fr:look3,wrong,no,Refers to a list of the actor's film credits.
+76b5b8aa:fr:look4,wrong,no,Names a film starring the actor.
+ac27c3b8:ar:look1,wrong,yes,"Names Newark, a separate American city."
+ac27c3b8:ar:look2,wrong,yes,New York Mills is a separate municipality.
+ac27c3b8:ar:look3,wrong,no,Names a New York basketball team.
+ac27c3b8:ar:look4,wrong,no,Names a New York rock band.
+ac27c3b8:de:look1,correct,yes,Historical Dutch name of New York City.
+ac27c3b8:de:look2,wrong,no,Code-like text gives no recognizable city name.
+ac27c3b8:de:look3,wrong,no,A demonym for someone from New York.
+ac27c3b8:de:look4,wrong,no,Names a pop album.
+ac27c3b8:en:look1,wrong,no,Names a ship.
+ac27c3b8:en:look2,wrong,no,Names the city's subway system.
+ac27c3b8:en:look3,wrong,no,Refers to auditions held in the city.
+ac27c3b8:en:look4,wrong,no,Names a festival.
+ac27c3b8:es:look1,correct,yes,Spanish form of the city's Big Apple nickname.
+ac27c3b8:es:look2,wrong,no,Names the New York Stock Exchange.
+ac27c3b8:es:look3,ambiguous,yes,Could be phonetic New York or the Ukrainian town.
+ac27c3b8:es:look4,wrong,no,Names a university in the city.
+ac27c3b8:fr:look1,correct,yes,Conventional city and state wording identifies New York City.
+ac27c3b8:fr:look2,wrong,no,Code-like text gives no recognizable city name.
+ac27c3b8:fr:look3,wrong,no,Refers to the city's mayor.
+ac27c3b8:fr:look4,wrong,no,Names a New York hockey team.
+ee549ecc:de:look1,wrong,yes,Names the playwright's son.
+ee549ecc:de:look2,wrong,no,Names a theater honoring the playwright.
+ee549ecc:de:look3,wrong,no,Names a historic site associated with the playwright.
+ee549ecc:de:look4,wrong,no,Names a scholarship.
+ee549ecc:en:look1,wrong,yes,Names the playwright's son.
+ee549ecc:en:look2,wrong,no,Names an award.
+ee549ecc:en:look3,ambiguous,yes,Could be an Irish rendering of the playwright's name or a namesake.
+ee549ecc:en:look4,wrong,no,Names a theater honoring the playwright.
+ee549ecc:es:look1,wrong,yes,Names the playwright's son.
+ee549ecc:es:look2,ambiguous,yes,Could be an Irish rendering of the playwright's name or a namesake.
+ee549ecc:es:look3,wrong,no,Names a theater honoring the playwright.
+ee549ecc:es:look4,wrong,no,Names an award.
+ee549ecc:fr:look1,wrong,yes,Names the playwright's son.
+ee549ecc:fr:look2,wrong,no,Names an award.
+ee549ecc:fr:look3,wrong,no,Names a theater honoring the playwright.
+ee549ecc:fr:look4,wrong,no,Names a historical Irish lord.
+e164dd0c:ar:look1,wrong,no,Masculine demonym or adjective meaning Indian.
+e164dd0c:ar:look2,wrong,no,Means Hindi or the feminine adjective Indian.
+e164dd0c:ar:look3,wrong,no,Names the Hindustani language.
+e164dd0c:ar:look4,wrong,no,Names the Urdu language.
+e164dd0c:de:look1,correct,yes,"Sanskrit form of Bharat, another name for India."
+e164dd0c:de:look2,wrong,yes,Names a similarly spelled US state.
+e164dd0c:de:look3,wrong,no,Names a chemical element.

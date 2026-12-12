@@ -1,0 +1,2 @@
+2970c155e656d3d869afa79137c67ba7b6c07ec17c40cdd0ffc4eacf00488148 *mintaka_dev.json
+d2c94a7363d6374c67dacec3bd0ff26ab47c974d9fc5d85de91b555a89163221 *mintaka_test.json

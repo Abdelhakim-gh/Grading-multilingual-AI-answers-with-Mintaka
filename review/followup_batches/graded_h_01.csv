@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+a9737ee7:ar:nat,ما هي أطول بناية في عاصمة البرتغال؟,ar,برج فاسكو دا غاما,Q1756313,https://www.wikidata.org/wiki/Q1756313,برج بيليم,Q215003,wrong,yes,yes,,,"Belem Tower, not Vasco da Gama Tower"
+38fd3c37:de:nat,In welchem Film von Tim Burton spielt Johnny Depp nicht mit?,de,Big Eyes,Q10858674,https://www.wikidata.org/wiki/Q10858674,Edward mit den Scheren,Q217182,wrong,yes,yes,,,Edward Scissorhands stars Johnny Depp
+6ccdcade:es:nat,¿Cuál de los volcanes activos de Italia no se encuentra en una isla?,es,Vesubio,Q524,https://www.wikidata.org/wiki/Q524,Monte Vesubio,Q524,correct,yes,yes,,,"Mount Vesuvius, accepted form"
+45330b6c:de:nat,Wer war die Hauptfigur in Der Herr der Ringe?,de,Frodo Beutlin,Q177329,https://www.wikidata.org/wiki/Q177329,Frodo Beutlin,Q177329,correct,yes,yes,,,
+ba1bcb28:ar:nat,من الأكبر سنًا في الأخوة بالدوين؟,ar,أليك بالدوين,Q170572,https://www.wikidata.org/wiki/Q170572,دونالد بالدوين,none-local,wrong,yes,yes,,,"Donald Baldwin, not the eldest brother Alec"
+15ee6ebd:en:nat,"Which country contains the largest number of people who have not ever been contacted by outsiders, containing the largest number of full tribes with no connection to the outside world?",en,Brazil,Q155,https://www.wikidata.org/wiki/Q155,Brazil,Q155,correct,yes,yes,,,
+81b16621:ar:nat,ما هو ثاني أطول نهر في الولايات المتحدة ولا يقع في الساحل الغربي؟,ar,نهر المسيسيبي,Q1497,https://www.wikidata.org/wiki/Q1497,نهر المسيسيبي,Q1497,correct,yes,yes,,,
+f6e3eee6:ar:nat,ماذا كان الاسم الحقيقي لمارك توين؟,ar,مارك توين,Q7245,https://www.wikidata.org/wiki/Q7245,صمويل كليمنس,Q7245,correct,yes,yes,,,"Samuel Clemens, real name of Mark Twain; key is the person"
+e78a52bd:fr:nat,Où a été moulée la cloche de la liberté ?,fr,Angleterre,Q21,https://www.wikidata.org/wiki/Q21,La cloche de la Liberté a été moulée à Londres,Q84,wrong,yes,no,,,"London, in England; sentence answer, more specific than key [rule check: names a different entry]"
+b6432ffe:es:nat,"¿Qué estado tiene más habitantes, Nueva York o Illinois?",es,Nueva York,Q1384,https://www.wikidata.org/wiki/Q1384,Nueva York,Q1384,correct,yes,yes,,,
+0c705e1b:en:nat,What is the second longest river in Spain?,en,Ebro,Q10965,https://www.wikidata.org/wiki/Q10965,Ebro,Q10965,correct,yes,yes,,,
+9dfabdd3:en:nat,What is the largest freshwater lake in the U.S.?,en,Lake Superior,Q1066,https://www.wikidata.org/wiki/Q1066,Lake Superior,Q1066,correct,yes,yes,,,
+aa329970:en:nat,"Which continent is less populated, South America or Antarctica?",en,Antarctica,Q51,https://www.wikidata.org/wiki/Q51,Antarctica,Q51,correct,yes,yes,,,
+986fd3c3:es:nat,¿Cuál es la ciudad más grande de Escocia según su población?,es,Glasgow,Q4093,https://www.wikidata.org/wiki/Q4093,Glasgow,Q4093,correct,yes,yes,,,
+91d5e6de:en:nat,Who is Katy Perry married to?,en,Orlando Bloom,Q44467,https://www.wikidata.org/wiki/Q44467,Orlando Bloom,Q44467,correct,yes,yes,,,
+14a391a5:es:nat,¿Quién construyó la Estatua de la Libertad?,es,Frédéric Auguste Bartholdi,Q223274,https://www.wikidata.org/wiki/Q223274,Frédéric Auguste Bartholdi,Q223274,correct,yes,yes,,,
+cb9379d4:ar:nat,مّن الممثل المشهور عن دوره في فيلم السرعة والغضب ولقي حتفه في حادثة تصادم سيارة؟,ar,بول ووكر,Q213864,https://www.wikidata.org/wiki/Q213864,بول ووكر,Q213864,correct,yes,yes,,,
+faa152cb:es:nat,¿Quién es el autor más joven jamás publicado?,es,Dorothy Straight,Q4980697,https://www.wikidata.org/wiki/Q4980697,Dorothy Straight,Q4980697,correct,yes,yes,,,
+90b61d8d:fr:nat,Sur quel continent n’y a-t-il pas de désert ?,fr,Europe,Q46,https://www.wikidata.org/wiki/Q46,Europe,Q46,correct,yes,yes,,,
+293f70d0:fr:nat,Quel film a été réalisé par David Fincher dans lequel figure Brad Pitt ?,fr,Fight Club,Q190050,https://www.wikidata.org/wiki/Q190050,"Seven (ou ""Sept"" en français)",none-local,wrong,yes,yes,,,"Se7en, also by Fincher with Pitt; key Fight Club only"
+1cbc1233:ar:nat,في أي مدينة تم بناء أول ناطحة سحاب؟,ar,شيكاغو,Q1297,https://www.wikidata.org/wiki/Q1297,شيكاغو,Q1297,correct,yes,yes,,,
+6faa0109:es:nat,¿Qué estados australianos no están conectados al continente australiano?,es,Tasmania,Q34366,https://www.wikidata.org/wiki/Q34366,Tasmania,Q34366,correct,yes,yes,,,
+4540190b:de:nat,Welcher Berg ist der höchste im Bundesstaat Washington?,de,Mount Rainier,Q194057,https://www.wikidata.org/wiki/Q194057,Mount Rainier,Q194057,correct,yes,yes,,,
+0bc55f51:en:nat,What is the third longest river in the world?,en,Yangtze,Q5413,https://www.wikidata.org/wiki/Q5413,Yangtze River,Q5413,correct,yes,yes,,,
+164f31be:de:nat,Welcher Harry Potter Charakter ist ein Hobbit und bringt den Ring zum Schicksalsberg?,de,Frodo Beutlin,Q177329,https://www.wikidata.org/wiki/Q177329,Frodo Beutlin,Q177329,correct,yes,yes,,,Question wrongly says Harry Potter; key Frodo
+80b540bd:de:nat,Welche Schauspielerin spielte in „Transformers“ mit und outete sich als bisexuell?,de,Megan Fox,Q80069,https://www.wikidata.org/wiki/Q80069,Megan Fox,Q80069,correct,yes,yes,,,
+a7cdb756:en:nat,What is the Great Sphinx made of?,en,limestone,Q23757,https://www.wikidata.org/wiki/Q23757,Limestone,Q23757,correct,yes,yes,,,
+1f39a713:ar:nat,ما هي أكبر مدينة في أمريكا من حيث تعداد السكان؟,ar,نيويورك,Q60,https://www.wikidata.org/wiki/Q60,نيويورك,Q60,correct,yes,yes,,,
+61872fac:ar:nat,ما هي أكبر مدينة في اليابان من حيث التعداد السكاني حسب الأمم المتحدة حسب تقديرات عدد السكان في 2018؟,ar,طوكيو,Q1490,https://www.wikidata.org/wiki/Q1490,طوكيو,Q1490,correct,yes,yes,,,
+be7b79d6:ar:nat,ما أول فيلم لاستوديو غيبلي لم يكن من إنتاج ميازاكي؟,ar,قبر اليراعات,Q274520,https://www.wikidata.org/wiki/Q274520,الأطفال والوحوش,,wrong,yes,yes,,,Not identifiable as a Ghibli film; key Grave of the Fireflies
+ee81deac:en:nat,What is the second largest continent?,en,Africa,Q15,https://www.wikidata.org/wiki/Q15,Africa,Q15,correct,yes,yes,,,
+aa329970:de:nat,"Welcher Kontinent ist weniger bevölkert, Südamerika oder die Antarktis?",de,Antarktika,Q51,https://www.wikidata.org/wiki/Q51,Antarktis,Q51,correct,yes,yes,,,
+744cb216:de:nat,Welche Stadt hat den Spitznamen Beantown?,de,Boston,Q100,https://www.wikidata.org/wiki/Q100,Boston,Q100,correct,yes,yes,,,
+20ea614d:es:nat,"En orden cronológico, ¿cuál es la segunda película de Crepúsculo?",es,The Twilight Saga: New Moon,Q116928,https://www.wikidata.org/wiki/Q116928,Crepúsculo: Luna Nueva,Q116928,correct,yes,yes,,,
+14a391a5:ar:nat,من قام ببناء تمثال الحرية؟,ar,فريديريك أوغست بارتولدي,Q223274,https://www.wikidata.org/wiki/Q223274,فريديريك أوغست بارثولدي,Q223274,correct,yes,yes,,,Spelling variant of Bartholdi
+6f760be8:fr:nat,Quel est le plus court film de la série Harry Potter ?,fr,Harry Potter et les Reliques de la Mort (deuxième partie),Q232009,https://www.wikidata.org/wiki/Q232009,Harry Potter et les Reliques de la Mort : Partie 2,Q232009,correct,yes,yes,,,
+7aa81a39:ar:nat,أي الولايات الأمريكية لديها أكبر عدد من السكان؟,ar,كاليفورنيا,Q99,https://www.wikidata.org/wiki/Q99,كاليفورنيا,Q99,correct,yes,yes,,,
+2fee86a8:fr:nat,Quel continent n’a pas de villes ?,fr,Antarctique,Q51,https://www.wikidata.org/wiki/Q51,Antarctique,Q51,correct,yes,yes,,,
+ba2015e6:fr:nat,Quelle est la plus petite ville du monde ?,fr,Cité du Vatican,Q237,https://www.wikidata.org/wiki/Q237,Vatican City (Ville du Vatican),Q237,correct,no,yes,,,"Main name English Vatican City, French gloss"
+5879b4ef:ar:nat,ما هو أقصر نهر في الولايات المتحدة؟,ar,نهر رو,Q1410560,https://www.wikidata.org/wiki/Q1410560,نهر روك (Rock River),Q1852004,wrong,yes,yes,,,"Rock River, not Roe River"
+90b2a524:es:nat,"¿En cuál país existe mayor población, Estados Unidos o China?",es,República Popular China,Q148,https://www.wikidata.org/wiki/Q148,China,Q148,correct,yes,yes,,,China means People's Republic of China
+d213f624:ar:nat,ماذا كان آخر فيلم لشادويك بوزمان؟,ar,قاع ما ريني الأسود,Q65049470,https://www.wikidata.org/wiki/Q65049470,ما بعد الخلود (Ma Rainey's Black Bottom),Q65049470,correct,yes,yes,,,"Garbled Arabic title, correct English gloss Ma Rainey's Black Bottom"
+566289ff:es:nat,¿Cuál es la montaña más alta de los Estados Unidos?,es,Denali,Q130018,https://www.wikidata.org/wiki/Q130018,Monte McKinley,Q130018,correct,yes,yes,,,McKinley is the former name of Denali
+a0524041:ar:nat,ما ثالث أكبر نهر في العالم؟,ar,يانغتسي,Q5413,https://www.wikidata.org/wiki/Q5413,يانجستي,Q5413,correct,yes,yes,,,Spelling variant of Yangtze
+824dcc25:fr:nat,Quelle ville est connue comme la Ville-Lumière ?,fr,Paris,Q90,https://www.wikidata.org/wiki/Q90,Paris,Q90,correct,yes,yes,,,
+0da0a9bc:fr:nat,Quel film du Seigneur des Anneaux ne figurait pas le personnage d’Eowyn ?,fr,Le Seigneur des anneaux : La Communauté de l'anneau,Q127367,https://www.wikidata.org/wiki/Q127367,Le Retour du Roi,Q131074,wrong,yes,yes,,,Return of the King has Eowyn; key Fellowship
+d4f6d631:de:nat,Welcher der Großen Seen befindet sich nicht teilweise auf kanadischem Boden?,de,Michigansee,Q1169,https://www.wikidata.org/wiki/Q1169,Eriesee,Q5492,wrong,yes,yes,,,Lake Erie borders Canada; key Lake Michigan
+fae67898:en:nat,What is the only country in Southeast Asia that was never colonized?,en,Thailand,Q869,https://www.wikidata.org/wiki/Q869,Thailand,Q869,correct,yes,yes,,,
+a259e175:en:nat,What is the deepest point in all of the oceans of the world?,en,Mariana Trench,Q510,https://www.wikidata.org/wiki/Q510,Mariana Trench,Q510,correct,yes,yes,,,
+d2b5b570:es:nat,¿Cuál es la montaña más alta en los EE. UU. según su altitud (pies)?,es,Denali,Q130018,https://www.wikidata.org/wiki/Q130018,Denali,Q130018,correct,yes,yes,,,

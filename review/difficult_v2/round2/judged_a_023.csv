@@ -1,0 +1,34 @@
+cand_id,verdict,plausible,reason
+507af740:en:look3,wrong,yes,Names the river beside Detroit.
+507af740:en:look4,wrong,no,Names Detroit's American football team.
+507af740:es:look1,wrong,no,Names a jazz album.
+507af740:es:look2,wrong,no,Names Detroit's American football team.
+507af740:es:look3,wrong,yes,Names a motorsport complex in Aragon.
+507af740:es:look4,wrong,no,Names a basketball team.
+507af740:fr:look1,wrong,no,Names Detroit's American football team.
+507af740:fr:look2,wrong,no,Names Detroit's baseball team.
+507af740:fr:look3,wrong,no,Names Detroit's basketball team.
+507af740:fr:look4,wrong,no,Names a sporting event.
+405b7f13:en:look1,correct,yes,Recognized spelling of the author's surname.
+405b7f13:en:look2,correct,yes,The author's surname identifies him.
+405b7f13:en:look3,wrong,no,Names a bibliography of the author's work.
+405b7f13:en:look4,wrong,no,Names a collection of the author's manuscripts and notes.
+405b7f13:es:look1,wrong,no,Names a collection of the author's manuscripts and notes.
+405b7f13:fr:look1,correct,yes,The author's surname identifies him.
+405b7f13:fr:look2,wrong,no,Names a collection of the author's manuscripts and notes.
+4c8888da:de:look1,wrong,yes,Names a trumpeter with a similar name.
+4c8888da:de:look2,wrong,yes,Names a DJ with a similar stage name.
+4c8888da:de:look3,wrong,no,Names an Australian rugby player.
+4c8888da:de:look4,wrong,yes,Names Wahlberg's group as a whole.
+4c8888da:en:look1,wrong,yes,Names a trumpeter with a similar name.
+4c8888da:en:look2,wrong,no,Names a list of the actor's screen credits.
+4c8888da:en:look3,wrong,no,Names a comedy sketch about the actor.
+4c8888da:en:look4,wrong,no,Names a foundation associated with the actor.
+4c8888da:es:look1,wrong,yes,Names a trumpeter with a similar name.
+4c8888da:es:look2,wrong,no,Names a list of the actor's screen credits.
+4c8888da:es:look3,wrong,yes,Names a DJ with a similar stage name.
+4c8888da:es:look4,wrong,no,Names an Australian rugby player.
+4c8888da:fr:look1,wrong,yes,Names a trumpeter with a similar name.
+4c8888da:fr:look2,wrong,no,Names a list of the actor's screen credits.
+4c8888da:fr:look3,wrong,yes,Names a DJ with a similar stage name.
+4c8888da:fr:look4,wrong,no,Names an Australian rugby player.

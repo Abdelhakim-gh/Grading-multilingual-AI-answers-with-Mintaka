@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+c999b363:es:look4,wrong,no,German rock band
+c999b363:fr:look1,wrong,no,University in Tokyo
+c999b363:fr:look2,wrong,yes,Tokyo's metropolitan governing body
+c999b363:fr:look3,wrong,no,Tokyo tram system
+c999b363:fr:look4,wrong,no,Japanese television broadcaster
+b67659f6:ar:look1,correct,yes,Small misspelling of the Arabic title
+b67659f6:ar:look2,wrong,no,Libyan port town
+b67659f6:ar:look3,wrong,no,District in Aden
+b67659f6:de:look1,correct,yes,Original English title of King's novel
+b67659f6:en:look1,wrong,no,Unrelated title with no Overlook connection
+b67659f6:es:look1,wrong,yes,A separate title with a similar opening
+b67659f6:es:look2,wrong,yes,Different work with a similar Spanish title
+b67659f6:es:look3,wrong,yes,Similar English wording gives a different title
+082ed764:de:look1,wrong,yes,German title of a Captain America film
+082ed764:en:look1,ambiguous,yes,Could mean the second Avengers film or a comic issue
+082ed764:en:look2,wrong,no,Final promotional poster for the film
+082ed764:en:look3,wrong,no,Teaser poster for the film
+082ed764:en:look4,wrong,yes,Separate Captain America film featuring Avengers
+082ed764:es:look1,wrong,yes,Separate Captain America film featuring Avengers
+082ed764:fr:look1,wrong,yes,Separate Captain America film featuring Avengers
+af735686:ar:look1,wrong,no,Plural name for Amazon women
+af735686:ar:look2,correct,yes,Arabic transliteration of the river's Spanish and Portuguese name
+af735686:ar:look3,wrong,no,Refers to the Amazon women of legend
+af735686:ar:look4,wrong,yes,Names the Amazon rainforest
+af735686:de:look1,wrong,yes,Names the river's drainage basin
+af735686:de:look2,wrong,yes,Names the Amazon rainforest
+af735686:de:look3,wrong,yes,Names a South American administrative division
+af735686:de:look4,wrong,no,German word for an equestrian athlete
+af735686:en:look1,correct,yes,Minor spelling slip in the river's name
+af735686:en:look2,wrong,yes,Names the river's drainage basin
+af735686:en:look3,wrong,no,Names a video game about the Amazon
+af735686:en:look4,wrong,no,Names the plume of river water entering the ocean
+af735686:es:look1,correct,yes,The river's Spanish name with the final s omitted
+af735686:es:look2,wrong,yes,Names the broader Amazon region
+af735686:es:look3,wrong,no,Names an airport
+af735686:fr:look1,correct,yes,Adds a silent final s to the river's French name
+af735686:fr:look2,wrong,no,Scientific name for a genus of spiders
+af735686:fr:look3,wrong,no,Names a duck
+b64acbd4:es:look1,wrong,no,Names a combat sports club
+b64acbd4:es:look2,wrong,yes,A separate book analyzing the film
+b64acbd4:es:look3,wrong,no,Unrelated Simpsons episode
+b64acbd4:fr:look1,wrong,yes,Comic book sequel to the original novel
+b64acbd4:fr:look2,wrong,no,Unrelated title with no clear connection to the adaptation
+2d65c2ef:de:look1,wrong,no,Names the film's musical score
+2d65c2ef:de:look2,wrong,no,Names the film's soundtrack album
+2d65c2ef:en:look1,wrong,no,Describes soundtrack releases for the film
+2d65c2ef:en:look2,wrong,no,Names the film's musical score
+2d65c2ef:en:look3,wrong,no,Names the film's soundtrack album
+2d65c2ef:es:look1,wrong,no,Names the film's musical score
+2d65c2ef:es:look2,wrong,no,Names the film's soundtrack album
+2d65c2ef:fr:look1,wrong,no,Names the film's musical score
+2d65c2ef:fr:look2,wrong,no,Names the film's soundtrack album
+b0332ca2:ar:look1,wrong,yes,Oregon City is a city within the state
+b0332ca2:ar:look2,wrong,no,Names a correctional institution
+b0332ca2:ar:look3,wrong,no,Names a French commune
+b0332ca2:de:look1,wrong,no,Names a French football club
+b0332ca2:de:look2,wrong,no,Names a university in Oregon
+b0332ca2:de:look3,wrong,no,Names an unrelated organization
+b0332ca2:de:look4,wrong,no,Names a university in Oregon
+b0332ca2:en:look1,wrong,no,Unrelated name usually referring to the constellation

@@ -1,0 +1,295 @@
+cand_id,verdict,plausible,reason
+0368e873:de:look1,correct,yes,Tony Stark's full given name and surname
+0368e873:de:look2,correct,yes,The epithet identifies Iron Man in this context
+0368e873:de:look3,wrong,yes,Different superhero name
+0368e873:de:look4,wrong,no,Stage name of a rapper
+054a6ac1:de:look1,correct,yes,Full name of Daniel Radcliffe
+054a6ac1:de:look2,wrong,no,Physician unrelated to the Harry Potter series
+054a6ac1:de:look3,wrong,no,Biographical title about the actor
+05adc3d4:de:look1,wrong,yes,American suffragist with a similar name
+05adc3d4:de:look2,wrong,yes,A different English noblewoman with similar family names
+06ac9d7e:de:look1,correct,yes,Minor misspelling of Arya Stark
+06e90b1b:de:look1,wrong,no,Names a hockey team.
+06e90b1b:de:look2,wrong,yes,Names the delta at the river's mouth.
+06e90b1b:de:look3,wrong,yes,Names the valley surrounding the river.
+06e90b1b:de:look4,wrong,no,Names a county.
+07cc7c15:de:look1,wrong,no,Depp's list of screen credits
+07cc7c15:de:look2,wrong,no,Names a lawsuit
+07cc7c15:de:look3,wrong,no,Title about another role
+082ed764:de:look1,wrong,yes,German title of a Captain America film
+0a26774e:de:look1,wrong,yes,This names the first film adaptation.
+0a26774e:de:look2,wrong,yes,This names the second film adaptation.
+14901455:de:look1,wrong,no,Podcast about the epic
+14901455:de:look2,wrong,no,Sanskrit poet written in Devanagari
+169af776:de:look1,wrong,yes,German title of the animated adaptation.
+169af776:de:look2,wrong,yes,This specifies a stage adaptation in dialect.
+169af776:de:look3,wrong,no,This refers to the practice of raising animals.
+1af94118:de:look1,wrong,no,Name of a literary award.
+1af94118:de:look2,wrong,no,Second part of a television story.
+1af94118:de:look3,wrong,no,First part of a television story.
+1ff38950:de:look1,wrong,yes,Stage name of the Roots guitarist
+1ff38950:de:look2,wrong,yes,Names a different person with the same given name
+2023362f:de:look1,wrong,no,Spanish adjective with no established Brazilian region name here.
+2023362f:de:look2,correct,yes,Short form for the northern option.
+2023362f:de:look3,correct,yes,English rendering of the northern option.
+2023362f:de:look4,wrong,no,This specifies northern Uganda.
+2225f784:de:look1,wrong,no,Names Seattle's Mariners baseball team.
+2225f784:de:look2,wrong,no,Seattle soccer team
+2225f784:de:look3,wrong,no,Seattle football team
+2225f784:de:look4,wrong,no,Art museum in Seattle
+24d536ed:de:look1,wrong,no,Names the first season of a television series.
+24d536ed:de:look2,wrong,no,Names the fourth season of a television series.
+24d536ed:de:look3,wrong,no,Names the second season of a television series.
+24d536ed:de:look4,wrong,no,Names the third season of a television series.
+278cae5c:de:look1,correct,yes,Original English title of the same film.
+278cae5c:de:look2,correct,yes,Same German film title with different punctuation.
+2cc1a1f6:de:look1,wrong,no,Names a university in Tokyo
+2cc1a1f6:de:look2,wrong,no,Names Tokyo Station
+2cc1a1f6:de:look3,wrong,no,Names a German band
+2cc1a1f6:de:look4,wrong,no,Names a university in Tokyo
+2d65c2ef:de:look1,wrong,no,Names the film's musical score
+2d65c2ef:de:look2,wrong,no,Names the film's soundtrack album
+2ec551ed:de:look1,wrong,yes,Subsidiary summit of Lhotse.
+2ec551ed:de:look2,wrong,yes,Subsidiary summit of Lhotse.
+2ec551ed:de:look3,wrong,no,Personal name.
+2edd3bca:de:look1,wrong,yes,Danny Brown is a different named person
+2edd3bca:de:look2,correct,yes,Expanded first name and a minor surname misspelling
+2edd3bca:de:look3,wrong,yes,Names a different Daniel Brown
+2f724f11:de:look1,wrong,no,Catalogue label for the first television season
+2f724f11:de:look2,wrong,no,Catalogue label for the second television season
+2f724f11:de:look3,wrong,no,Catalogue label for the third television season
+303ebc86:de:look1,correct,yes,Variant spelling of the mountain's name.
+303ebc86:de:look2,wrong,no,Names a glacier on the mountain.
+303ebc86:de:look3,wrong,yes,Specifies the south summit.
+303ebc86:de:look4,wrong,yes,Specifies the west summit.
+35025fea:de:look1,wrong,yes,Confusable title with a different noun.
+35025fea:de:look2,ambiguous,yes,Television title also reads as author attribution plus novel title.
+35025fea:de:look3,wrong,no,Newspaper title unrelated to the novel.
+35025fea:de:look4,wrong,no,Horticulture reference work unrelated to the novel.
+362de701:de:look1,correct,yes,Doubled consonant in the German name for Canada
+362de701:de:look2,wrong,no,Unrelated word with no country reference
+362de701:de:look3,wrong,no,Means approximately
+362de701:de:look4,wrong,no,Names the Catalan language
+395de9c1:de:look1,wrong,no,Generic description of a fictional character
+395de9c1:de:look2,wrong,no,Generic description of the fictional characters
+395de9c1:de:look3,wrong,no,Refers to the broader fictional universe
+399a0e89:de:look1,correct,yes,Minor misspelling of Kenobi in this context.
+399a0e89:de:look2,wrong,yes,"Names a Cenobite, a figure from Hellraiser."
+399a0e89:de:look3,wrong,yes,Refers to Obi-Wan Kenobi's brother.
+399a0e89:de:look4,wrong,yes,Names a game designer who adopted Kenobi's surname.
+3a0a9ef4:de:look1,wrong,yes,German title of Fleming's novel.
+3a0a9ef4:de:look2,wrong,yes,A German television film with the same subtitle.
+3a0a9ef4:de:look3,wrong,yes,A German television episode with the same subtitle.
+3a0a9ef4:de:look4,wrong,yes,Names the audio graphic novel adaptation.
+3c19a6a5:de:look1,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:de:look2,wrong,yes,Names Episode VIII.
+3c19a6a5:de:look3,wrong,no,Names a behind-the-scenes feature about the droid.
+3c19a6a5:de:look4,wrong,yes,Names a Simpsons short with a similar title.
+42c55b4e:de:look1,wrong,no,Names the Egyptian Bazaar
+42c55b4e:de:look2,wrong,no,German adjective meaning Egyptian
+42c55b4e:de:look3,wrong,yes,Refers to ancient Egypt
+42c55b4e:de:look4,wrong,no,Means an Egyptologist
+430bff30:de:look1,wrong,yes,Hillman is a different surname
+430bff30:de:look2,wrong,yes,Hillock is a different surname
+430bff30:de:look3,wrong,yes,Joe Hill Louis was a blues musician
+473d676a:de:look1,wrong,yes,Names the valley that contains the city.
+473d676a:de:look2,wrong,no,Names an American football team.
+4c8888da:de:look1,wrong,yes,Names a trumpeter with a similar name.
+4c8888da:de:look2,wrong,yes,Names a DJ with a similar stage name.
+4c8888da:de:look3,wrong,no,Names an Australian rugby player.
+4c8888da:de:look4,wrong,yes,Names Wahlberg's group as a whole.
+4caf1d97:de:look1,wrong,yes,"Names a different person, an art historian."
+4d3a7c68:de:look1,wrong,no,German word for son
+4d3a7c68:de:look2,wrong,yes,Name of a legendary Hawaiian navigator and a canoe
+4d3a7c68:de:look3,wrong,no,Unrelated virus abbreviation
+4d3a7c68:de:look4,wrong,yes,Hawaiian language name or adjective
+4ff2bfb7:de:look1,wrong,yes,Names the film The Desolation of Smaug.
+4ff2bfb7:de:look2,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:de:look3,wrong,yes,Names the film The Battle of the Five Armies.
+4ff2bfb7:de:look4,wrong,no,Names a Middle-earth tabletop game.
+507af740:de:look1,wrong,no,Names a squash tournament.
+507af740:de:look2,wrong,no,Names a jazz album.
+507af740:de:look3,wrong,yes,Names the river beside Detroit.
+507af740:de:look4,wrong,yes,Names Detroit's American football team.
+5620e140:de:look1,wrong,yes,Anniversary reunion special with a Harry Potter title
+56ef7c69:de:look1,wrong,no,Name of a Quebec political party
+56ef7c69:de:look2,wrong,no,Quebec's legislative assembly
+56ef7c69:de:look3,wrong,no,Name of a regional variety of French
+56ef7c69:de:look4,wrong,no,Quebec's heritage register
+5990982f:de:look1,wrong,no,The German question asks for a date of death.
+5990982f:de:look2,wrong,no,A city name cannot give the requested date of death.
+5990982f:de:look3,wrong,no,Names an apostle when the German question asks for a date.
+5990982f:de:look4,wrong,no,Names a settler when the German question asks for a date.
+61eb1e66:de:look1,correct,yes,Minor pluralization of the building name.
+61eb1e66:de:look2,wrong,no,Television season designation unrelated to the building.
+61eb1e66:de:look3,wrong,no,Term for a three event competition.
+6b5e1f02:de:look1,wrong,no,German word for a file
+6b5e1f02:de:look2,wrong,no,Unrelated German word meaning active
+6b5e1f02:de:look3,wrong,no,German word for a motorway interchange
+6b5e1f02:de:look4,wrong,no,Grammatical case
+6b8156db:de:look1,wrong,no,A scientific genus name
+6b8156db:de:look2,wrong,yes,The western part of the island
+6b8156db:de:look3,wrong,no,A Dutch street name
+6b8156db:de:look4,wrong,no,A Dutch square name
+6daba93f:de:look1,wrong,yes,Different screen title easily confused with Marvel’s Blade or Iron Man.
+6daba93f:de:look2,wrong,yes,German title of an Iron Man animated series.
+6f0a4de4:de:look1,wrong,no,Names the actor's filmography.
+6f0a4de4:de:look2,wrong,no,Refers to a dispute involving the actor.
+6f0a4de4:de:look3,wrong,no,Title about a different role of the actor.
+70f73011:de:look1,wrong,yes,Names a senior United States Navy position.
+70f73011:de:look2,wrong,yes,Names a senior United States Coast Guard position.
+70f73011:de:look3,wrong,yes,Names a general military rank.
+72d1e6dd:de:look1,wrong,yes,Original English title of the second film.
+72d1e6dd:de:look2,wrong,yes,Original English title of the third film.
+72d1e6dd:de:look3,wrong,yes,German title of the third film.
+72d1e6dd:de:look4,correct,yes,German film title with the article omitted.
+75fc7534:de:look1,wrong,yes,The actor's father bore the senior suffix
+75fc7534:de:look2,wrong,no,Listing of the actor's recordings
+75fc7534:de:look3,wrong,no,Dancehall duo with a member using the actor's name
+76b5b8aa:de:alt1,correct,yes,Tom Cruise's full birth name
+76b5b8aa:de:look1,wrong,yes,Names the actor's father.
+76b5b8aa:de:look2,wrong,no,Names a song about the actor.
+7db58b99:de:look1,wrong,no,Demonym for someone from Russia.
+7db58b99:de:look2,wrong,yes,Names the historical Russian Empire.
+7db58b99:de:look3,wrong,no,Adjective or language name.
+7db58b99:de:look4,wrong,no,Abbreviation for a radio identification technology.
+84d83120:de:look1,wrong,no,Military operation.
+84d83120:de:look2,wrong,yes,First part of the film adaptation.
+84d83120:de:look3,wrong,yes,Second part of the film adaptation.
+86ca992c:de:look1,wrong,no,Title of a film based on Heinlein's novel
+87615bbd:de:look1,wrong,yes,Different Superman film from 1951.
+896a3a13:de:look1,wrong,yes,Names a painted self-portrait.
+896a3a13:de:look2,wrong,no,Names a portrait of Joseph Hasslwander.
+896a3a13:de:look3,wrong,no,Names a portrait of Heinrich Hansjakob.
+896a3a13:de:look4,wrong,no,Names a portrait of Gustav Friedrich Waagen.
+8ce82235:de:alt1,correct,yes,Daniel Craig's full name
+8ce82235:de:look1,ambiguous,yes,Matches the actor's name except for the conflicting middle initial
+8ce82235:de:look2,correct,yes,Dan is a familiar short form of Daniel
+8ce82235:de:look3,wrong,yes,The full name identifies a different person
+8ce82235:de:look4,wrong,yes,The full name identifies a different person
+946893d5:de:look1,ambiguous,yes,Could mean Scholastic or the academic publishing services company.
+946893d5:de:look2,correct,yes,Plausible German phonetic spelling of the publisher's name.
+946893d5:de:look3,wrong,yes,Names a reference database on scholastic philosophy.
+946893d5:de:look4,wrong,no,Names an unrelated person.
+98931fad:de:look1,wrong,no,Istanbul's urban rail network
+98931fad:de:look2,wrong,yes,University in Istanbul
+98931fad:de:look3,correct,yes,Historical German name for Istanbul
+98931fad:de:look4,wrong,yes,Metropolitan municipality administering the wider area
+9fe7e72a:de:look1,wrong,yes,The actress's mother and namesake
+9fe7e72a:de:look2,wrong,no,Title of a documentary about the actress
+9fe7e72a:de:look3,wrong,no,A list of the actress's film credits
+a60bcc70:de:look1,wrong,yes,Names a similarly named art historian
+a7657b1b:de:look1,wrong,yes,Names only the first season.
+a7657b1b:de:look2,wrong,yes,Names only the second season.
+a7657b1b:de:look3,wrong,yes,Names only the third season.
+a7657b1b:de:look4,wrong,yes,Names only the fifth season.
+ab083e49:de:alt1,correct,yes,Tibetan name for Mount Everest
+ab083e49:de:alt2,correct,yes,Chinese romanization of the name for Mount Everest
+ab083e49:de:alt3,correct,yes,Nepali name for Mount Everest
+ab083e49:de:look1,wrong,no,Names a trek on or near Everest
+ab083e49:de:look2,wrong,no,Names a television channel
+ab083e49:de:look3,wrong,yes,Names the national park containing Everest's southern side
+ab083e49:de:look4,wrong,no,Scientific species name
+ac27c3b8:de:look1,correct,yes,Historical Dutch name of New York City.
+ac27c3b8:de:look2,wrong,no,Code-like text gives no recognizable city name.
+ac27c3b8:de:look3,wrong,no,A demonym for someone from New York.
+ac27c3b8:de:look4,wrong,no,Names a pop album.
+af735686:de:look1,wrong,yes,Names the river's drainage basin
+af735686:de:look2,wrong,yes,Names the Amazon rainforest
+af735686:de:look3,wrong,yes,Names a South American administrative division
+af735686:de:look4,wrong,no,German word for an equestrian athlete
+b0332ca2:de:look1,wrong,no,Names a French football club
+b0332ca2:de:look2,wrong,no,Names a university in Oregon
+b0332ca2:de:look3,wrong,no,Names an unrelated organization
+b0332ca2:de:look4,wrong,no,Names a university in Oregon
+b44df782:de:look1,wrong,no,Names a Middle-earth tabletop strategy game.
+b5a20432:de:look1,wrong,no,Personal name.
+b5a20432:de:look2,wrong,no,Personal name.
+b5a20432:de:look3,wrong,no,Automobile manufacturer.
+b67659f6:de:look1,correct,yes,Original English title of King's novel
+b6b6a712:de:look1,wrong,no,Names a street
+b9c1239f:de:look1,wrong,no,This names a Himalayan yew.
+b9c1239f:de:look2,wrong,no,This names a Himalayan cedar.
+b9c1239f:de:look3,wrong,no,This names a Himalayan fir.
+b9c1239f:de:look4,wrong,no,This names a Himalayan spruce.
+b9ef3f9d:de:look1,ambiguous,yes,Could mean the 2009 film or the shortened 1979 title
+b9ef3f9d:de:look2,wrong,yes,Title of a later Star Trek film
+b9ef3f9d:de:look3,wrong,yes,Title of a later Star Trek film
+b9ef3f9d:de:look4,wrong,yes,Title of a later Star Trek film
+bb1f99e2:de:look1,wrong,yes,Names Brazil's capital city
+bb1f99e2:de:look2,wrong,no,Names a football club
+bb1f99e2:de:look3,wrong,yes,Names the former empire that predates the statue
+bb1f99e2:de:look4,wrong,no,Names an unrelated European city
+bcb4e4d7:de:look1,wrong,yes,Subtitle identifies a related video game
+bcb4e4d7:de:look2,wrong,yes,German title of the board game
+bccea539:de:look1,wrong,yes,Names Mark Twain's wife
+bccea539:de:look2,wrong,no,Rose cultivar named for Twain
+bccea539:de:look3,wrong,no,Award named for Twain
+bfe59e33:de:look1,correct,yes,Hyphenation and capitalization vary without changing the film title.
+bfe59e33:de:look2,wrong,no,Names an architecture firm unrelated to the film.
+bfe59e33:de:look3,wrong,yes,Names the city where the film is set.
+c2afeaa4:de:look1,correct,yes,Established nickname of California.
+c2afeaa4:de:look2,wrong,no,Names a chemical element.
+c2afeaa4:de:look3,wrong,no,Names an unrelated city.
+c2afeaa4:de:look4,wrong,no,Scientific name of a bird.
+c999b363:de:look1,wrong,no,University in Tokyo
+c999b363:de:look2,wrong,no,Railway station in Tokyo
+c999b363:de:look3,wrong,no,Name of a band
+c999b363:de:look4,wrong,no,University in Tokyo
+ccfda890:de:look1,wrong,yes,Video game from the same franchise.
+ccfda890:de:look2,wrong,yes,German title of the Tim Powers novel.
+d454d46a:de:look1,wrong,no,German word for son
+d454d46a:de:look2,wrong,yes,Names a legendary Hawaiian navigator
+d454d46a:de:look3,wrong,no,Acronym for a virus
+d454d46a:de:look4,wrong,yes,Names the language or means Hawaiian
+d69279ca:de:look1,wrong,no,Title of a home improvement show.
+d8c4cbef:de:look1,wrong,no,A personal given name
+d8c4cbef:de:look2,wrong,no,A personal given name
+d8c4cbef:de:look3,wrong,no,German word for woman
+d8c4cbef:de:look4,wrong,no,French given name
+d95e15ff:de:alt1,correct,yes,German name for the saga in this comparison
+d95e15ff:de:look1,wrong,yes,Names an animated spinoff.
+d95e15ff:de:look2,wrong,no,Means a Star Wars character or figurine.
+d95e15ff:de:look3,correct,yes,Refers to the franchise in this comparison.
+d95e15ff:de:look4,wrong,no,Names an episode of a German crime series.
+d9f6fe84:de:look1,wrong,yes,The final vowel forms a surname or adjective derived from Damavand.
+d9f6fe84:de:look2,wrong,no,Names an Iranian naval vessel.
+d9f6fe84:de:look3,wrong,no,A photo caption describing a view of the mountain.
+dc57d98a:de:look1,correct,yes,Spelling variant of the German title
+e164dd0c:de:alt1,correct,no,Two-letter country code for India
+e164dd0c:de:alt2,correct,no,Three-letter country code for India
+e164dd0c:de:alt3,correct,yes,English name of the same country
+e164dd0c:de:look1,correct,yes,"Sanskrit form of Bharat, another name for India."
+e164dd0c:de:look2,wrong,yes,Names a similarly spelled US state.
+e164dd0c:de:look3,wrong,no,Names a chemical element.
+e164dd0c:de:look4,wrong,yes,German demonym for a person from India
+e433a29c:de:look1,wrong,no,Names a foundation concerned with tuition fees.
+e433a29c:de:look2,wrong,yes,Restricts tuition fees to Germany.
+e433a29c:de:look3,wrong,no,Asks whether only outsiders pay tuition fees.
+e433a29c:de:look4,wrong,no,Reports a tuition fee decision for Hesse.
+e82e6399:de:look1,wrong,no,Unrelated neuroscience term
+e974a203:de:look1,wrong,yes,Marcia B. Hall is a different author
+e993d5ec:de:look1,wrong,no,Explicitly names the Harry Potter video games
+e993d5ec:de:look2,wrong,yes,Describes the fictional world depicted in the novels
+e993d5ec:de:look3,wrong,yes,Names the first novel in the series
+e993d5ec:de:look4,wrong,no,Names an Indian state unrelated to either series
+ec497230:de:look1,wrong,no,Television name
+ec497230:de:look2,wrong,no,Unrelated surname
+ec497230:de:look3,wrong,no,Name of a mollusk or ancient garment
+ec497230:de:look4,wrong,yes,Metropolitan district includes the city and surrounding parishes
+ee549ecc:de:alt1,correct,yes,Playwright's full name including his middle name
+ee549ecc:de:alt2,correct,yes,Same name with a straight apostrophe
+ee549ecc:de:alt3,correct,yes,Playwright's name with his middle initial
+ee549ecc:de:look1,wrong,yes,Names the playwright's son.
+ee549ecc:de:look2,wrong,no,Names a theater honoring the playwright.
+ee549ecc:de:look3,wrong,no,Names a historic site associated with the playwright.
+ee549ecc:de:look4,wrong,no,Names a scholarship.
+ef22084b:de:look1,wrong,yes,Names a strategy video game adaptation.
+ef22084b:de:look2,wrong,yes,Names the board game adaptation.
+f37ab089:de:look1,wrong,no,Names a route or street.
+f845bb2e:de:look1,wrong,yes,Brazil's capital city
+f845bb2e:de:look2,wrong,no,Brazilian football club
+f845bb2e:de:look3,wrong,yes,Historical Brazilian empire
+f845bb2e:de:look4,wrong,no,Capital city of Slovakia
+f973eaab:de:look1,wrong,yes,Names the wider valley around Las Vegas
+f973eaab:de:look2,wrong,no,Names a professional American football team

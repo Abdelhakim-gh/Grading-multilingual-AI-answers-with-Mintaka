@@ -1,0 +1,64 @@
+# Main-run configuration (test split). Sampling values are fixed now; the rest is frozen after the trial.
+run_name: main
+seed: 20261119
+languages: [en, fr, ar, de, es]
+topics: {books: books, geography: geography, films: movies}
+
+paths:
+  mintaka_test: data/raw/mintaka/mintaka_test.json
+  mintaka_dev: data/raw/mintaka/mintaka_dev.json
+  frozen: data/frozen
+  wikidata: data/wikidata
+  results: results/main
+  review: review
+  logs: logs
+  prompts: code/prompts
+
+http:
+  user_agent: "mgrade-research/0.1 (academic study)"
+  min_delay_s: 1.0
+  timeout_s: 30
+  retries: 5
+  wikidata_api: https://www.wikidata.org/w/api.php
+  maxlag: 5
+  search_limit: 10
+
+sample:                       # design file section 3
+  pool: complete_names        # the 741 questions
+  part_b: {books: 67, geography: 67, films: 66}
+  part_a: {books: 100, geography: 100, films: 100}
+  part_a_fill: equal_from_other_topics
+  flags: [shared_name, low_fame, name_varies, ar_multi]
+  low_fame_threshold: median_sitelinks_of_eligible_test
+  writers: [gemma, qwen, aya]
+  shared_subsample: {part_a: 120, part_b: 80}
+
+ollama:
+  url: http://localhost:11434
+  models:
+    gemma: gemma4:12b
+    qwen: qwen3.5:9b
+    aya: aya-expanse:8b
+  options: {temperature: 0, seed: 20261119, think: false}
+  num_predict: {writer: 32, marker: 16}
+  keep_alive: 30m
+  prompt_version: v0          # frozen (plans/03-main-run-plan.md); trial gates passed with no prompt change
+  design: full                # trial: 1.38 s per call, under the 5.5 s limit
+
+difficult:
+  answers: 300
+  key_test_items: 100
+  wording_test_items: 100
+  key_versions: [real, none, swap]
+
+names:
+  rules: [exact, rules_v1]
+  cross_language_labels: false
+
+review:
+  sample_size: 300
+  checker: graders            # true grades by Grader A, blind; Grader B grades 50
+  min_all_agree_share: 0.25
+  bootstrap_draws: 10000
+
+h1_error_limit_per_100: 1.0   # fixed before any run; judged on the upper end of the bootstrap range

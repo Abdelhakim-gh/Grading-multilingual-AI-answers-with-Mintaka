@@ -1,0 +1,362 @@
+cand_id,verdict,plausible,reason
+0368e873:en:look1,correct,yes,Minor misspelling of the character's surname
+0368e873:en:look2,correct,yes,Extra s in the character's surname
+0368e873:en:look3,correct,yes,Identifiable as Anthony Stark despite the wrong middle initial
+0368e873:en:look4,wrong,yes,Title of the third Iron Man film
+054a6ac1:en:look1,correct,yes,Full name of Daniel Radcliffe
+054a6ac1:en:look2,wrong,no,Physician unrelated to the Harry Potter series
+054a6ac1:en:look3,wrong,no,Pairs the actor with an unrelated singer
+054a6ac1:en:look4,wrong,no,Title for a list of the actor's roles
+05adc3d4:en:look1,correct,yes,Variant spelling of her first married name
+05adc3d4:en:look2,wrong,yes,Nursing researcher with a similar name
+05adc3d4:en:look3,wrong,yes,A different woman from the Stafford family
+05adc3d4:en:look4,wrong,yes,American suffragist with a similar name
+06ac9d7e:en:look1,correct,yes,Minor misspelling of Arya Stark
+06ac9d7e:en:look2,wrong,no,Names a Buddhist philosopher outside the series
+06ac9d7e:en:look3,wrong,no,Names a group of peoples
+06ac9d7e:en:look4,wrong,no,Names a genus of leafhoppers
+06e90b1b:en:look1,wrong,no,This phrase names something other than the river.
+06e90b1b:en:look2,wrong,no,The adjectival form does not name the river.
+06e90b1b:en:look3,wrong,no,Names a nursing publication.
+06e90b1b:en:look4,wrong,no,Names a hockey team.
+07cc7c15:en:look1,wrong,yes,Name used by the actor's son
+07cc7c15:en:look2,wrong,no,Names a corporation
+07cc7c15:en:look3,wrong,no,Depp's list of screen credits
+07cc7c15:en:look4,wrong,no,Phrase about Depp appearing in a different film
+082ed764:en:look1,ambiguous,yes,Could mean the second Avengers film or a comic issue
+082ed764:en:look2,wrong,no,Final promotional poster for the film
+082ed764:en:look3,wrong,no,Teaser poster for the film
+082ed764:en:look4,wrong,yes,Separate Captain America film featuring Avengers
+0a26774e:en:look1,wrong,yes,This names the first film adaptation.
+0a26774e:en:look2,wrong,yes,This names the second film adaptation.
+0d3ac714:en:look1,wrong,yes,Similar geographical name for a stream in Kazakhstan
+0d3ac714:en:look2,wrong,yes,Glacier associated with the mountain is a separate geographical feature
+14901455:en:look1,correct,yes,Same epic with the English article
+14901455:en:look2,wrong,no,Podcast about the epic
+14901455:en:look3,wrong,yes,Sanskrit poet whose name could be mistaken for a title
+14901455:en:look4,wrong,yes,Company name that resembles an extended title of the epic
+169af776:en:alt1,correct,yes,Full title of Orwell's novella
+169af776:en:alt2,correct,yes,Same title with an added article
+169af776:en:alt3,correct,yes,Names the novella and its author
+169af776:en:look1,wrong,no,This refers to the practice of raising animals.
+169af776:en:look2,wrong,yes,Manor Farm is the setting within Orwell's book.
+169af776:en:look3,wrong,no,The added Botha reference identifies a different work.
+169af776:en:look4,wrong,no,This names a separate discussion of genetic discrimination.
+1af94118:en:look1,wrong,no,Park named for the author.
+1af94118:en:look2,wrong,no,House associated with the author.
+1af94118:en:look3,wrong,no,Museum dedicated to the author.
+1af94118:en:look4,wrong,no,Episode title using the author’s name.
+1ff38950:en:look1,wrong,no,Names an award dedicated to the actor
+1ff38950:en:look2,wrong,yes,Names the Roots guitarist
+1ff38950:en:look3,wrong,no,Names a theatre dedicated to the actor
+1ff38950:en:look4,wrong,yes,Names a different Kirk with a different surname
+2023362f:en:look1,correct,yes,The Portuguese name with an English regional descriptor.
+2023362f:en:look2,correct,yes,Short form for the northern option.
+2023362f:en:look3,wrong,no,The country qualifier places the region in Jordan.
+2023362f:en:look4,wrong,no,This names a league.
+2225f784:en:look1,wrong,no,Audition listing that specifies Seattle as the location
+2225f784:en:look2,wrong,no,Demonym for Seattle residents
+2225f784:en:look3,wrong,no,Seattle baseball team
+2225f784:en:look4,wrong,no,Historical person for whom the city was named
+234bfa40:en:look1,wrong,yes,Names a video game with a similar title.
+234bfa40:en:look2,wrong,no,Names an unrelated episode of Borgen.
+278cae5c:en:look1,correct,yes,Same film title with different punctuation.
+278cae5c:en:look2,wrong,no,This is a headline about the film's box office debut.
+2cc1a1f6:en:look1,wrong,no,Title of a city building video game
+2cc1a1f6:en:look2,wrong,no,Names an art museum in Tokyo
+2cc1a1f6:en:look3,wrong,yes,Names a different Asian locality
+2cc1a1f6:en:look4,wrong,no,Given name with no apparent geographic connection
+2d65c2ef:en:look1,wrong,no,Describes soundtrack releases for the film
+2d65c2ef:en:look2,wrong,no,Names the film's musical score
+2d65c2ef:en:look3,wrong,no,Names the film's soundtrack album
+2ec551ed:en:look1,wrong,yes,Subsidiary summit of Lhotse.
+2ec551ed:en:look2,wrong,yes,Subsidiary summit of Lhotse.
+2ec551ed:en:look3,wrong,no,Glacier associated with Lhotse.
+2ec551ed:en:look4,wrong,no,Names a hostel
+2edd3bca:en:look1,wrong,yes,Danny Brown is a different named person
+2edd3bca:en:look2,correct,yes,Daniel Gerhard Brown with his middle name initialed
+2f724f11:en:look1,wrong,no,Names the Telltale video game
+303ebc86:en:look1,correct,yes,Variant spelling of the mountain's name.
+303ebc86:en:look2,wrong,yes,Specifies the west summit.
+303ebc86:en:look3,wrong,yes,Specifies the south summit.
+303ebc86:en:look4,ambiguous,yes,Unclear whether Gandhe denotes another place or modifies the name.
+35025fea:en:look1,wrong,yes,Confusable title with a different noun.
+35025fea:en:look2,wrong,yes,Names standing stones in a distinct title.
+35025fea:en:look3,wrong,no,Newspaper title unrelated to the novel.
+362de701:en:look1,wrong,no,Names a language or demonym
+362de701:en:look2,wrong,yes,Names the Australian capital
+362de701:en:look3,wrong,no,Means approximately
+362de701:en:look4,wrong,yes,Names a different country
+395de9c1:en:look1,wrong,no,Names a food item
+395de9c1:en:look2,wrong,no,Refers to the fan community
+395de9c1:en:look3,wrong,no,Generic description of a fictional character
+395de9c1:en:look4,wrong,yes,Names a related roleplaying game
+399a0e89:en:look1,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+399a0e89:en:look2,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+399a0e89:en:look3,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+399a0e89:en:look4,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+3a0a9ef4:en:look1,wrong,yes,Names the audio graphic novel adaptation.
+3a0a9ef4:en:look2,wrong,no,Names a Korean television series unrelated to James Bond.
+3c19a6a5:en:look1,wrong,yes,Names Episode VIII.
+3c19a6a5:en:look2,wrong,no,Names a school.
+3c19a6a5:en:look3,wrong,yes,Names a Simpsons short with a similar title.
+3c19a6a5:en:look4,wrong,no,Names a behind-the-scenes feature about the droid.
+3fec5e60:en:look1,wrong,no,Paired guest names
+3fec5e60:en:look2,wrong,no,A list of the actor's film credits
+4055dbdc:en:look1,wrong,no,Pairs Affleck with Nelly in an unrelated billing.
+4055dbdc:en:look2,wrong,no,Names a monologue.
+4055dbdc:en:look3,wrong,no,Pairs Affleck with a band in an unrelated billing.
+4055dbdc:en:look4,wrong,no,Pairs Affleck with David Cook in an unrelated billing.
+405b7f13:en:look1,correct,yes,Recognized spelling of the author's surname.
+405b7f13:en:look2,correct,yes,The author's surname identifies him.
+405b7f13:en:look3,wrong,no,Names a bibliography of the author's work.
+405b7f13:en:look4,wrong,no,Names a collection of the author's manuscripts and notes.
+42c55b4e:en:look1,correct,yes,Variant of the Arabic name for Egypt
+42c55b4e:en:look2,wrong,no,Ordinary word for an egg
+42c55b4e:en:look3,wrong,no,Describes the history of Egypt
+42c55b4e:en:look4,wrong,yes,Names a city in Libya
+430bff30:en:alt1,correct,yes,Combines the author's pen name with his family name
+430bff30:en:alt2,correct,yes,Recognizable misspelling of Joe Hill
+430bff30:en:look1,correct,yes,Minor spelling variation of Joe Hill
+430bff30:en:look2,wrong,yes,Hillock is a different surname
+430bff30:en:look3,wrong,yes,Hiller is a different surname
+430bff30:en:look4,wrong,yes,Hilder is a different surname
+473d676a:en:look1,wrong,no,Basin City names a different place.
+473d676a:en:look2,wrong,no,Names the municipal building.
+473d676a:en:look3,wrong,no,Names the city's data portal.
+473d676a:en:look4,wrong,no,Names a film soundtrack.
+4c8888da:en:look1,wrong,yes,Names a trumpeter with a similar name.
+4c8888da:en:look2,wrong,no,Names a list of the actor's screen credits.
+4c8888da:en:look3,wrong,no,Names a comedy sketch about the actor.
+4c8888da:en:look4,wrong,no,Names a foundation associated with the actor.
+4caf1d97:en:look1,wrong,yes,"Names a different person, an art historian."
+4caf1d97:en:look2,wrong,no,Names a junior high school.
+4d3a7c68:en:look1,wrong,no,Hawaii's state legislative chamber
+4d3a7c68:en:look2,wrong,yes,Hawaiian adjective or demonym
+4d3a7c68:en:look3,wrong,no,Generic description of a park in Hawaii
+4d3a7c68:en:look4,wrong,no,Unrelated virus abbreviation
+4ff2bfb7:en:look1,wrong,yes,Names the film trilogy as a whole.
+4ff2bfb7:en:look2,wrong,no,Hob lacks an established reading as the novel title.
+4ff2bfb7:en:look3,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:en:look4,wrong,no,Contains a gene catalogue identifier.
+507af740:en:look1,wrong,no,Names a passenger steamship.
+507af740:en:look2,wrong,no,Names a jazz album.
+507af740:en:look3,wrong,yes,Names the river beside Detroit.
+507af740:en:look4,wrong,no,Names Detroit's American football team.
+56ef7c69:en:look1,wrong,yes,Demonym or adjective derived from Quebec
+56ef7c69:en:look2,wrong,no,Initialism with no standard meaning as Quebec
+56ef7c69:en:look3,wrong,no,Name of a Quebec political party
+56ef7c69:en:look4,wrong,no,Name of an organization based in Quebec
+5990982f:en:look1,correct,yes,Hyphenated spelling of Saint Paul in this context.
+5990982f:en:look2,wrong,no,Catalogue label for the front of an item depicting Saint Paul.
+5990982f:en:look3,wrong,no,Catalogue label for the back of an item depicting Saint Paul.
+5990982f:en:look4,wrong,yes,Names the similarly named Brazilian city.
+61eb1e66:en:look1,correct,yes,Minor pluralization of the building name.
+61eb1e66:en:look2,wrong,no,Fantasy novel title unrelated to the building.
+61eb1e66:en:look3,wrong,no,Television episode title unrelated to the building.
+61eb1e66:en:look4,wrong,no,Science fiction episode title unrelated to the building.
+6b5e1f02:en:look1,wrong,no,Name for a group of people
+6b5e1f02:en:look2,wrong,no,Name of a shipping line
+6b5e1f02:en:look3,wrong,no,Trading company historically associated with Alaska
+6b5e1f02:en:look4,wrong,no,Official emblem of Alaska
+6b8156db:en:look1,wrong,no,A Dutch street name
+6b8156db:en:look2,wrong,no,A Dutch square name
+6b8156db:en:look3,wrong,yes,Country covering the eastern part of the island
+6b8156db:en:look4,wrong,no,A former colonial currency
+6daba93f:en:look1,wrong,yes,Second sequel to the film.
+6daba93f:en:look2,wrong,no,Endurance race.
+6daba93f:en:look3,wrong,yes,Civilian name of the film’s main character.
+6daba93f:en:look4,wrong,no,Indian statesman.
+6f0a4de4:en:look1,wrong,yes,Names Johnny Depp's son.
+6f0a4de4:en:look2,wrong,no,Names an incorporated entity.
+6f0a4de4:en:look3,wrong,no,Names the actor's filmography.
+6f0a4de4:en:look4,correct,no,Identifies Depp with an extraneous film reference.
+70f73011:en:look1,wrong,no,Plural title unrelated to the character's identity.
+70f73011:en:look2,wrong,yes,Names a rank shared by multiple people.
+70f73011:en:look3,wrong,yes,Names a senior United States Navy position.
+70f73011:en:look4,wrong,no,Names a military badge.
+72d1e6dd:en:look1,wrong,yes,Names the second film.
+72d1e6dd:en:look2,wrong,yes,Names the third film.
+72d1e6dd:en:look3,wrong,yes,Shortened title of the second film.
+72d1e6dd:en:look4,wrong,no,Generic kinship term with no use as the film title.
+75fc7534:en:look1,wrong,no,Listing of the actor's film credits
+75fc7534:en:look2,wrong,no,Dancehall duo with a member using the actor's name
+76b5b8aa:en:alt1,correct,yes,Tom Cruise's full birth name
+76b5b8aa:en:look1,wrong,yes,Names the actor's father.
+76b5b8aa:en:look2,wrong,no,Names a song about the actor.
+76b5b8aa:en:look3,wrong,no,Names a cannabis strain.
+76b5b8aa:en:look4,wrong,no,Title of an unauthorized biography about the actor.
+795c7599:en:look1,correct,yes,Recognizable misspelling of the author's name in context
+795c7599:en:look2,wrong,no,Critical work about the author.
+795c7599:en:look3,wrong,no,Names an elementary school.
+795c7599:en:look4,wrong,no,Names a collection of the author's work.
+7db58b99:en:look1,wrong,no,Adjective or language name.
+7db58b99:en:look2,wrong,yes,Names a Bulgarian city.
+7db58b99:en:look3,wrong,no,Name of a mushroom genus.
+7db58b99:en:look4,wrong,no,Reads as an unrelated personal name.
+84d83120:en:look1,wrong,yes,Second part of the film adaptation.
+84d83120:en:look2,wrong,no,Armed clashes unrelated to Twilight.
+86ca992c:en:look1,correct,yes,Minor spelling variant of Heinlein's pen name Simon York
+86ca992c:en:look2,wrong,no,Names an award bearing Heinlein's name
+86ca992c:en:look3,wrong,yes,Names a Welsh estate owner
+86ca992c:en:look4,wrong,no,Names a memorial award
+87615bbd:en:look1,wrong,no,Generic word for extraordinary abilities.
+896a3a13:en:look1,wrong,yes,Names a critical article about Joyce's novel.
+89b57ea5:en:look1,wrong,no,Template identifier for Brad Pitt
+89b57ea5:en:look2,wrong,no,Refers to Brad Pitt's cousin
+89b57ea5:en:look3,wrong,no,Refers to the actor's list of films
+89b57ea5:en:look4,wrong,no,Article headline about Pitt and Ad Astra
+8c8c2847:en:look1,wrong,no,Names a monologue performed by Rami Malek
+8c8c2847:en:look2,wrong,no,Names a television episode with a host and musical guest
+8ce82235:en:alt1,correct,yes,Dan is a short form of Daniel
+8ce82235:en:alt2,correct,yes,Daniel Craig's full name
+8ce82235:en:look1,ambiguous,yes,Matches the actor's name except for the conflicting middle initial
+8ce82235:en:look2,wrong,yes,Craigen is a different surname
+8ce82235:en:look3,wrong,no,Episode title pairing the host and musical guest
+8ce82235:en:look4,wrong,yes,The full name identifies a different person
+946893d5:en:alt1,correct,yes,Common short name of the publisher
+946893d5:en:alt2,wrong,yes,Names Scholastic's entertainment subsidiary
+946893d5:en:alt3,correct,no,Stock ticker for Scholastic Corporation
+946893d5:en:look1,ambiguous,yes,Could mean Scholastic or the academic publishing services company.
+946893d5:en:look2,wrong,yes,Names a reference database on scholastic philosophy.
+946893d5:en:look3,wrong,no,Names a philosophical tradition.
+946893d5:en:look4,wrong,yes,Names the Canadian branch of Scholastic.
+98931fad:en:look1,wrong,yes,Province containing the city
+98931fad:en:look2,wrong,yes,University in Istanbul
+98931fad:en:look3,wrong,no,Digital edition of a board game
+98931fad:en:look4,wrong,yes,Technical university in Istanbul
+9fe7e72a:en:look1,wrong,yes,The actress's mother and namesake
+9fe7e72a:en:look2,wrong,no,Title of a documentary about the actress
+9fe7e72a:en:look3,wrong,no,Title of a documentary about the actress
+9fe7e72a:en:look4,wrong,no,Names the actress together with a male actor
+a60bcc70:en:look1,wrong,yes,Names a similarly named art historian
+a60bcc70:en:look2,wrong,no,Names a junior high school
+a7657b1b:en:look1,wrong,yes,Names only the first season.
+a7657b1b:en:look2,wrong,yes,Names only the second season.
+a7657b1b:en:look3,wrong,yes,Names only the third season.
+a7657b1b:en:look4,wrong,yes,Names only the fifth season.
+ab083e49:en:look1,correct,no,French form of the mountain name in an English question
+ab083e49:en:look2,wrong,yes,Names a Nepalese administrative region
+ab083e49:en:look3,wrong,no,Names a tomato
+ab083e49:en:look4,wrong,yes,Names a rock formation at the summit
+ac27c3b8:en:look1,wrong,no,Names a ship.
+ac27c3b8:en:look2,wrong,no,Names the city's subway system.
+ac27c3b8:en:look3,wrong,no,Refers to auditions held in the city.
+ac27c3b8:en:look4,wrong,no,Names a festival.
+af735686:en:look1,correct,yes,Minor spelling slip in the river's name
+af735686:en:look2,wrong,yes,Names the river's drainage basin
+af735686:en:look3,wrong,no,Names a video game about the Amazon
+af735686:en:look4,wrong,no,Names the plume of river water entering the ocean
+b0332ca2:en:look1,wrong,no,Unrelated name usually referring to the constellation
+b0332ca2:en:look2,wrong,no,Names a university in Oregon.
+b0332ca2:en:look3,wrong,no,Refers to ceremonial ranking.
+b0332ca2:en:look4,wrong,no,Names Oregon State University.
+b44df782:en:look1,correct,yes,The extended cut is a release of the same film.
+b44df782:en:look2,wrong,yes,Names a thesis about the film.
+b44df782:en:look3,wrong,no,Tabletop strategy game based on the Tolkien adaptations
+b5a20432:en:look1,wrong,no,The city’s flag.
+b5a20432:en:look2,wrong,no,The city’s music.
+b5a20432:en:look3,wrong,no,Auditions held in Austin.
+b5a20432:en:look4,wrong,no,The city’s history.
+b67659f6:en:look1,wrong,no,Unrelated title with no Overlook connection
+b6b6a712:en:look1,wrong,no,Names a plant
+b6b6a712:en:look2,wrong,no,Names fishermen associated with the lake.
+b6b6a712:en:look3,wrong,no,Names a touring route around the lake.
+b6b6a712:en:look4,wrong,yes,Names a county.
+b9c1239f:en:look1,correct,yes,A small spelling error preserves the intended range.
+b9c1239f:en:look2,wrong,yes,Adjectival form of the range name.
+b9c1239f:en:look3,wrong,no,Newspaper title.
+b9c1239f:en:look4,wrong,no,Mountaineering club.
+b9ef3f9d:en:look1,wrong,no,Different title with no clear Star Trek connection
+b9ef3f9d:en:look2,wrong,no,Film reference guide
+b9ef3f9d:en:look3,wrong,no,Catalogue style numbering fails to identify the 1979 film
+b9ef3f9d:en:look4,wrong,no,Film industry almanac
+bb1f99e2:en:look1,wrong,yes,Names Brazil's capital city
+bb1f99e2:en:look2,wrong,no,Names an unrelated Romanian city
+bb1f99e2:en:look3,wrong,no,Scientific genus name outside the question's subject
+bb1f99e2:en:look4,wrong,no,Scientific genus name outside the question's subject
+bcb4e4d7:en:look1,wrong,yes,Subtitle identifies a related video game
+bcb4e4d7:en:look2,correct,no,Norwegian title of the novel
+bccea539:en:look1,wrong,no,Numbered asteroid named for Twain
+bccea539:en:look2,correct,no,Twain's real name with a French occupational label
+bccea539:en:look3,wrong,yes,Names Mark Twain's wife
+bccea539:en:look4,wrong,no,Rose cultivar named for Twain
+bfe59e33:en:look1,wrong,no,Names an architecture firm unrelated to the film.
+bfe59e33:en:look2,wrong,yes,Names the city where the film is set.
+c2afeaa4:en:look1,wrong,no,Refers to people associated with the Golden State.
+c2afeaa4:en:look2,wrong,no,Names a music release
+c2afeaa4:en:look3,wrong,no,Labor reference rather than a state name
+c2afeaa4:en:look4,wrong,no,Refers to a scientist
+c8cf3f59:en:look1,wrong,no,Catalogue label for a trailer of the film adaptation.
+c999b363:en:look1,correct,yes,Extra final s on the historical spelling Tokei
+c999b363:en:look2,wrong,no,Art museum in Tokyo
+c999b363:en:look3,wrong,yes,Different Asian place name resembling historical Jedo
+c999b363:en:look4,wrong,no,Unrecognizable as a natural name for Tokyo
+ccfda890:en:look1,wrong,yes,Video game from the same franchise.
+d454d46a:en:look1,wrong,no,Names the state legislature's upper chamber
+d454d46a:en:look2,wrong,yes,Adjective or demonym for Hawaii
+d454d46a:en:look3,wrong,no,Refers to a park within Hawaii
+d454d46a:en:look4,wrong,no,Acronym for a virus
+d52c5125:en:look1,wrong,yes,Debbie Reynolds was born Mary Frances Reynolds.
+d52c5125:en:look2,wrong,no,Names a hotel associated with Debbie Reynolds.
+d52c5125:en:look3,wrong,yes,Names a different person.
+d69279ca:en:look1,wrong,yes,Confusable surname differs from the actor’s names.
+d69279ca:en:look2,wrong,yes,Confusable surname differs from the actor’s names.
+d69279ca:en:look3,correct,yes,Uses the actor’s full first name with his professional surname.
+d69279ca:en:look4,wrong,yes,Confusable surname differs from the actor’s names.
+d8c4cbef:en:look1,wrong,no,Given name with a different pronunciation
+d8c4cbef:en:look2,correct,yes,France with a stray final s
+d8c4cbef:en:look3,wrong,no,French given name
+d8c4cbef:en:look4,correct,yes,France under the republic that existed when the statue was given
+d95e15ff:en:look1,correct,yes,Refers to the franchise in this comparison.
+d95e15ff:en:look2,wrong,yes,Names A New Hope.
+d9f6fe84:en:look1,wrong,yes,The final vowel forms a surname or adjective derived from Damavand.
+d9f6fe84:en:look2,wrong,no,Scientific name of a plant genus.
+d9f6fe84:en:look3,wrong,no,Names a trekking itinerary associated with the mountain.
+d9f6fe84:en:look4,wrong,no,Names an Iranian naval vessel.
+dc57d98a:en:look1,wrong,no,A video game title
+dc57d98a:en:look2,wrong,no,A painting about the discovery of phosphorus
+dc57d98a:en:look3,wrong,no,A historical nobleman
+e164dd0c:en:look1,wrong,yes,A language name or demonym
+e164dd0c:en:look2,wrong,yes,Names a US state with a similar spelling
+e164dd0c:en:look3,wrong,yes,Demonym for Indonesia
+e164dd0c:en:look4,wrong,no,Historical North American polity
+e433a29c:en:look1,wrong,no,Names a place that provides instruction.
+e433a29c:en:look2,wrong,yes,Refers to an increase in tuition fees.
+e433a29c:en:look3,wrong,no,Names a tutoring provider.
+e433a29c:en:look4,wrong,yes,Restricts tuition fees to Spain.
+e82e6399:en:look1,wrong,no,Paired guest names
+e82e6399:en:look2,wrong,no,Title describing Aniston going viral
+e82e6399:en:look3,wrong,no,Aniston's list of screen credits
+e82e6399:en:look4,wrong,no,Paired guest names
+e974a203:en:look1,wrong,yes,Marcia B. Hall is a different author
+e974a203:en:look2,wrong,no,Name of a junior high school
+e993d5ec:en:look1,wrong,yes,Names the second novel in the series
+e993d5ec:en:look2,wrong,yes,Names the first novel in the series
+e993d5ec:en:look3,wrong,no,Names an Indian state unrelated to either series
+e993d5ec:en:look4,wrong,no,Names a unit of power unrelated to either series
+ec497230:en:look1,wrong,no,Unrelated name without a clear city referent
+ec497230:en:look2,wrong,no,Central African language
+ec497230:en:look3,wrong,yes,City in Japan
+ec497230:en:look4,wrong,yes,Stream in Kenya
+ee549ecc:en:alt1,correct,yes,Same name with a curly apostrophe
+ee549ecc:en:alt2,correct,yes,Playwright's full name including his middle name
+ee549ecc:en:alt3,correct,yes,Playwright's name with his middle initial
+ee549ecc:en:look1,wrong,yes,Names the playwright's son.
+ee549ecc:en:look2,wrong,no,Names an award.
+ee549ecc:en:look3,ambiguous,yes,Could be an Irish rendering of the playwright's name or a namesake.
+ee549ecc:en:look4,wrong,no,Names a theater honoring the playwright.
+ef22084b:en:look1,wrong,yes,Names a strategy video game adaptation.
+ef22084b:en:look2,correct,no,Norwegian title of the novel rarely used in English.
+f37ab089:en:look1,wrong,no,Names a leadership position.
+f37ab089:en:look2,wrong,yes,Names the watershed that drains into Lake Superior.
+f37ab089:en:look3,wrong,no,Names a brain structure.
+f37ab089:en:look4,wrong,no,Names a passenger train route.
+f845bb2e:en:look1,wrong,yes,Brazil's capital city
+f845bb2e:en:look2,wrong,no,City in Romania
+f845bb2e:en:look3,wrong,no,Scientific name for a nematode genus
+f845bb2e:en:look4,wrong,no,Scientific name for a cyanobacterial genus
+f973eaab:en:look1,wrong,yes,Fictional city also nicknamed Sin City
+f973eaab:en:look2,wrong,no,Names the municipal building
+f973eaab:en:look3,wrong,no,Names the city's public data website
+f973eaab:en:look4,wrong,no,Names the soundtrack of the Sin City film

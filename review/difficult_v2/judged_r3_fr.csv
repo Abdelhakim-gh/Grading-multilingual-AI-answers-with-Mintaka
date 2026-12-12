@@ -1,0 +1,66 @@
+cand_id,verdict,plausible,reason
+1eb7c1b3:fr:look1,correct,yes,Small misspelling of the actor named in the question
+1eb7c1b3:fr:look2,correct,yes,The actor's given names appear in reverse order
+1eb7c1b3:fr:look3,wrong,no,Names the actor's body of film work
+1eb7c1b3:fr:look4,wrong,no,Different person with only Hopkins in common
+2dbdd894:fr:look1,wrong,yes,Names a compilation album with a confusable title
+2dbdd894:fr:look2,wrong,yes,Explicitly names the sequel
+2e488d77:fr:look1,wrong,yes,Names the earlier Jurassic Park film
+2e488d77:fr:look2,wrong,yes,Names a game with a film-like title
+2e488d77:fr:look3,wrong,yes,Names a game with a film-like title
+2e488d77:fr:look4,wrong,yes,Names a numbered game with a confusable title
+421971a8:fr:look1,wrong,no,Does not name a place or a French demonym
+421971a8:fr:look2,wrong,no,Unrelated name with no clear reference to England
+421971a8:fr:look3,wrong,yes,Uses a nationality adjective
+421971a8:fr:look4,wrong,yes,Region within England.
+4f8f318c:fr:look1,wrong,yes,Requiem is the later film.
+4f8f318c:fr:look2,wrong,no,Names the shared fictional universe.
+4f8f318c:fr:look3,wrong,yes,Title of a Game Boy game.
+526e3bb7:fr:look1,wrong,yes,English title of the third film.
+526e3bb7:fr:look2,wrong,yes,French title of the third film.
+526e3bb7:fr:look3,correct,yes,Short English title of the second film.
+526e3bb7:fr:look4,wrong,yes,Names both installments together.
+6006f70d:fr:look1,wrong,no,Names a list of Banderas's film credits.
+675275e6:fr:look1,wrong,no,Headline of an article about Poitier.
+6821b3e2:fr:look1,wrong,no,Library within the university.
+6821b3e2:fr:look2,wrong,no,The university's men's basketball team.
+6821b3e2:fr:look3,wrong,yes,The university's athletics teams.
+6821b3e2:fr:look4,wrong,no,The university's sports venue.
+686694c9:fr:look1,wrong,yes,Military officer with Keaton's birth name plus Cawthorn.
+686694c9:fr:look2,wrong,no,Names a list of Keaton's film credits.
+7129b2f4:fr:look1,wrong,yes,Title of the tie-in virtual reality experience
+7b7a98eb:fr:look1,wrong,yes,The Phantom Menace was released later
+7b7a98eb:fr:look2,wrong,yes,Title of an animated television series
+7b7a98eb:fr:look3,wrong,yes,Revenge of the Sith is a later film
+7b7a98eb:fr:look4,wrong,yes,Attack of the Clones is a later film
+7e51509f:fr:look1,wrong,yes,Title of the film score album
+7e51509f:fr:look2,correct,yes,Distinctive subtitle of the French release
+7e51509f:fr:look3,correct,yes,Literal French translation of the film's original subtitle
+7f368fa5:fr:look1,wrong,no,Actress outside the named choices
+7f368fa5:fr:look2,wrong,no,Unrelated person outside the named choices
+7f368fa5:fr:look3,wrong,no,Unrelated person outside the named choices
+7f368fa5:fr:look4,wrong,no,Actress outside the named choices
+8ed4ce4f:fr:look1,wrong,no,Person's name unrelated to the film
+8ed4ce4f:fr:look2,wrong,no,Person's name unrelated to the film
+8ed4ce4f:fr:look3,wrong,no,Name of a publishing company
+9e98509e:fr:look1,wrong,no,Names a Swedish town unrelated to the film.
+9e98509e:fr:look2,wrong,no,Unrelated name with no recognizable connection to Star Wars.
+9e98509e:fr:look3,wrong,yes,Titles an unproduced Episode IX screenplay.
+9e98509e:fr:look4,wrong,no,Names a German municipality unrelated to the film.
+a473cdde:fr:look1,ambiguous,yes,The French city sounds identical to the film title.
+a473cdde:fr:look2,wrong,no,Names an unrelated location with a numbered designation.
+a473cdde:fr:look3,wrong,no,Names an unrelated university.
+a473cdde:fr:look4,wrong,no,Names an unrelated cemetery.
+aba85d30:fr:look1,correct,yes,Minor first name error clearly points to Jimmy Kimmel.
+aba85d30:fr:look2,wrong,yes,Names Kimmel's television show.
+aba85d30:fr:look3,wrong,no,Identifies a Jason Mraz appearance on Kimmel's show.
+b7057db6:fr:look1,wrong,no,Names a list of Clooney's films.
+b7057db6:fr:look2,wrong,no,Names a German politician outside the comparison.
+bab60554:fr:look1,wrong,yes,Names a different filmmaker with a similar name.
+bab60554:fr:look2,wrong,no,Names a list of Freeman's films.
+bab60554:fr:look3,wrong,no,Names a maple cultivar.
+bab60554:fr:look4,wrong,no,Names a science documentary series.
+e915c0bd:fr:look1,wrong,yes,Names a game with a subtitle resembling a film title.
+e915c0bd:fr:look2,wrong,no,Names a game whose title refers to a trilogy.
+e915c0bd:fr:look3,wrong,no,Names a sequel to the trilogy video game.
+e915c0bd:fr:look4,wrong,yes,Names the fourth film in the series.

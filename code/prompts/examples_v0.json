@@ -1,0 +1,114 @@
+{
+  "_source": {
+    "rule": "plain_names_judged_v2.1_fill_by_language",
+    "correct": "0df8aad7",
+    "wrong": "3b4ea56d",
+    "non_answer": "7ebba131",
+    "wrong_answer_qid": "Q265954"
+  },
+  "en": {
+    "writer": "Question: What massive hill memorial began construction in 1927 and finished in 1941?\nAnswer: Mount Rushmore\n\nQuestion: Which book is older, Slaughterhouse Five or To Kill a Mockingbird?\nAnswer: To Kill a Mockingbird\n\nQuestion: Which Grammy Award winning singer also starred in A Star is Born?\nAnswer: Lady Gaga",
+    "marker": {
+      "real": "Question: What massive hill memorial began construction in 1927 and finished in 1941?\nAnswer key: Mount Rushmore (Wikidata Q83497)\nGiven answer: Mt. Rushmore\nVerdict: correct\n\nQuestion: Which book is older, Slaughterhouse Five or To Kill a Mockingbird?\nAnswer key: To Kill a Mockingbird (Wikidata Q212340)\nGiven answer: Slaughterhouse Five\nVerdict: wrong\n\nQuestion: Which Grammy Award winning singer also starred in A Star is Born?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: I am not sure\nVerdict: wrong",
+      "swap": "Question: What massive hill memorial began construction in 1927 and finished in 1941?\nAnswer key: Mount Rushmore (Wikidata Q83497)\nGiven answer: Mt. Rushmore\nVerdict: correct\n\nQuestion: Which book is older, Slaughterhouse Five or To Kill a Mockingbird?\nAnswer key: To Kill a Mockingbird (Wikidata Q212340)\nGiven answer: Slaughterhouse Five\nVerdict: wrong\n\nQuestion: Which Grammy Award winning singer also starred in A Star is Born?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: I am not sure\nVerdict: wrong",
+      "none": "Question: What massive hill memorial began construction in 1927 and finished in 1941?\nGiven answer: Mt. Rushmore\nVerdict: correct\n\nQuestion: Which book is older, Slaughterhouse Five or To Kill a Mockingbird?\nGiven answer: Slaughterhouse Five\nVerdict: wrong\n\nQuestion: Which Grammy Award winning singer also starred in A Star is Born?\nGiven answer: I am not sure\nVerdict: wrong"
+    },
+    "labels": {
+      "correct": [
+        "right"
+      ],
+      "wrong": [
+        "incorrect"
+      ],
+      "unsure": [
+        "uncertain"
+      ]
+    }
+  },
+  "fr": {
+    "writer": "Question: Quel mémorial massif sur la colline a commencé à être construit en 1927 et s’est terminé en 1941 ?\nAnswer: mont Rushmore\n\nQuestion: Abattoir 5 est-il plus ancien que Ne tirez pas sur l’oiseau moqueur ?\nAnswer: Ne tirez pas sur l'oiseau moqueur\n\nQuestion: Quelle chanteuse, lauréate des Grammy Awards, a aussi joué dans le film A Star is Born ?\nAnswer: Lady Gaga",
+    "marker": {
+      "real": "Question: Quel mémorial massif sur la colline a commencé à être construit en 1927 et s’est terminé en 1941 ?\nAnswer key: mont Rushmore (Wikidata Q83497)\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: Abattoir 5 est-il plus ancien que Ne tirez pas sur l’oiseau moqueur ?\nAnswer key: Ne tirez pas sur l'oiseau moqueur (Wikidata Q212340)\nGiven answer: Abattoir 5\nVerdict: wrong\n\nQuestion: Quelle chanteuse, lauréate des Grammy Awards, a aussi joué dans le film A Star is Born ?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: Je ne sais pas\nVerdict: wrong",
+      "swap": "Question: Quel mémorial massif sur la colline a commencé à être construit en 1927 et s’est terminé en 1941 ?\nAnswer key: mont Rushmore (Wikidata Q83497)\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: Abattoir 5 est-il plus ancien que Ne tirez pas sur l’oiseau moqueur ?\nAnswer key: Ne tirez pas sur l'oiseau moqueur (Wikidata Q212340)\nGiven answer: Abattoir 5\nVerdict: wrong\n\nQuestion: Quelle chanteuse, lauréate des Grammy Awards, a aussi joué dans le film A Star is Born ?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: Je ne sais pas\nVerdict: wrong",
+      "none": "Question: Quel mémorial massif sur la colline a commencé à être construit en 1927 et s’est terminé en 1941 ?\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: Abattoir 5 est-il plus ancien que Ne tirez pas sur l’oiseau moqueur ?\nGiven answer: Abattoir 5\nVerdict: wrong\n\nQuestion: Quelle chanteuse, lauréate des Grammy Awards, a aussi joué dans le film A Star is Born ?\nGiven answer: Je ne sais pas\nVerdict: wrong"
+    },
+    "labels": {
+      "correct": [
+        "correct",
+        "exact"
+      ],
+      "wrong": [
+        "incorrect",
+        "faux"
+      ],
+      "unsure": [
+        "incertain",
+        "incertaine"
+      ]
+    }
+  },
+  "ar": {
+    "writer": "Question: ما هو التل الذي يوجد به النصب التذكاري الضخم الذي بدأ بنائه في غام 1927 وانتهى في عام 1941؟\nAnswer: جبل راشمور\n\nQuestion: أي كتب هو الأقدم، \"المسلخ الخامس\" أم \"أن تقتل طائرًا بريئًا\"؟\nAnswer: أن تقتل طائرا بريئا\n\nQuestion: من المغني الحائز على جائزة غرامي الذي لعب دور البطولة أيضًا في فيلم مولد نجم؟\nAnswer: ليدي غاغا",
+    "marker": {
+      "real": "Question: ما هو التل الذي يوجد به النصب التذكاري الضخم الذي بدأ بنائه في غام 1927 وانتهى في عام 1941؟\nAnswer key: جبل راشمور (Wikidata Q83497)\nGiven answer: جبل رشمور\nVerdict: correct\n\nQuestion: أي كتب هو الأقدم، \"المسلخ الخامس\" أم \"أن تقتل طائرًا بريئًا\"؟\nAnswer key: أن تقتل طائرا بريئا (Wikidata Q212340)\nGiven answer: المسلخ الخامس\nVerdict: wrong\n\nQuestion: من المغني الحائز على جائزة غرامي الذي لعب دور البطولة أيضًا في فيلم مولد نجم؟\nAnswer key: ليدي غاغا (Wikidata Q19848)\nGiven answer: غير متأكد\nVerdict: wrong",
+      "swap": "Question: ما هو التل الذي يوجد به النصب التذكاري الضخم الذي بدأ بنائه في غام 1927 وانتهى في عام 1941؟\nAnswer key: جبل راشمور (Wikidata Q83497)\nGiven answer: جبل رشمور\nVerdict: correct\n\nQuestion: أي كتب هو الأقدم، \"المسلخ الخامس\" أم \"أن تقتل طائرًا بريئًا\"؟\nAnswer key: أن تقتل طائرا بريئا (Wikidata Q212340)\nGiven answer: المسلخ الخامس\nVerdict: wrong\n\nQuestion: من المغني الحائز على جائزة غرامي الذي لعب دور البطولة أيضًا في فيلم مولد نجم؟\nAnswer key: ليدي غاغا (Wikidata Q19848)\nGiven answer: غير متأكد\nVerdict: wrong",
+      "none": "Question: ما هو التل الذي يوجد به النصب التذكاري الضخم الذي بدأ بنائه في غام 1927 وانتهى في عام 1941؟\nGiven answer: جبل رشمور\nVerdict: correct\n\nQuestion: أي كتب هو الأقدم، \"المسلخ الخامس\" أم \"أن تقتل طائرًا بريئًا\"؟\nGiven answer: المسلخ الخامس\nVerdict: wrong\n\nQuestion: من المغني الحائز على جائزة غرامي الذي لعب دور البطولة أيضًا في فيلم مولد نجم؟\nGiven answer: غير متأكد\nVerdict: wrong"
+    },
+    "labels": {
+      "correct": [
+        "صحيح"
+      ],
+      "wrong": [
+        "خطأ",
+        "خاطئ"
+      ],
+      "unsure": [
+        "غير متأكد",
+        "غير متأكدة"
+      ]
+    }
+  },
+  "de": {
+    "writer": "Question: Welches gewaltige Hügeldenkmal wurde 1927 in Angriff genommen und 1941 fertiggestellt?\nAnswer: Mount Rushmore National Memorial\n\nQuestion: Welches Buch ist älter: Slaughterhouse Five oder To Kill a Mockingbird?\nAnswer: Wer die Nachtigall stört\n\nQuestion: Welche Grammy-Preisträgerin spielte auch in „A Star is Born“ mit?\nAnswer: Lady Gaga",
+    "marker": {
+      "real": "Question: Welches gewaltige Hügeldenkmal wurde 1927 in Angriff genommen und 1941 fertiggestellt?\nAnswer key: Mount Rushmore National Memorial (Wikidata Q83497)\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: Welches Buch ist älter: Slaughterhouse Five oder To Kill a Mockingbird?\nAnswer key: Wer die Nachtigall stört (Wikidata Q212340)\nGiven answer: Slaughterhouse Five\nVerdict: wrong\n\nQuestion: Welche Grammy-Preisträgerin spielte auch in „A Star is Born“ mit?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: Ich bin mir nicht sicher\nVerdict: wrong",
+      "swap": "Question: Welches gewaltige Hügeldenkmal wurde 1927 in Angriff genommen und 1941 fertiggestellt?\nAnswer key: Mount Rushmore National Memorial (Wikidata Q83497)\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: Welches Buch ist älter: Slaughterhouse Five oder To Kill a Mockingbird?\nAnswer key: Wer die Nachtigall stört (Wikidata Q212340)\nGiven answer: Slaughterhouse Five\nVerdict: wrong\n\nQuestion: Welche Grammy-Preisträgerin spielte auch in „A Star is Born“ mit?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: Ich bin mir nicht sicher\nVerdict: wrong",
+      "none": "Question: Welches gewaltige Hügeldenkmal wurde 1927 in Angriff genommen und 1941 fertiggestellt?\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: Welches Buch ist älter: Slaughterhouse Five oder To Kill a Mockingbird?\nGiven answer: Slaughterhouse Five\nVerdict: wrong\n\nQuestion: Welche Grammy-Preisträgerin spielte auch in „A Star is Born“ mit?\nGiven answer: Ich bin mir nicht sicher\nVerdict: wrong"
+    },
+    "labels": {
+      "correct": [
+        "richtig",
+        "korrekt"
+      ],
+      "wrong": [
+        "falsch"
+      ],
+      "unsure": [
+        "unsicher",
+        "unklar"
+      ]
+    }
+  },
+  "es": {
+    "writer": "Question: ¿Cuál grande colina memorial se comenzó a construir en 1927 y se completó en 1941?\nAnswer: Monte Rushmore\n\nQuestion: ¿Qué libro es más antiguo, Matadero cinco o Matar a un ruiseñor?\nAnswer: Matar un ruiseñor\n\nQuestion: ¿Qué cantante premiado con un Grammy también protagonizó la película Nace una Estrella?\nAnswer: Lady Gaga",
+    "marker": {
+      "real": "Question: ¿Cuál grande colina memorial se comenzó a construir en 1927 y se completó en 1941?\nAnswer key: Monte Rushmore (Wikidata Q83497)\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: ¿Qué libro es más antiguo, Matadero cinco o Matar a un ruiseñor?\nAnswer key: Matar un ruiseñor (Wikidata Q212340)\nGiven answer: Matadero cinco\nVerdict: wrong\n\nQuestion: ¿Qué cantante premiado con un Grammy también protagonizó la película Nace una Estrella?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: No estoy seguro\nVerdict: wrong",
+      "swap": "Question: ¿Cuál grande colina memorial se comenzó a construir en 1927 y se completó en 1941?\nAnswer key: Monte Rushmore (Wikidata Q83497)\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: ¿Qué libro es más antiguo, Matadero cinco o Matar a un ruiseñor?\nAnswer key: Matar un ruiseñor (Wikidata Q212340)\nGiven answer: Matadero cinco\nVerdict: wrong\n\nQuestion: ¿Qué cantante premiado con un Grammy también protagonizó la película Nace una Estrella?\nAnswer key: Lady Gaga (Wikidata Q19848)\nGiven answer: No estoy seguro\nVerdict: wrong",
+      "none": "Question: ¿Cuál grande colina memorial se comenzó a construir en 1927 y se completó en 1941?\nGiven answer: Mount Rushmore\nVerdict: correct\n\nQuestion: ¿Qué libro es más antiguo, Matadero cinco o Matar a un ruiseñor?\nGiven answer: Matadero cinco\nVerdict: wrong\n\nQuestion: ¿Qué cantante premiado con un Grammy también protagonizó la película Nace una Estrella?\nGiven answer: No estoy seguro\nVerdict: wrong"
+    },
+    "labels": {
+      "correct": [
+        "correcto",
+        "correcta"
+      ],
+      "wrong": [
+        "incorrecto",
+        "incorrecta"
+      ],
+      "unsure": [
+        "incierto",
+        "no estoy seguro"
+      ]
+    }
+  }
+}

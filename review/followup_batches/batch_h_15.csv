@@ -1,0 +1,8 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+164f31be:es:nat,¿Qué personaje de El Señor de los Anillos es un hobbit y lleva el anillo al Monte del Destino?,es,Frodo Bolsón,Q177329,https://www.wikidata.org/wiki/Q177329,Frodo Bolsomoro,,,,,,,
+b8b79b97:ar:nat,ما هي أكبر بلد في أمريكا الشمالية من حيث التعداد السكاني؟,ar,الولايات المتحدة,Q30,https://www.wikidata.org/wiki/Q30,الولايات المتحدة الأمريكية,,,,,,,
+31726d08:ar:nat,"أي الفيلمين كانت لديه ميزانية أكبر، ""فوق"" من ديزني ام ملكة الثلج 2؟",ar,فوق,Q174811,https://www.wikidata.org/wiki/Q174811,فوق,,,,,,,
+2d829171:fr:nat,Quel est l’État le plus vaste et le plus septentrional des États-Unis ?,fr,Alaska,Q797,https://www.wikidata.org/wiki/Q797,Alaska,,,,,,,
+a0524041:en:nat,What is the third largest river in the world?,en,Yangtze,Q5413,https://www.wikidata.org/wiki/Q5413,Yangtze River,,,,,,,
+eb293dea:fr:nat,Quel livre a été écrit par J.R.R. Tolkien et publié en 1937 ?,fr,Le Hobbit,Q74287,https://www.wikidata.org/wiki/Q74287,Le Hobbit,,,,,,,
+bdca89b9:ar:nat,ما اسم جون واين الحقيقي؟,ar,جون واين,Q40531,https://www.wikidata.org/wiki/Q40531,يارون إيفانز,,,,,,,

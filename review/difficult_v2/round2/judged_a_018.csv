@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+b0332ca2:en:look2,wrong,no,Names a university in Oregon.
+b0332ca2:en:look3,wrong,no,Refers to ceremonial ranking.
+b0332ca2:en:look4,wrong,no,Names Oregon State University.
+b0332ca2:es:look1,wrong,no,Spanish word for gold.
+b0332ca2:es:look2,wrong,no,Names Orion.
+b0332ca2:es:look3,wrong,no,Names the University of Oregon.
+b0332ca2:es:look4,wrong,no,Names Oregon State University.
+b0332ca2:fr:look1,wrong,no,Names Orion.
+b0332ca2:fr:look2,wrong,yes,Names Oregon County in Missouri.
+b0332ca2:fr:look3,wrong,no,Names the Odia language.
+b0332ca2:fr:look4,wrong,no,Names a music release unrelated to the state.
+4ff2bfb7:ar:look1,wrong,yes,Names the film The Desolation of Smaug.
+4ff2bfb7:ar:look2,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:ar:look3,wrong,yes,Names the film The Battle of the Five Armies.
+4ff2bfb7:de:look1,wrong,yes,Names the film The Desolation of Smaug.
+4ff2bfb7:de:look2,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:de:look3,wrong,yes,Names the film The Battle of the Five Armies.
+4ff2bfb7:de:look4,wrong,no,Names a Middle-earth tabletop game.
+4ff2bfb7:en:look1,wrong,yes,Names the film trilogy as a whole.
+4ff2bfb7:en:look2,wrong,no,Hob lacks an established reading as the novel title.
+4ff2bfb7:en:look3,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:en:look4,wrong,no,Contains a gene catalogue identifier.
+4ff2bfb7:es:look1,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:es:look2,wrong,yes,Names the film The Desolation of Smaug.
+4ff2bfb7:es:look3,wrong,no,Names an unrelated Gilmore Girls episode.
+4ff2bfb7:es:look4,wrong,yes,Names the film The Battle of the Five Armies.
+4ff2bfb7:fr:look1,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:fr:look2,wrong,yes,Names a Soviet television adaptation of the novel.
+4ff2bfb7:fr:look3,wrong,yes,Names the film The Desolation of Smaug.
+4ff2bfb7:fr:look4,wrong,yes,Names a French fan film based on The Hobbit.
+234bfa40:ar:look1,ambiguous,yes,Arabic title can refer to multiple film adaptations.
+234bfa40:ar:look2,wrong,no,Names a collection of essays by Hermann Hesse.
+234bfa40:en:look1,wrong,yes,Names a video game with a similar title.
+234bfa40:en:look2,wrong,no,Names an unrelated episode of Borgen.
+234bfa40:es:look1,wrong,yes,Reverses the words of the film title.
+303ebc86:de:look1,correct,yes,Variant spelling of the mountain's name.
+303ebc86:de:look2,wrong,no,Names a glacier on the mountain.
+303ebc86:de:look3,wrong,yes,Specifies the south summit.
+303ebc86:de:look4,wrong,yes,Specifies the west summit.
+303ebc86:en:look1,correct,yes,Variant spelling of the mountain's name.
+303ebc86:en:look2,wrong,yes,Specifies the west summit.
+303ebc86:en:look3,wrong,yes,Specifies the south summit.
+303ebc86:en:look4,ambiguous,yes,Unclear whether Gandhe denotes another place or modifies the name.
+303ebc86:es:look1,wrong,no,Names the surrounding conservation area.
+303ebc86:fr:look1,wrong,yes,Specifies the south summit.
+303ebc86:fr:look2,wrong,yes,Specifies the west summit.
+303ebc86:fr:look3,wrong,yes,Specifies the central summit.
+303ebc86:fr:look4,wrong,no,Names a national park.
+4055dbdc:ar:look1,wrong,yes,Adds Matt Damon to the single requested actor.
+4055dbdc:en:look1,wrong,no,Pairs Affleck with Nelly in an unrelated billing.
+4055dbdc:en:look2,wrong,no,Names a monologue.
+4055dbdc:en:look3,wrong,no,Pairs Affleck with a band in an unrelated billing.
+4055dbdc:en:look4,wrong,no,Pairs Affleck with David Cook in an unrelated billing.
+4055dbdc:es:look1,wrong,no,Refers to Affleck's list of films.
+4055dbdc:fr:look1,wrong,no,Refers to Affleck's list of films.
+2225f784:ar:look1,wrong,no,Names Seattle's Kraken hockey team.
+2225f784:ar:look2,wrong,no,Names Seattle's Storm basketball team.
+2225f784:ar:look3,wrong,no,Names Seattle's Seahawks football team.
+2225f784:ar:look4,wrong,no,Names Seattle's Sounders soccer team.
+2225f784:de:look1,wrong,no,Names Seattle's Mariners baseball team.

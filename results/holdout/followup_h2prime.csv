@@ -1,0 +1,7 @@
+run,measure,lang,answers,decided_exact,clash_after_rules,clash_share_of_decided,none_to_decided_after_rules,several_exact_share,several_rules_share
+holdout,answers,en,241,40,1,2.5,1,77.18,78.01
+holdout,answers,fr,241,62,13,20.97,10,50.62,58.51
+holdout,answers,ar,241,58,2,3.45,1,29.46,30.29
+holdout,answers,de,241,50,0,0.0,2,60.17,60.17
+holdout,answers,es,241,52,3,5.77,9,55.6,61.41
+holdout,answers,all,1205,262,19,7.25,23,54.61,57.68

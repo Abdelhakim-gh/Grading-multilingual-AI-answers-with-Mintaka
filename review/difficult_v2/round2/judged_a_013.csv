@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+e993d5ec:es:look3,wrong,no,Unit of power unrelated to either book series.
+e993d5ec:es:look4,wrong,no,Footballer unrelated to either book series.
+e993d5ec:fr:look1,wrong,yes,Title of the first volume alone.
+e993d5ec:fr:look2,wrong,no,Indian state unrelated to either book series.
+e993d5ec:fr:look3,wrong,no,German term for a railway stop.
+e993d5ec:fr:look4,wrong,no,Technology company unrelated to either book series.
+87615bbd:ar:look1,wrong,yes,Second Superman film.
+87615bbd:ar:look2,wrong,yes,Third Superman film.
+87615bbd:ar:look3,wrong,yes,Title of a Superman television series.
+87615bbd:ar:look4,wrong,yes,Different Superman film featuring Batman.
+87615bbd:de:look1,wrong,yes,Different Superman film from 1951.
+87615bbd:en:look1,wrong,no,Generic word for extraordinary abilities.
+87615bbd:fr:look1,wrong,yes,Second Superman film.
+87615bbd:fr:look2,wrong,yes,Third Superman film.
+87615bbd:fr:look3,wrong,yes,Fourth Superman film.
+87615bbd:fr:look4,wrong,yes,Third Superman film.
+61eb1e66:de:look1,correct,yes,Minor pluralization of the building name.
+61eb1e66:de:look2,wrong,no,Television season designation unrelated to the building.
+61eb1e66:de:look3,wrong,no,Term for a three event competition.
+61eb1e66:en:look1,correct,yes,Minor pluralization of the building name.
+61eb1e66:en:look2,wrong,no,Fantasy novel title unrelated to the building.
+61eb1e66:en:look3,wrong,no,Television episode title unrelated to the building.
+61eb1e66:en:look4,wrong,no,Science fiction episode title unrelated to the building.
+61eb1e66:fr:look1,correct,yes,Minor pluralization of the building name.
+61eb1e66:fr:look2,ambiguous,yes,Could be a loose translation or the novel title.
+35025fea:ar:look1,wrong,yes,Adds an ordinal that changes the book title.
+35025fea:ar:look2,wrong,no,Names a field of psychology unrelated to the novel.
+35025fea:ar:look3,wrong,no,Names a psychological condition unrelated to the novel.
+35025fea:ar:look4,wrong,no,Describes China's position on a political crisis.
+35025fea:de:look1,wrong,yes,Confusable title with a different noun.
+35025fea:de:look2,ambiguous,yes,Television title also reads as author attribution plus novel title.
+35025fea:de:look3,wrong,no,Newspaper title unrelated to the novel.
+35025fea:de:look4,wrong,no,Horticulture reference work unrelated to the novel.
+35025fea:en:look1,wrong,yes,Confusable title with a different noun.
+35025fea:en:look2,wrong,yes,Names standing stones in a distinct title.
+35025fea:en:look3,wrong,no,Newspaper title unrelated to the novel.
+35025fea:es:look1,wrong,yes,Confusable title with a different noun.
+35025fea:es:look2,wrong,no,Newspaper title unrelated to the novel.
+35025fea:es:look3,wrong,no,Horticulture reference work unrelated to the novel.
+35025fea:fr:look1,wrong,yes,Confusable title with a different noun.
+35025fea:fr:look2,wrong,no,Band name unrelated to the novel.
+35025fea:fr:look3,wrong,yes,Different fantasy novel by Lois McMaster Bujold.
+35025fea:fr:look4,wrong,no,Garbled phrase adds an unrelated reference to Medusa.
+6f0a4de4:de:look1,wrong,no,Names the actor's filmography.
+6f0a4de4:de:look2,wrong,no,Refers to a dispute involving the actor.
+6f0a4de4:de:look3,wrong,no,Title about a different role of the actor.
+6f0a4de4:en:look1,wrong,yes,Names Johnny Depp's son.
+6f0a4de4:en:look2,wrong,no,Names an incorporated entity.
+6f0a4de4:en:look3,wrong,no,Names the actor's filmography.
+6f0a4de4:en:look4,correct,no,Identifies Depp with an extraneous film reference.
+6f0a4de4:es:look1,wrong,yes,Names Johnny Depp's son.
+6f0a4de4:es:look2,wrong,no,Names the actor's filmography.
+6f0a4de4:es:look3,wrong,no,Names a court case involving the actor.
+6f0a4de4:fr:look1,correct,yes,Minor spelling error in the actor's surname.
+6f0a4de4:fr:look2,wrong,yes,Confusable spelling changes the ending of the surname.
+6f0a4de4:fr:look3,wrong,yes,Confusable surname adds a pronounced ending.
+6f0a4de4:fr:look4,wrong,yes,Confusable surname with a different ending.
+4d3a7c68:ar:look1,wrong,no,Hawaiian adjective rather than a state name.
+4d3a7c68:ar:look2,wrong,yes,Names the Polynesian ancestral homeland Hawaiki.
+4d3a7c68:ar:look3,wrong,no,Names a television series set in Hawaii.

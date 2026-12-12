@@ -1,0 +1,4 @@
+{
+  "_note": "Synthetic Wikidata maxlag response",
+  "error": {"code": "maxlag", "info": "Waiting for replica", "lag": 7}
+}

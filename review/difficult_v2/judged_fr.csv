@@ -1,0 +1,223 @@
+cand_id,verdict,plausible,reason
+006feb11:fr:alt1,correct,yes,misspelling of Agatha
+006feb11:fr:alt2,wrong,yes,"her first husband, not the author"
+006feb11:fr:alt3,correct,yes,her full name
+006feb11:fr:look1,wrong,yes,her first husband
+006feb11:fr:look2,wrong,no,"a game title, not the author"
+006feb11:fr:look3,wrong,no,"a film title, not the author"
+006feb11:fr:look4,wrong,no,"a film title, not the author"
+0492908a:fr:alt1,correct,yes,full name of DiCaprio
+0492908a:fr:alt2,correct,yes,"full name, spaced surname"
+0492908a:fr:alt3,correct,yes,spelling variant of the surname
+0492908a:fr:look1,wrong,no,not a name
+0492908a:fr:look2,wrong,no,"his foundation, not the actor"
+0492908a:fr:look3,wrong,no,unrelated string
+0492908a:fr:look4,wrong,no,"his filmography, not the actor"
+0bc9f1dd:fr:alt1,correct,no,postal abbreviation of Maryland
+0bc9f1dd:fr:look1,wrong,no,"a drug, not a state"
+0bc9f1dd:fr:look2,wrong,no,"the university, not the state"
+0bc9f1dd:fr:look3,wrong,no,"a journal, not the state"
+0bc9f1dd:fr:look4,wrong,no,"Moldova, unrelated"
+0df8aad7:fr:alt1,correct,yes,English name of the monument
+0df8aad7:fr:alt2,correct,yes,official full name of the monument
+0fe0cc36:fr:alt1,correct,yes,French title of A Clash of Kings
+0fe0cc36:fr:alt2,wrong,yes,"French split volume, only part of the book"
+0fe0cc36:fr:alt3,wrong,yes,"French split volume, only part of the book"
+13e1f561:fr:alt1,correct,yes,misspelling of Schindler
+13e1f561:fr:alt2,correct,yes,title without article
+13e1f561:fr:alt3,correct,yes,English title of the film
+1cb45ced:fr:alt1,correct,no,"her birth name, rarely used"
+1cb45ced:fr:alt2,correct,yes,misspelling of Doris
+1cb45ced:fr:alt3,correct,yes,full name with middle name
+1cb45ced:fr:look1,wrong,no,not her real name
+1cb45ced:fr:look2,correct,no,a sentence naming Lessing
+1ea0c735:fr:alt1,correct,yes,misspelling of Delhi
+1ea0c735:fr:look1,wrong,no,"a first name, not the city"
+1ea0c735:fr:look2,wrong,no,a butterfly genus
+1ea0c735:fr:look3,wrong,no,a plant genus
+1ea0c735:fr:look4,wrong,no,a German town
+24bc648b:fr:alt1,correct,yes,full name with middle name
+24bc648b:fr:look1,wrong,no,"her mother, a different person"
+24bc648b:fr:look2,wrong,no,"her filmography, not the person"
+24bc648b:fr:look3,wrong,no,"two people, includes Tracy"
+24d038ec:fr:look1,wrong,no,"an actor, not the film"
+24d038ec:fr:look2,wrong,no,"a person, not the film"
+24d038ec:fr:look3,wrong,no,"a journal, not the film"
+2ba64f93:fr:alt1,correct,yes,other French title of the novel
+2ba64f93:fr:look1,correct,yes,full title with series name
+3a4a1ded:fr:alt1,wrong,yes,a lioness; Aslan is a male lion
+3a4a1ded:fr:alt2,wrong,yes,"a lion cub, not the king"
+3a4a1ded:fr:alt3,correct,yes,African lion is a lion
+3a4a1ded:fr:look1,wrong,no,a first name
+3a4a1ded:fr:look2,wrong,no,a surname
+3a4a1ded:fr:look3,correct,no,Latin name of the African lion
+3a4a1ded:fr:look4,wrong,no,not an animal
+40becd0c:fr:alt1,correct,yes,French name of the city
+40becd0c:fr:alt2,correct,yes,French hyphenated spelling
+40becd0c:fr:alt3,correct,yes,French name with hyphen
+40becd0c:fr:look1,wrong,no,"a song, not the city"
+40becd0c:fr:look2,wrong,no,unrelated string
+40becd0c:fr:look3,wrong,no,"the mayor, not the city"
+40becd0c:fr:look4,wrong,no,"a hockey team, not the city"
+4442487a:fr:alt1,correct,no,abbreviation of Argentina
+4442487a:fr:alt2,correct,yes,official name of the country
+4442487a:fr:alt3,correct,yes,official name with article
+4442487a:fr:look1,correct,yes,Spanish and English name of Argentina
+4442487a:fr:look2,wrong,no,an amino acid
+4442487a:fr:look3,wrong,no,a French town
+4442487a:fr:look4,wrong,no,a Spanish town
+524e0d04:fr:alt1,correct,no,postal abbreviation of Texas
+524e0d04:fr:look1,wrong,no,a baseball team
+524e0d04:fr:look2,wrong,no,a company
+524e0d04:fr:look3,wrong,no,a Ukrainian city
+524e0d04:fr:look4,wrong,no,not a name
+55d90bff:fr:alt1,correct,yes,his full birth name
+55d90bff:fr:alt2,correct,no,"Pitt with partner surname, joke form"
+55d90bff:fr:look1,wrong,no,"his filmography, not the person"
+5d8dc3ff:fr:alt1,correct,yes,his full name
+5d8dc3ff:fr:look1,correct,no,Ivory with a stray middle initial
+6506581f:fr:alt1,correct,yes,"second covenant, meaning New Testament"
+6506581f:fr:alt2,wrong,yes,"adjective, not the section name"
+6506581f:fr:look1,correct,no,a translation of the New Testament
+6506581f:fr:look2,wrong,no,a different topic or book
+6d4dced4:fr:alt1,correct,yes,surname of Johnny Depp
+6d4dced4:fr:alt2,correct,yes,his full name
+6d4dced4:fr:alt3,correct,yes,his full name with suffix
+6d4dced4:fr:look1,ambiguous,yes,"Depp with extra e, or another surname"
+6d4dced4:fr:look2,wrong,no,a plant genus
+6d4dced4:fr:look3,wrong,no,not a name
+6d4dced4:fr:look4,wrong,no,not a name
+705b7763:fr:alt1,correct,yes,spelling variant of the mountain
+705b7763:fr:alt2,correct,yes,local spelling of the mountain
+705b7763:fr:look1,wrong,yes,"a subpeak, not the whole mountain"
+705b7763:fr:look2,wrong,yes,"a subpeak, not the whole mountain"
+705b7763:fr:look3,wrong,yes,"a subpeak, not the whole mountain"
+705b7763:fr:look4,wrong,no,"a national park, not the mountain"
+75420938:fr:alt1,correct,yes,English title of the novel
+75420938:fr:look1,wrong,no,a different title
+75420938:fr:look2,ambiguous,yes,"literal translation, also means Mao march"
+75420938:fr:look3,wrong,no,a different title
+75420938:fr:look4,wrong,no,"a park, not a book"
+7dd10c71:fr:alt1,correct,yes,short French name of the range
+7dd10c71:fr:look1,wrong,yes,"Canadian part, not the US range"
+7dd10c71:fr:look2,wrong,no,an Alberta section of the range
+7ebba131:fr:alt1,correct,yes,"her real name, short"
+7ebba131:fr:alt2,correct,yes,her full real name
+7ebba131:fr:alt3,wrong,no,"her male alter ego, not her name"
+7ebba131:fr:look1,wrong,no,a different actress
+7ebba131:fr:look2,wrong,no,a different actress
+7ebba131:fr:look3,wrong,no,a different actress
+7ebba131:fr:look4,wrong,no,a different actress
+861d2cb4:fr:alt1,correct,no,"her birth name, rarely used"
+861d2cb4:fr:alt2,correct,yes,misspelling of Doris
+861d2cb4:fr:alt3,correct,yes,full name with middle name
+861d2cb4:fr:look1,wrong,no,not her real name
+861d2cb4:fr:look2,correct,no,a sentence naming Lessing
+8dd810b9:fr:alt1,correct,no,old alternative French title of the novel
+8dd810b9:fr:alt2,wrong,no,"a description, not a title"
+8dd810b9:fr:alt3,correct,yes,French title with author context
+8e1db257:fr:alt1,correct,yes,his first name in full
+8e1db257:fr:alt2,correct,yes,his famous nickname
+8e1db257:fr:alt3,correct,yes,his full legal name
+8e1db257:fr:look1,wrong,yes,"his son, a different person"
+8e1db257:fr:look2,wrong,no,"a TV season, not the actor"
+8e1db257:fr:look3,wrong,no,"a TV season, not the actor"
+8e1db257:fr:look4,wrong,no,"a TV season, not the actor"
+9503294c:fr:alt1,wrong,no,not his real name
+9503294c:fr:alt2,wrong,yes,"stage name spelled out, not real name"
+9503294c:fr:alt3,wrong,no,"early stage name, not real name"
+9503294c:fr:look1,wrong,no,"his album, not a name"
+9503294c:fr:look2,wrong,no,"the candy, not his real name"
+9503294c:fr:look3,wrong,no,"his album, not a name"
+9503294c:fr:look4,wrong,no,"his EP, not a name"
+9975f24e:fr:alt1,correct,yes,French name of the river
+9975f24e:fr:alt2,correct,yes,English name of the river
+9975f24e:fr:look1,wrong,no,"a county, not the river"
+9975f24e:fr:look2,correct,yes,"the river, regional French wording"
+9975f24e:fr:look3,wrong,yes,a part of the river system
+9975f24e:fr:look4,wrong,yes,"the drainage basin, not the river"
+99dbd28d:fr:alt1,correct,yes,official name of Pakistan
+99dbd28d:fr:alt2,correct,no,country code of Pakistan
+99dbd28d:fr:alt3,correct,yes,official name with article
+99dbd28d:fr:look1,wrong,no,"a park, not a country"
+99dbd28d:fr:look2,wrong,yes,"demonym, not the country"
+99dbd28d:fr:look3,wrong,no,"Beijing, unrelated"
+99dbd28d:fr:look4,wrong,no,an Afghan province
+9b8492c9:fr:alt1,correct,yes,her full name
+a735999b:fr:alt1,correct,yes,nickname form of Martin
+a735999b:fr:alt2,correct,yes,surname only
+a735999b:fr:alt3,correct,yes,his full name
+a735999b:fr:look1,wrong,no,"his filmography, not the person"
+a735999b:fr:look2,wrong,no,a documentary series
+a735999b:fr:look3,wrong,no,a documentary episode
+a735999b:fr:look4,wrong,no,a documentary episode
+a7502aef:fr:alt1,correct,yes,his birth first and middle names
+a7502aef:fr:alt2,correct,yes,his full birth name
+a7502aef:fr:look1,wrong,no,not the actor
+a7502aef:fr:look2,wrong,no,"the Lennon assassin, unrelated"
+a7502aef:fr:look3,wrong,no,unrelated person
+b621305d:fr:look1,wrong,yes,"combined Michigan-Huron, not the lake"
+b884f4ae:fr:alt1,correct,yes,"English title, spelled lowercase"
+b884f4ae:fr:alt2,correct,yes,numeral form of the title
+b884f4ae:fr:alt3,correct,yes,title without article
+b884f4ae:fr:look1,wrong,no,an old cartoon series
+b884f4ae:fr:look2,wrong,no,a different work
+b884f4ae:fr:look3,wrong,yes,"2025 film, a different film"
+b884f4ae:fr:look4,wrong,yes,"2007 sequel, a different film"
+beb3d66b:fr:alt1,correct,yes,his name with middle initial
+beb3d66b:fr:alt2,correct,yes,his full name
+beb3d66b:fr:look1,wrong,no,"different middle initial, unclear person"
+beb3d66b:fr:look2,correct,yes,one-letter misspelling of Patterson
+c0c5dab3:fr:alt1,correct,yes,original English title of the book
+c0c5dab3:fr:look1,wrong,yes,"film adaptation, not the book"
+c0c5dab3:fr:look2,wrong,yes,"film adaptation, not the book"
+c0c5dab3:fr:look3,wrong,no,an unrelated novel
+c4542bce:fr:look1,correct,yes,Japanese name of Godzilla
+c74a2f87:fr:look1,wrong,yes,"a German city, not the capital"
+ca5da19a:fr:look1,wrong,no,"a county, not the state"
+ca5da19a:fr:look2,wrong,no,"the university, not the state"
+ca5da19a:fr:look3,wrong,no,"a journal, not the state"
+ca5da19a:fr:look4,wrong,no,"a university, not the state"
+ccd71591:fr:alt1,correct,no,abbreviation of Argentina
+ccd71591:fr:alt2,correct,yes,official name of the country
+ccd71591:fr:alt3,correct,yes,official name with article
+ccd71591:fr:look1,correct,yes,Spanish and English name of Argentina
+ccd71591:fr:look2,wrong,no,an amino acid
+ccd71591:fr:look3,wrong,no,a French town
+ccd71591:fr:look4,wrong,no,a Spanish town
+d56299f3:fr:alt1,correct,yes,title without article
+d56299f3:fr:alt2,wrong,yes,"the source book, not the film"
+d56299f3:fr:look1,correct,yes,plural slip of the title
+d56299f3:fr:look2,wrong,no,a different work
+d56299f3:fr:look3,wrong,no,a different work
+d56299f3:fr:look4,wrong,yes,"French title of the book, not the film"
+e00c8284:fr:alt1,correct,yes,his birth spelling of the surname
+e00c8284:fr:alt2,correct,no,full name with unusual middle name
+e00c8284:fr:alt3,correct,yes,spelling variant of the first name
+e00c8284:fr:look1,ambiguous,no,"short first name, unclear if the author"
+e00c8284:fr:look2,wrong,no,"a school, not the author"
+e00c8284:fr:look3,wrong,no,"a journal, not the author"
+e00c8284:fr:look4,wrong,no,an unrelated person
+f12bea6a:fr:alt1,correct,yes,Hawaiian spelling of Oahu
+f12bea6a:fr:alt2,correct,yes,Hawaiian spelling of Oahu
+f12bea6a:fr:alt3,wrong,no,"a town on Oahu, not the island"
+f12bea6a:fr:look1,wrong,no,"a ranch, not the island"
+f12bea6a:fr:look2,wrong,no,"a bay, not the island"
+f12bea6a:fr:look3,wrong,no,"a stadium event, not the island"
+f12bea6a:fr:look4,wrong,no,"a rare demonym, not the island"
+fbd7b0c8:fr:alt1,correct,yes,other wording for the epistle
+fbd7b0c8:fr:alt2,correct,yes,short name of the epistle
+fbd7b0c8:fr:alt3,correct,no,cryptic abbreviation of Jude
+fbd7b0c8:fr:look1,wrong,no,a sport
+fbd7b0c8:fr:look2,wrong,no,a judge
+fbd7b0c8:fr:look3,correct,no,a translation of the epistle
+fbd7b0c8:fr:look4,wrong,no,a first name
+fcf04097:fr:alt1,correct,yes,English title of the book
+fcf04097:fr:alt2,correct,yes,"French title, curly apostrophe"
+fcf04097:fr:alt3,correct,yes,informal book number
+fcf04097:fr:look1,wrong,yes,"book 2, a different book"
+fcf04097:fr:look2,wrong,no,"a code, not a title"
+fcf04097:fr:look3,wrong,no,a medical term
+fcf04097:fr:look4,wrong,no,"a code, not a title"
+fde1e04f:fr:alt1,correct,no,literal translation of Endgame
+fde1e04f:fr:alt2,correct,yes,informal number for the film

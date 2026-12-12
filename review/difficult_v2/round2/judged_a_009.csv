@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+2cc1a1f6:fr:look4,wrong,no,Japanese television network.
+c8cf3f59:en:look1,wrong,no,Catalogue label for a trailer of the film adaptation.
+7db58b99:ar:look1,wrong,no,Russian political party.
+7db58b99:ar:look2,wrong,no,Russian political party.
+7db58b99:ar:look3,wrong,no,Russian television channel.
+7db58b99:ar:look4,wrong,yes,Names Russia under the tsars.
+7db58b99:de:look1,wrong,no,Demonym for someone from Russia.
+7db58b99:de:look2,wrong,yes,Names the historical Russian Empire.
+7db58b99:de:look3,wrong,no,Adjective or language name.
+7db58b99:de:look4,wrong,no,Abbreviation for a radio identification technology.
+7db58b99:en:look1,wrong,no,Adjective or language name.
+7db58b99:en:look2,wrong,yes,Names a Bulgarian city.
+7db58b99:en:look3,wrong,no,Name of a mushroom genus.
+7db58b99:en:look4,wrong,no,Reads as an unrelated personal name.
+7db58b99:es:look1,wrong,no,Adjective or language name.
+7db58b99:es:look2,ambiguous,no,Dated wording could identify Russia or a report about it.
+7db58b99:es:look3,wrong,no,Russian rugby organization.
+7db58b99:es:look4,wrong,no,Russian tennis organization.
+7db58b99:fr:look1,wrong,no,Adjective or language name.
+7db58b99:fr:look2,wrong,no,Russian federation for the game of Go.
+7db58b99:fr:look3,wrong,yes,French name for a Bulgarian city.
+7db58b99:fr:look4,wrong,no,Russian football organization.
+946893d5:de:look1,ambiguous,yes,Could mean Scholastic or the academic publishing services company.
+946893d5:de:look2,correct,yes,Plausible German phonetic spelling of the publisher's name.
+946893d5:de:look3,wrong,yes,Names a reference database on scholastic philosophy.
+946893d5:de:look4,wrong,no,Names an unrelated person.
+946893d5:en:look1,ambiguous,yes,Could mean Scholastic or the academic publishing services company.
+946893d5:en:look2,wrong,yes,Names a reference database on scholastic philosophy.
+946893d5:en:look3,wrong,no,Names a philosophical tradition.
+946893d5:en:look4,wrong,yes,Names the Canadian branch of Scholastic.
+946893d5:es:look1,ambiguous,yes,Could mean Scholastic or the academic publishing services company.
+946893d5:es:look2,wrong,yes,Names a reference database on scholastic philosophy.
+946893d5:es:look3,wrong,no,Spanish term for scholastic philosophy.
+946893d5:es:look4,wrong,no,Names an unrelated person.
+946893d5:fr:look1,ambiguous,yes,Could mean Scholastic or the academic publishing services company.
+946893d5:fr:look2,wrong,yes,Names a reference database on scholastic philosophy.
+946893d5:fr:look3,wrong,no,French term for scholastic philosophy.
+946893d5:fr:look4,wrong,yes,Names the Canadian branch of Scholastic.
+70f73011:ar:look1,wrong,yes,Names a regional edition of the cooking show.
+70f73011:ar:look2,wrong,yes,Names the Moroccan edition of the cooking show.
+70f73011:de:look1,wrong,yes,Names a senior United States Navy position.
+70f73011:de:look2,wrong,yes,Names a senior United States Coast Guard position.
+70f73011:de:look3,wrong,yes,Names a general military rank.
+70f73011:en:look1,wrong,no,Plural title unrelated to the character's identity.
+70f73011:en:look2,wrong,yes,Names a rank shared by multiple people.
+70f73011:en:look3,wrong,yes,Names a senior United States Navy position.
+70f73011:en:look4,wrong,no,Names a military badge.
+70f73011:es:look1,wrong,yes,Names a senior United States Navy position.
+70f73011:es:look2,wrong,yes,Spanish rendering of a general military rank.
+70f73011:es:look3,wrong,yes,Spanish rendering of the military rank.
+70f73011:es:look4,wrong,yes,Names a real Coast Guard master chief.
+c2afeaa4:ar:look1,wrong,yes,Names a Mexican state.
+c2afeaa4:ar:look2,wrong,yes,Names the southern region of California.
+c2afeaa4:ar:look3,wrong,no,Names an ice hockey team.
+c2afeaa4:ar:look4,wrong,yes,Names a French Pacific territory.
+c2afeaa4:de:look1,correct,yes,Established nickname of California.
+c2afeaa4:de:look2,wrong,no,Names a chemical element.
+c2afeaa4:de:look3,wrong,no,Names an unrelated city.
+c2afeaa4:de:look4,wrong,no,Scientific name of a bird.
+c2afeaa4:en:look1,wrong,no,Refers to people associated with the Golden State.

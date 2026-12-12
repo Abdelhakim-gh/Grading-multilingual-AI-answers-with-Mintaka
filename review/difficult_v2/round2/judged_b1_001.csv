@@ -1,0 +1,56 @@
+cand_id,verdict,plausible,reason
+169af776:en:alt1,correct,yes,Full title of Orwell's novella
+169af776:en:alt2,correct,yes,Same title with an added article
+169af776:en:alt3,correct,yes,Names the novella and its author
+430bff30:en:alt1,correct,yes,Combines the author's pen name with his family name
+430bff30:en:alt2,correct,yes,Recognizable misspelling of Joe Hill
+5990982f:ar:alt1,correct,yes,Names Saint Paul without the state
+5990982f:ar:alt2,correct,yes,Alternative Arabic spelling of Saint Paul
+5990982f:ar:alt3,correct,yes,Same city with a minor misspelling of Minnesota
+6daba93f:ar:alt1,correct,yes,Arabic title of the Iron Man film
+76b5b8aa:en:alt1,correct,yes,Tom Cruise's full birth name
+76b5b8aa:fr:alt1,correct,yes,Tom Cruise's full birth name
+76b5b8aa:de:alt1,correct,yes,Tom Cruise's full birth name
+76b5b8aa:es:alt1,correct,yes,Tom Cruise's full birth name
+8ce82235:en:alt1,correct,yes,Dan is a short form of Daniel
+8ce82235:en:alt2,correct,yes,Daniel Craig's full name
+8ce82235:fr:alt1,correct,yes,Daniel Craig's full name
+8ce82235:ar:alt1,correct,yes,Arabic transliteration of Daniel Craig
+8ce82235:ar:alt2,correct,yes,Recognizable Arabic spelling of Daniel Craig
+8ce82235:ar:alt3,correct,yes,Recognizable misspelling of Craig in Arabic
+8ce82235:de:alt1,correct,yes,Daniel Craig's full name
+946893d5:en:alt1,correct,yes,Common short name of the publisher
+946893d5:en:alt2,wrong,yes,Names Scholastic's entertainment subsidiary
+946893d5:en:alt3,correct,no,Stock ticker for Scholastic Corporation
+a7657b1b:fr:alt1,correct,yes,Quebec broadcast title of the same series
+a7657b1b:ar:alt1,correct,yes,Arabic transliteration of Breaking Bad
+a7657b1b:ar:alt2,correct,yes,Arabic transliteration of Breaking Bad with a different consonant
+a7657b1b:ar:alt3,correct,yes,Arabic rendering of the Breaking Bad title
+ab083e49:de:alt1,correct,yes,Tibetan name for Mount Everest
+ab083e49:de:alt2,correct,yes,Chinese romanization of the name for Mount Everest
+ab083e49:de:alt3,correct,yes,Nepali name for Mount Everest
+ac27c3b8:fr:alt1,correct,yes,French name explicitly identifying the city
+ac27c3b8:fr:alt2,correct,yes,Hyphenated spelling of the city name
+ac27c3b8:fr:alt3,correct,yes,Names the city with an added hyphen
+ac27c3b8:ar:alt1,correct,yes,Same city name with a space
+ac27c3b8:ar:alt2,correct,yes,Recognizable shortened spelling of New York
+d95e15ff:de:alt1,correct,yes,German name for the saga in this comparison
+d95e15ff:es:alt1,correct,yes,Spanish name for the saga used in the question
+dc57d98a:ar:alt1,correct,yes,Same Arabic title without the definite article
+dc57d98a:ar:alt2,correct,yes,Arabic title with a missing letter
+e164dd0c:de:alt1,correct,no,Two-letter country code for India
+e164dd0c:de:alt2,correct,no,Three-letter country code for India
+e164dd0c:de:alt3,correct,yes,English name of the same country
+ee549ecc:en:alt1,correct,yes,Same name with a curly apostrophe
+ee549ecc:en:alt2,correct,yes,Playwright's full name including his middle name
+ee549ecc:en:alt3,correct,yes,Playwright's name with his middle initial
+ee549ecc:fr:alt1,correct,yes,Same name with a curly apostrophe
+ee549ecc:fr:alt2,correct,yes,Playwright's full name with a curly apostrophe
+ee549ecc:fr:alt3,correct,yes,Playwright's full name with a straight apostrophe
+ee549ecc:de:alt1,correct,yes,Playwright's full name including his middle name
+ee549ecc:de:alt2,correct,yes,Same name with a straight apostrophe
+ee549ecc:de:alt3,correct,yes,Playwright's name with his middle initial
+ee549ecc:es:alt1,correct,yes,Same name with a curly apostrophe
+ee549ecc:es:alt2,correct,yes,Playwright's name with his middle initial
+ee549ecc:es:alt3,correct,yes,Playwright's full name including his middle name
+ef22084b:es:alt1,correct,yes,Original English title of the novel

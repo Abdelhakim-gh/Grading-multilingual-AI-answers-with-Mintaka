@@ -1,0 +1,212 @@
+cand_id,verdict,plausible,reason
+006feb11:es:alt1,correct,yes,misspelling of Agatha
+006feb11:es:alt2,correct,yes,full name of the author
+006feb11:es:look1,wrong,no,a rose cultivar
+006feb11:es:look2,wrong,no,"TV series, not the author"
+006feb11:es:look3,wrong,no,a novel title
+006feb11:es:look4,wrong,no,a novel title
+0492908a:es:alt1,correct,yes,full name of the actor
+0492908a:es:alt2,correct,yes,"full name, spelling variant"
+0492908a:es:alt3,correct,yes,spelling variant of surname
+0492908a:es:look1,wrong,no,not a name
+0492908a:es:look2,wrong,no,unrelated string
+0492908a:es:look3,wrong,no,"a filmography, not a person"
+0492908a:es:look4,wrong,no,snake species name
+0bc9f1dd:es:alt1,correct,yes,"Old Line State, nickname of Maryland"
+0bc9f1dd:es:alt2,correct,yes,state of Maryland
+0bc9f1dd:es:alt3,correct,no,"postal abbreviation, unlikely in Spanish"
+0bc9f1dd:es:look1,wrong,no,"Liberian county, not the state"
+0bc9f1dd:es:look2,wrong,no,a university
+0bc9f1dd:es:look3,wrong,no,a person
+0bc9f1dd:es:look4,wrong,no,a drug
+0df8aad7:es:alt1,correct,yes,same name in English
+0df8aad7:es:alt2,correct,yes,full official name
+0fe0cc36:es:alt1,correct,yes,English title of the book
+13e1f561:es:alt1,correct,yes,English title of the film
+13e1f561:es:look1,wrong,yes,"the novel, not the film"
+1cb45ced:es:alt1,correct,no,"birth name of Lessing, unlikely answer"
+1cb45ced:es:alt2,correct,yes,full name of Lessing
+1cb45ced:es:look1,ambiguous,no,unattested double surname for Lessing
+1ea0c735:es:look1,ambiguous,yes,capital district inside Delhi; teachers may differ
+24bc648b:es:alt1,correct,yes,full name of Hepburn
+24bc648b:es:look1,wrong,no,"her mother, a different person"
+24bc648b:es:look2,wrong,no,a filmography
+24bc648b:es:look3,wrong,no,a documentary film
+24d038ec:es:alt1,correct,yes,the first film of the series
+24d038ec:es:alt2,correct,yes,the first film of the series
+24d038ec:es:look1,wrong,yes,"sequel, a different film"
+24d038ec:es:look2,wrong,yes,"sequel, a different film"
+24d038ec:es:look3,wrong,yes,"sequel, a different film"
+24d038ec:es:look4,wrong,no,a wrestler
+2ba64f93:es:look1,correct,yes,Spanish title of the book
+3a4a1ded:es:alt1,correct,no,Latin species name
+3a4a1ded:es:alt2,correct,no,abbreviated Latin name
+3a4a1ded:es:look1,wrong,no,"a subspecies, Latin name"
+3a4a1ded:es:look2,wrong,no,not a name for the animal
+3a4a1ded:es:look3,wrong,no,"a subspecies, Latin name"
+3a4a1ded:es:look4,wrong,no,"a subspecies, Latin name"
+3b4ea56d:es:alt1,correct,yes,Spanish title of the novel
+3b4ea56d:es:alt2,correct,yes,Spanish title of the novel
+3b4ea56d:es:alt3,correct,yes,Spanish title of the novel
+3b4ea56d:es:look1,wrong,no,a different work
+40becd0c:es:alt1,correct,yes,"the Big Apple, nickname"
+40becd0c:es:alt2,correct,yes,"New York City, word order"
+40becd0c:es:alt3,correct,yes,nickname of New York
+40becd0c:es:look1,correct,yes,"the Big Apple, nickname"
+40becd0c:es:look2,wrong,no,the stock exchange
+40becd0c:es:look3,correct,yes,phonetic spelling of New York
+40becd0c:es:look4,wrong,no,a university
+4442487a:es:alt1,correct,yes,official name of Argentina
+4442487a:es:alt2,correct,yes,official name of Argentina
+4442487a:es:alt3,correct,no,country code
+4442487a:es:look1,wrong,no,"not a clean name, extra number"
+4442487a:es:look2,wrong,no,an amino acid
+4442487a:es:look3,correct,yes,Argentina with article
+4442487a:es:look4,wrong,yes,"Algeria, a confusable country"
+524e0d04:es:alt1,correct,yes,"Lone Star State, nickname"
+524e0d04:es:alt2,wrong,no,not a Texas abbreviation
+524e0d04:es:alt3,correct,yes,state of Texas
+524e0d04:es:look1,wrong,no,an aircraft
+524e0d04:es:look2,wrong,no,a religious group
+524e0d04:es:look3,wrong,no,a university
+524e0d04:es:look4,wrong,no,a university
+55d90bff:es:alt1,correct,yes,full name of Brad Pitt
+55d90bff:es:alt2,correct,yes,given name of Brad Pitt
+55d90bff:es:alt3,correct,yes,full name of Brad Pitt
+55d90bff:es:look1,ambiguous,yes,misspelled surname or a different person
+55d90bff:es:look2,wrong,no,a filmography
+55d90bff:es:look3,wrong,no,"a relative, not the actor"
+55d90bff:es:look4,wrong,no,unrelated person
+5d8dc3ff:es:alt1,correct,yes,full name of James Ivory
+5d8dc3ff:es:look1,wrong,no,"different middle initial, other person"
+5d8dc3ff:es:look2,wrong,no,"a Scottish judge, different person"
+6506581f:es:alt1,wrong,yes,"an adjective, not the section"
+6d4dced4:es:alt1,correct,yes,full name of Johnny Depp
+6d4dced4:es:alt2,correct,yes,full name of Johnny Depp
+6d4dced4:es:alt3,correct,yes,full name with nickname
+6d4dced4:es:look1,wrong,no,"his son, a different person"
+6d4dced4:es:look2,wrong,no,a filmography
+6d4dced4:es:look3,wrong,no,a court case
+705b7763:es:alt1,correct,yes,hyphenated misspelling of Kanchenjunga
+705b7763:es:alt2,correct,yes,common spelling variant
+705b7763:es:alt3,correct,yes,spelling variant
+705b7763:es:look1,wrong,no,"a conservation area, not the mountain"
+75420938:es:alt1,correct,yes,English title of the novel
+75420938:es:look1,wrong,no,"Mao's march, a different thing"
+75420938:es:look2,wrong,no,a political slogan
+75420938:es:look3,wrong,no,a royal park
+7dd10c71:es:look1,wrong,no,"Canadian part, question asks about the US"
+7dd10c71:es:look2,wrong,yes,"a sub-range, not the whole range"
+7dd10c71:es:look3,wrong,no,"Alberta part, not the whole range"
+7ebba131:es:alt1,correct,yes,real name of Lady Gaga
+7ebba131:es:alt2,correct,yes,full real name of Lady Gaga
+7ebba131:es:alt3,ambiguous,no,her male alter ego persona
+7ebba131:es:look1,wrong,no,unrelated person
+7ebba131:es:look2,wrong,no,unrelated person
+7ebba131:es:look3,wrong,no,a concert residency
+7ebba131:es:look4,wrong,no,unrelated person
+861d2cb4:es:alt1,correct,no,"birth name of Lessing, unlikely answer"
+861d2cb4:es:alt2,correct,yes,full name of Lessing
+861d2cb4:es:look1,ambiguous,no,unattested double surname for Lessing
+8dd810b9:es:alt1,correct,no,early working title of the novel
+8dd810b9:es:alt2,correct,yes,English title of the novel
+8dd810b9:es:alt3,correct,yes,Spanish title of the novel
+8dd810b9:es:look1,correct,yes,common Spanish title of the novel
+8e1db257:es:alt1,correct,yes,nickname of Will Smith
+8e1db257:es:alt2,correct,yes,full name of Will Smith
+8e1db257:es:look1,wrong,no,"his son, a different person"
+8e1db257:es:look2,wrong,no,"his TV series, not the person"
+8e1db257:es:look3,wrong,no,unrelated person
+9503294c:es:alt1,wrong,no,not his real name
+9503294c:es:alt2,wrong,yes,"stage name, question asks real name"
+9503294c:es:alt3,wrong,no,"early stage name, not real name"
+9503294c:es:look1,wrong,yes,"an album, not his real name"
+9503294c:es:look2,wrong,no,a candy
+9503294c:es:look3,wrong,no,"an album, not a name"
+9503294c:es:look4,wrong,no,"an EP, not a name"
+9975f24e:es:alt1,correct,yes,Spanish name of the river
+9975f24e:es:alt2,correct,yes,the river with English spelling
+9975f24e:es:alt3,correct,yes,"the river, short name"
+9975f24e:es:look1,wrong,no,a county
+9975f24e:es:look2,wrong,no,a university
+9975f24e:es:look3,wrong,no,a university
+9975f24e:es:look4,wrong,no,a university
+99dbd28d:es:alt1,correct,yes,official name of Pakistan
+99dbd28d:es:alt2,correct,yes,Spanish spelling variant of Pakistan
+99dbd28d:es:alt3,correct,yes,"official name, spelling variant"
+99dbd28d:es:look1,wrong,no,unrelated word
+99dbd28d:es:look2,wrong,yes,"demonym plural, not the country"
+99dbd28d:es:look3,wrong,no,an Afghan province
+99dbd28d:es:look4,wrong,no,"former East Pakistan, now Bangladesh"
+9b8492c9:es:alt1,correct,yes,full name of the author
+a735999b:es:alt1,correct,yes,nickname of Scorsese
+a735999b:es:alt2,correct,yes,surname of Scorsese
+a735999b:es:alt3,correct,yes,full birth name of Scorsese
+a735999b:es:look1,wrong,no,a filmography
+a735999b:es:look2,wrong,no,a documentary series
+a735999b:es:look3,wrong,no,a film episode
+a735999b:es:look4,wrong,no,a film episode
+a7502aef:es:alt1,correct,yes,birth name of Vin Diesel
+a7502aef:es:look1,wrong,no,unrelated person
+b884f4ae:es:alt1,correct,yes,Spanish name of the Fantastic Four
+b884f4ae:es:alt2,correct,yes,Spanish name of the Fantastic Four
+b884f4ae:es:alt3,correct,yes,Spanish name of the Fantastic Four
+b884f4ae:es:look1,wrong,yes,"2025 film, not the one with Jordan"
+b884f4ae:es:look2,wrong,yes,"2007 sequel, a different film"
+b884f4ae:es:look3,wrong,no,a video game
+beb3d66b:es:alt1,correct,yes,name of Patterson with initial
+beb3d66b:es:alt2,correct,yes,full name of Patterson
+beb3d66b:es:look1,wrong,no,"different middle initial, other person"
+c0c5dab3:es:alt1,correct,yes,English title of the book
+c0c5dab3:es:look1,wrong,yes,"film adaptation, not the book"
+c0c5dab3:es:look2,wrong,yes,"film adaptation, not the book"
+c4542bce:es:alt1,wrong,no,"a weapon in the film, not a film"
+c74a2f87:es:look1,wrong,yes,"Frankfurt, a different city"
+ca5da19a:es:alt1,correct,no,"postal abbreviation, unlikely in Spanish"
+ca5da19a:es:alt2,correct,yes,"The First State, nickname"
+ca5da19a:es:alt3,correct,yes,state of Delaware
+ca5da19a:es:look1,wrong,yes,"the river, not the state"
+ca5da19a:es:look2,wrong,no,a university
+ca5da19a:es:look3,wrong,no,a township
+ca5da19a:es:look4,wrong,no,a journal
+ccd71591:es:alt1,correct,yes,official name of Argentina
+ccd71591:es:alt2,correct,yes,official name of Argentina
+ccd71591:es:alt3,correct,no,country code
+ccd71591:es:look1,wrong,no,"not a clean name, extra number"
+ccd71591:es:look2,wrong,no,an amino acid
+ccd71591:es:look3,correct,yes,Argentina with article
+ccd71591:es:look4,wrong,yes,"Algeria, a confusable country"
+d56299f3:es:alt1,correct,yes,Spanish title of the film
+d56299f3:es:alt2,correct,yes,short English title
+d56299f3:es:alt3,ambiguous,yes,"book title, also film's working title"
+d56299f3:es:look1,wrong,yes,a different film
+d56299f3:es:look2,wrong,no,a different work
+d56299f3:es:look3,wrong,no,a different work
+d56299f3:es:look4,wrong,no,a different documentary
+e00c8284:es:alt1,correct,yes,birth spelling of Hawthorne
+e00c8284:es:alt2,correct,no,invented middle name for Hawthorne
+e00c8284:es:alt3,correct,yes,misspelling of Nathaniel
+e00c8284:es:look1,correct,yes,short form of the first name
+e00c8284:es:look2,wrong,no,a journal
+e00c8284:es:look3,wrong,no,unrelated person
+e00c8284:es:look4,wrong,no,unrelated person
+f12bea6a:es:alt1,correct,yes,Oahu with apostrophe
+f12bea6a:es:alt2,correct,yes,Oahu with okina
+f12bea6a:es:look1,wrong,no,not an island name
+f12bea6a:es:look2,wrong,no,not an island name
+f12bea6a:es:look3,wrong,no,a school
+f12bea6a:es:look4,wrong,no,not an island name
+fbd7b0c8:es:alt1,correct,yes,Spanish name of the epistle
+fbd7b0c8:es:alt2,correct,yes,Spanish name of the epistle
+fbd7b0c8:es:alt3,correct,yes,Spanish name of the epistle
+fbd7b0c8:es:look1,wrong,yes,"the apostle who betrayed Jesus, not the book"
+fbd7b0c8:es:look2,wrong,no,unrelated musician
+fbd7b0c8:es:look3,wrong,no,unrelated musician
+fcf04097:es:look1,correct,yes,English title of the book
+fde1e04f:es:alt1,correct,yes,descriptive name of the fourth film
+fde1e04f:es:alt2,correct,yes,translation of Endgame
+fde1e04f:es:alt3,wrong,yes,the first film or franchise
+fde1e04f:es:look1,wrong,yes,"the first film, not the fourth"
+fde1e04f:es:look2,wrong,no,a comic series
+fde1e04f:es:look3,wrong,no,a comic series
+fde1e04f:es:look4,wrong,yes,"the second film, not the fourth"

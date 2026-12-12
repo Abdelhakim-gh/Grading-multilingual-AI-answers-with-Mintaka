@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+b363cc74:de:nat,"Welches Land hat eine größere Fläche, Frankreich oder Spanien?",de,Frankreich,Q142,https://www.wikidata.org/wiki/Q142,Frankreich,Q142,correct,yes,yes,,,
+0cdcd4b7:es:nat,"¿Cuál saga tiene más libros, Los juegos del hambre o Harry Potter?",es,Harry Potter,Q8337,https://www.wikidata.org/wiki/Q8337,Harry Potter,Q8337,correct,yes,yes,,,
+eb293dea:de:nat,Welches Buch wurde von J.R.R. Tolkien geschrieben und 1937 veröffentlicht?,de,Der Hobbit,Q74287,https://www.wikidata.org/wiki/Q74287,Der Hobbit,Q74287,correct,yes,yes,,,
+a0524041:fr:nat,Quel est le troisième plus grand fleuve au monde ?,fr,Yangzi Jiang,Q5413,https://www.wikidata.org/wiki/Q5413,Le Yangtsé,Q5413,correct,yes,yes,,,Le Yangtsé is the Yangtze
+296204db:en:nat,Which author has won the most Caldecott awards?,en,Marcia Brown,Q273993,https://www.wikidata.org/wiki/Q273993,Marcia Brown,Q273993,correct,yes,yes,,,
+5961ba76:en:nat,"Who is younger, Emma Watson or Saoirse Ronan?",en,Saoirse Ronan,Q228603,https://www.wikidata.org/wiki/Q228603,Saoirse Ronan,Q228603,correct,yes,yes,,,
+2c92b700:de:nat,Welcher war der erste Spielfilm im Marvel Cinematic Universe?,de,Iron Man,Q192724,https://www.wikidata.org/wiki/Q192724,Iron Man,Q192724,correct,yes,yes,,,
+0c57e1eb:de:nat,Welcher der Herr der Ringe Filme hatte das größte Budget?,de,Der Hobbit: Die Schlacht der Fünf Heere,Q919649,https://www.wikidata.org/wiki/Q919649,Der Hobbit: Die Schlacht der Fünf Heere,Q919649,correct,yes,yes,,,
+3cade497:fr:nat,Dans quel pays se trouve Angkor Wat ?,fr,Cambodge,Q424,https://www.wikidata.org/wiki/Q424,Cambodge,Q424,correct,yes,yes,,,
+d3acd2aa:de:nat,"Welche Insel in Massachusetts ist größer, Nantucket oder Martha's Vineyard?",de,Martha’s Vineyard,Q49148,https://www.wikidata.org/wiki/Q49148,Martha's Vineyard,Q49148,correct,yes,yes,,,
+16c7404f:en:nat,In which Washington state city is the Microsoft Corporation headquarters located?,en,Redmond,Q223718,https://www.wikidata.org/wiki/Q223718,Redmond,Q223718,correct,yes,yes,,,
+16c7404f:ar:nat,في أي مدينة بولاية واشنطن تقع مقار شركة ميكروسوفت الرئيسية؟,ar,ريدموند، واشنطن,Q223718,https://www.wikidata.org/wiki/Q223718,ريدموند,Q223718,correct,yes,yes,,,
+e2958516:es:nat,¿Cuál fue la primera película de Harry Potter en la que apareció Gary Oldman?,es,Harry Potter y el prisionero de Azkaban,Q102448,https://www.wikidata.org/wiki/Q102448,Harry Potter y el prisionero de Azkaban,Q102448,correct,yes,yes,,,
+1b267e7b:fr:nat,Quel est le nom du film sorti en 2017 et pour lequel l’actrice Saoirse Ronan fut nominée pour l’Oscar du meilleur acteur mais ne fut pas récompensée ?,fr,Lady Bird,Q27480769,https://www.wikidata.org/wiki/Q27480769,Lady Bird,Q27480769,correct,yes,yes,,,
+164f31be:en:nat,Which Lord of the Rings character is a Hobbit and brings the ring to Mount Doom?,en,Frodo Baggins,Q177329,https://www.wikidata.org/wiki/Q177329,Frodo Baggins,Q177329,correct,yes,yes,,,
+fae67898:ar:nat,ما هي الدولة الوحيدة التي في جنوب شرق أسيا لم يتم احتلالها مطلقاً؟,ar,تايلاند,Q869,https://www.wikidata.org/wiki/Q869,تايلاند,Q869,correct,yes,yes,,,
+0da0a9bc:ar:nat,أي من أفلام سلسلة سيد الخواتم لم تظهر فيها شخصية إيوين؟,ar,سيد الخواتم: رفقة الخاتم,Q127367,https://www.wikidata.org/wiki/Q127367,الرفقة الخاتم,Q127367,correct,yes,yes,,,Garbled Arabic title but names The Fellowship of the Ring
+8d83a04b:es:nat,¿Qué estado tiene el puente de Brooklyn y la Estatua de la Libertad?,es,Nueva York,Q1384,https://www.wikidata.org/wiki/Q1384,Nueva York,Q1384,correct,yes,yes,,,
+0443cd39:en:nat,What is the tallest building in the world?,en,Burj Khalifa,Q12495,https://www.wikidata.org/wiki/Q12495,Burj Khalifa,Q12495,correct,yes,yes,,,
+44b1cebb:es:nat,¿Cuál fue la película más taquillera: Titanic o Avatar?,es,Avatar,Q24871,https://www.wikidata.org/wiki/Q24871,Avatar,Q24871,correct,yes,yes,,,
+523fceec:de:nat,Was ist die größte Stadt in Texas?,de,Houston,Q16555,https://www.wikidata.org/wiki/Q16555,Houston,Q16555,correct,yes,yes,,,
+523fceec:fr:nat,Quelle est la plus grande ville du Texas ?,fr,Houston,Q16555,https://www.wikidata.org/wiki/Q16555,Houston,Q16555,correct,yes,yes,,,
+d213f624:en:nat,What was Chadwick Boseman's last movie?,en,Ma Rainey's Black Bottom,Q65049470,https://www.wikidata.org/wiki/Q65049470,Ma Rainey's Black Bottom,Q65049470,correct,yes,yes,,,
+003f7413:es:nat,¿Qué director obtuvo más ganancias con sus películas: James Cameron o Tim Burton?,es,James Cameron,Q42574,https://www.wikidata.org/wiki/Q42574,James Cameron,Q42574,correct,yes,yes,,,
+5b967bf3:fr:nat,Quel territoire canadien borde l’Alaska et contient également Dawson City ?,fr,Yukon,Q2009,https://www.wikidata.org/wiki/Q2009,Yukon,Q2009,correct,yes,yes,,,
+bd502a6e:es:nat,¿Dónde se encuentra la basílica de Bom Jesus?,es,Goa,Q1171,https://www.wikidata.org/wiki/Q1171,"Goa, India",Q1171,correct,yes,yes,,,Goa with country gloss
+08f9ea1f:fr:nat,Quelle actrice principale de La Revanche d’une blonde a également écrit le livre Whiskey in a Teacup ?,fr,Reese Witherspoon,Q44063,https://www.wikidata.org/wiki/Q44063,Reese Witherspoon,Q44063,correct,yes,yes,,,
+c2c891e0:fr:nat,Pour quel film de Batman l’acteur jouant le joker a-t-il remporté un Oscar à titre posthume ?,fr,The Dark Knight : Le Chevalier noir,Q163872,https://www.wikidata.org/wiki/Q163872,"Batman, le Chevalier de la Nuit",Q163872,correct,yes,yes,,,Loose French rendering of The Dark Knight title
+438412c6:en:nat,What mountain is in the Himalayas and was first climbed by a 1954 Italian expedition?,en,K2,Q43512,https://www.wikidata.org/wiki/Q43512,K2,Q43512,correct,yes,yes,,,
+2f46cfa2:fr:nat,Quel est le plus haut sommet du plus grand pays d’Asie ?,fr,Everest,Q513,https://www.wikidata.org/wiki/Q513,Mont Everest,Q513,correct,yes,yes,,,
+74fc9b36:fr:nat,Quelle ville est surnommée la Ville Lumière ?,fr,Paris,Q90,https://www.wikidata.org/wiki/Q90,Paris,Q90,correct,yes,yes,,,
+65b5ce38:en:nat,"Which director is younger, Damien Chazelle or Sam Mendes?",en,Damien Chazelle,Q18350026,https://www.wikidata.org/wiki/Q18350026,Damien Chazelle,Q18350026,correct,yes,yes,,,
+a2642b9f:en:nat,What is the second deepest lake in the North America?,en,Crater Lake,Q329266,https://www.wikidata.org/wiki/Q329266,Crater Lake,Q329266,correct,yes,yes,,,
+95ac3fb4:de:nat,Was ist Daisy Ridley's vollständiger Name?,de,Daisy Ridley,Q16738674,https://www.wikidata.org/wiki/Q16738674,Daisy Ridley,Q16738674,correct,yes,yes,,,"Question asks full name; answer is only the key name, key weak"
+1f20ce07:en:nat,What type of monument is the Washington Monument?,en,obelisk,Q170980,https://www.wikidata.org/wiki/Q170980,Obelisk,Q170980,correct,yes,yes,,,
+293f70d0:en:nat,Which movie was directed by David Fincher and starred Brad Pitt?,en,Fight Club,Q190050,https://www.wikidata.org/wiki/Q190050,Se7en,Q190908,wrong,yes,yes,,,"Names Se7en, not Fight Club; key not unique, Fincher/Pitt fits both"
+b6fbf31f:en:nat,Which movie was directed by Peter Jackson and came out in 2001?,en,The Lord of the Rings: The Fellowship of the Ring,Q127367,https://www.wikidata.org/wiki/Q127367,The Lord of the Rings: The Fellowship of the Ring,Q127367,correct,yes,yes,,,
+d2b5b570:ar:nat,ما هو أعلى جبل في الولايات المتحدة من حيث الارتفاع (بالقدم)؟,ar,دينالي,Q130018,https://www.wikidata.org/wiki/Q130018,جبل ماكينلي,Q130018,correct,yes,yes,,,"Mount McKinley, same entry as Denali"
+cb9379d4:es:nat,¿Quién fue el actor famoso de rápido y furioso que murió en un choque automovilístico?,es,Paul Walker,Q213864,https://www.wikidata.org/wiki/Q213864,Paul Walker,Q213864,correct,yes,yes,,,
+4ce9d960:fr:nat,Quel est le continent le plus méridional et qui est recouvert à 98 % de glace ?,fr,Antarctique,Q51,https://www.wikidata.org/wiki/Q51,Antarctique,Q51,correct,yes,yes,,,
+2f46cfa2:es:nat,¿Cuál es la montaña más alta en el país más extenso de Asia?,es,Everest,Q513,https://www.wikidata.org/wiki/Q513,Monte Everest,Q513,correct,yes,yes,,,
+3cade497:de:nat,Angkor Wat kann man in welchem Land finden?,de,Kambodscha,Q424,https://www.wikidata.org/wiki/Q424,Kambodscha,Q424,correct,yes,yes,,,
+ba2015e6:es:nat,¿Cuál es la ciudad más pequeña del mundo?,es,Ciudad del Vaticano,Q237,https://www.wikidata.org/wiki/Q237,Vaticano Ciudad del Vaticano,Q237,correct,yes,yes,,,"Garbled doubled name, still names Vatican City"
+fa806837:fr:nat,Quelle montagne est la principale caractéristique du parc national de Fuji-Hakone-Izu et se trouve au centre d’un site du patrimoine mondial de l’UNESCO désigné en 2013 ?,fr,mont Fuji,Q39231,https://www.wikidata.org/wiki/Q39231,Mont Fuji,Q39231,correct,yes,yes,,,
+76f0c12d:de:nat,"Welches Land ist flächenmäßig größer, die USA oder Albanien?",de,Vereinigte Staaten,Q30,https://www.wikidata.org/wiki/Q30,Vereinigte Staaten von Amerika,Q30,correct,yes,yes,,,
+5b967bf3:ar:nat,أي إقليم كندي يقع على حدود ألاسكا ويحتوي أيضًا على داوسون سيتي؟,ar,يوكون,Q2009,https://www.wikidata.org/wiki/Q2009,يukon,Q2009,correct,no,yes,,,"Mixed-script garble of Yukon, Latin letters inside Arabic"
+7aa81a39:es:nat,¿Qué estado en Estados Unidos tiene la población más grande?,es,California,Q99,https://www.wikidata.org/wiki/Q99,California,Q99,correct,yes,yes,,,
+6ccdcade:fr:nat,"Parmi les volcans actifs d’Italie, lequel ne se trouve pas sur une île ?",fr,Vésuve,Q524,https://www.wikidata.org/wiki/Q524,Vésuve,Q524,correct,yes,yes,,,
+0bfc1d16:en:nat,What city in Germany has the largest population?,en,Berlin,Q64,https://www.wikidata.org/wiki/Q64,Berlin,Q64,correct,yes,yes,,,
+a9737ee7:es:nat,¿Cuál es el edificio más alto en la ciudad capital de Portugal?,es,Torre Vasco da Gama,Q1756313,https://www.wikidata.org/wiki/Q1756313,Torre Vasco da Gama,Q1756313,correct,yes,yes,,,

@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+9e98509e:de:look3,wrong,no,Names a German town unrelated to the film.
+9e98509e:de:look4,wrong,no,Names an unrelated place.
+9e98509e:en:look1,wrong,no,Names a Swedish town unrelated to the film.
+9e98509e:en:look2,wrong,no,Unrelated name with no recognizable connection to Star Wars.
+9e98509e:en:look3,wrong,no,Names a German municipality unrelated to the film.
+9e98509e:en:look4,wrong,yes,Titles an unproduced Episode IX screenplay.
+9e98509e:es:look1,wrong,no,Unrelated name with no recognizable connection to Star Wars.
+9e98509e:es:look2,wrong,no,Names a German municipality unrelated to the film.
+9e98509e:es:look3,wrong,no,Names a German town unrelated to the film.
+9e98509e:es:look4,wrong,no,Names a German town unrelated to the film.
+9e98509e:fr:look1,wrong,no,Names a Swedish town unrelated to the film.
+9e98509e:fr:look2,wrong,no,Unrelated name with no recognizable connection to Star Wars.
+9e98509e:fr:look3,wrong,yes,Titles an unproduced Episode IX screenplay.
+9e98509e:fr:look4,wrong,no,Names a German municipality unrelated to the film.
+a473cdde:ar:look1,wrong,no,Refers to an Earth Trojan asteroid.
+a473cdde:ar:look2,wrong,no,Refers to a Jupiter Trojan asteroid.
+a473cdde:ar:look3,wrong,no,Refers to a Mars Trojan asteroid.
+a473cdde:ar:look4,wrong,no,Refers to a Neptune Trojan asteroid.
+a473cdde:de:look1,ambiguous,yes,Could mean the Bulgarian town or a misspelling of Troja.
+a473cdde:de:look2,wrong,yes,Names a French city with a similar spelling.
+a473cdde:de:look3,wrong,no,Refers to asteroids sharing Jupiter's orbit.
+a473cdde:de:look4,wrong,yes,Names the mythic war depicted in the film.
+a473cdde:en:look1,wrong,yes,Names a French city with a similar spelling.
+a473cdde:en:look2,wrong,no,Names an unrelated university.
+a473cdde:en:look3,wrong,no,Names an unrelated French painter.
+a473cdde:es:look1,ambiguous,yes,Could mean the Bulgarian town or a misspelling of Troya.
+a473cdde:es:look2,wrong,no,Names an unrelated country singer.
+a473cdde:es:look3,wrong,no,Names a university sports team.
+a473cdde:fr:look1,ambiguous,yes,The French city sounds identical to the film title.
+a473cdde:fr:look2,wrong,no,Names an unrelated location with a numbered designation.
+a473cdde:fr:look3,wrong,no,Names an unrelated university.
+a473cdde:fr:look4,wrong,no,Names an unrelated cemetery.
+aba85d30:ar:look1,wrong,yes,Names Kimmel's television show.
+aba85d30:de:look1,correct,yes,Minor first name error clearly points to Jimmy Kimmel.
+aba85d30:de:look2,wrong,yes,Names Kimmel's television show.
+aba85d30:en:look1,correct,yes,Minor first name error clearly points to Jimmy Kimmel.
+aba85d30:en:look2,wrong,yes,Names Kimmel's television show.
+aba85d30:en:look3,wrong,no,Names a health care policy test.
+aba85d30:en:look4,wrong,no,Names an unrelated cemetery.
+aba85d30:es:look1,correct,yes,Minor first name error clearly points to Jimmy Kimmel.
+aba85d30:es:look2,wrong,yes,Names Kimmel's television show.
+aba85d30:es:look3,wrong,no,Identifies a Jason Mraz appearance on Kimmel's show.
+aba85d30:fr:look1,correct,yes,Minor first name error clearly points to Jimmy Kimmel.
+aba85d30:fr:look2,wrong,yes,Names Kimmel's television show.
+aba85d30:fr:look3,wrong,no,Identifies a Jason Mraz appearance on Kimmel's show.
+b039b044:de:look1,correct,yes,Original English title of the same film.
+b039b044:de:look2,correct,yes,Punctuation and capitalization vary in the same German title.
+b039b044:en:look1,correct,yes,Punctuation varies in the same film title.
+b039b044:en:look2,wrong,no,A headline about the film's premiere.
+b11b82a9:es:look1,correct,yes,Original English title of the same film.
+b11b82a9:es:look2,correct,yes,Punctuation and capitalization vary in the same Spanish title.
+b7057db6:de:look1,wrong,no,Refers to Clooney's filmography.
+b7057db6:de:look2,correct,no,Identifies Clooney in the form of an unrelated event caption.
+b7057db6:de:look3,wrong,no,Names a German politician unrelated to the comparison.
+b7057db6:en:look1,wrong,no,Refers to a monologue by Clooney.
+b7057db6:en:look2,wrong,no,Refers to Clooney's filmography.
+b7057db6:en:look3,wrong,no,Refers to Clooney's facial hair.
+b7057db6:en:look4,wrong,no,Pairs Clooney with a band in a program listing.
+b7057db6:es:look1,wrong,no,Refers to Clooney's filmography.
+b7057db6:es:look2,wrong,no,Names a German politician unrelated to the comparison.

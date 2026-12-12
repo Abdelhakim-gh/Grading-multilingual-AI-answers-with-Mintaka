@@ -1,0 +1,195 @@
+cand_id,verdict,plausible,reason
+0368e873:ar:look1,wrong,yes,Title of the second Iron Man film
+0368e873:ar:look2,wrong,yes,Title of the third Iron Man film
+0368e873:ar:look3,wrong,yes,Ironside is a different name
+0368e873:ar:look4,correct,yes,Civilian name and superhero name identify one character
+06e90b1b:ar:look1,wrong,no,Names a geological time interval
+06e90b1b:ar:look2,wrong,no,Names the Tournaisian geological age
+06e90b1b:ar:look3,wrong,no,Names the film Mississippi Burning
+06e90b1b:ar:look4,wrong,no,Names a geological stage.
+2023362f:ar:look1,wrong,yes,This selects Brazil's Northeast Region.
+2023362f:ar:look2,wrong,no,The country qualifier identifies a region in Cameroon.
+2225f784:ar:look1,wrong,no,Names Seattle's Kraken hockey team.
+2225f784:ar:look2,wrong,no,Names Seattle's Storm basketball team.
+2225f784:ar:look3,wrong,no,Names Seattle's Seahawks football team.
+2225f784:ar:look4,wrong,no,Names Seattle's Sounders soccer team.
+234bfa40:ar:look1,ambiguous,yes,Arabic title can refer to multiple film adaptations.
+234bfa40:ar:look2,wrong,no,Names a collection of essays by Hermann Hesse.
+2cc1a1f6:ar:look1,wrong,yes,Names Toquerville in Utah
+2cc1a1f6:ar:look2,wrong,no,Names a stadium in Tokyo
+2cc1a1f6:ar:look3,wrong,no,Names Tokyo's subway operator
+2cc1a1f6:ar:look4,wrong,no,Names a German band
+2edd3bca:ar:look1,ambiguous,yes,Could be a rendering of Dan Brown or novelist Don Brown
+2f724f11:ar:look1,wrong,yes,Names the first sequel
+2f724f11:ar:look2,wrong,yes,Names the second sequel
+2f724f11:ar:look3,ambiguous,yes,Could mean the Marvel film or the animated series
+2f724f11:ar:look4,wrong,yes,Names the holiday special
+35025fea:ar:look1,wrong,yes,Adds an ordinal that changes the book title.
+35025fea:ar:look2,wrong,no,Names a field of psychology unrelated to the novel.
+35025fea:ar:look3,wrong,no,Names a psychological condition unrelated to the novel.
+35025fea:ar:look4,wrong,no,Describes China's position on a political crisis.
+362de701:ar:look1,correct,yes,Final letter misspelling of Canada in this choice
+362de701:ar:look2,wrong,yes,Names Kendari in Indonesia
+362de701:ar:look3,wrong,no,Names an airline
+362de701:ar:look4,wrong,yes,Names the historical colony of Lower Canada
+395de9c1:ar:look1,wrong,no,Names the first television season
+395de9c1:ar:look2,wrong,no,Names the seventh television season
+395de9c1:ar:look3,wrong,no,Names the eighth television season
+395de9c1:ar:look4,wrong,no,Names the third television season
+4055dbdc:ar:look1,wrong,yes,Adds Matt Damon to the single requested actor.
+42c55b4e:ar:look1,wrong,no,Means a bank
+42c55b4e:ar:look2,wrong,no,Generic plural for towns or regions
+42c55b4e:ar:look3,wrong,yes,Refers to ancient Egypt
+42c55b4e:ar:look4,wrong,no,Names the Egyptian Arabic dialect
+430bff30:ar:look1,wrong,yes,Healy is a different surname
+430bff30:ar:look2,wrong,yes,Hilton is a different surname
+430bff30:ar:look3,wrong,yes,Joe Hill Louis was a blues musician
+430bff30:ar:look4,wrong,yes,Hildebrand is a different surname
+473d676a:ar:look1,wrong,yes,Names the valley that contains the city.
+473d676a:ar:look2,wrong,no,Names a newspaper.
+473d676a:ar:look3,wrong,no,Names a casino company.
+473d676a:ar:look4,wrong,yes,Names the resort corridor associated with the city.
+4d3a7c68:ar:look1,wrong,no,Hawaiian adjective rather than a state name.
+4d3a7c68:ar:look2,wrong,yes,Names the Polynesian ancestral homeland Hawaiki.
+4d3a7c68:ar:look3,wrong,no,Names a television series set in Hawaii.
+4d3a7c68:ar:look4,wrong,no,Indigenous Hawaiian people
+4ff2bfb7:ar:look1,wrong,yes,Names the film The Desolation of Smaug.
+4ff2bfb7:ar:look2,wrong,yes,Names the film An Unexpected Journey.
+4ff2bfb7:ar:look3,wrong,yes,Names the film The Battle of the Five Armies.
+507af740:ar:look1,wrong,yes,Names Detroit's American football team.
+507af740:ar:look2,wrong,yes,Names Detroit's basketball team.
+507af740:ar:look3,wrong,yes,Names Detroit's ice hockey team.
+5620e140:ar:look1,wrong,no,Explicitly names the soundtrack for the film adaptation
+5620e140:ar:look2,correct,yes,Arabic transliteration of the English book title
+56ef7c69:ar:look1,wrong,yes,Similar sounding name of a mountain near Mecca
+56ef7c69:ar:look2,wrong,yes,Similar sounding name with a different ending
+56ef7c69:ar:look3,wrong,no,Name of a Tunisian fish dish
+56ef7c69:ar:look4,wrong,no,Name of an Iranian village
+5990982f:ar:alt1,correct,yes,Names Saint Paul without the state
+5990982f:ar:alt2,correct,yes,Alternative Arabic spelling of Saint Paul
+5990982f:ar:alt3,correct,yes,Same city with a minor misspelling of Minnesota
+5990982f:ar:look1,wrong,yes,Names the similarly named Hamburg district of St. Pauli.
+5990982f:ar:look2,ambiguous,yes,Could mean the apostle or a rendering of the city.
+5990982f:ar:look3,wrong,yes,Renders the distinct place name St. Paul's.
+5990982f:ar:look4,wrong,yes,Names the Austrian city of St. Poelten.
+6b5e1f02:ar:look1,wrong,no,Arabic word for housing
+6b5e1f02:ar:look2,wrong,no,Hockey team named Alaska Aces
+6b5e1f02:ar:look3,wrong,no,Name of a parasitic disease
+6b5e1f02:ar:look4,wrong,no,Stage name of a drag performer
+6b8156db:ar:look1,wrong,yes,German colony covering part of the island
+6b8156db:ar:look2,wrong,yes,Dutch colony covering the western part of the island
+6daba93f:ar:alt1,correct,yes,Arabic title of the Iron Man film
+6daba93f:ar:look1,wrong,yes,First sequel to the film.
+6daba93f:ar:look2,wrong,yes,Second sequel to the film.
+6daba93f:ar:look3,wrong,no,Unrelated television title.
+70f73011:ar:look1,wrong,yes,Names a regional edition of the cooking show.
+70f73011:ar:look2,wrong,yes,Names the Moroccan edition of the cooking show.
+72d1e6dd:ar:look1,correct,yes,Arabic film title with the article omitted.
+72d1e6dd:ar:look2,wrong,yes,The trilogy includes three films.
+72d1e6dd:ar:look3,wrong,yes,Names the second film.
+72d1e6dd:ar:look4,wrong,yes,Names the third film.
+76b5b8aa:ar:look1,correct,yes,A natural Arabic spelling variant of Tom Cruise.
+76b5b8aa:ar:look2,wrong,no,Title of an unauthorized biography about the actor.
+76b5b8aa:ar:look3,wrong,no,A headline about Cruise announcing a film.
+7db58b99:ar:look1,wrong,no,Russian political party.
+7db58b99:ar:look2,wrong,no,Russian political party.
+7db58b99:ar:look3,wrong,no,Russian television channel.
+7db58b99:ar:look4,wrong,yes,Names Russia under the tsars.
+87615bbd:ar:look1,wrong,yes,Second Superman film.
+87615bbd:ar:look2,wrong,yes,Third Superman film.
+87615bbd:ar:look3,wrong,yes,Title of a Superman television series.
+87615bbd:ar:look4,wrong,yes,Different Superman film featuring Batman.
+8ce82235:ar:alt1,correct,yes,Arabic transliteration of Daniel Craig
+8ce82235:ar:alt2,correct,yes,Recognizable Arabic spelling of Daniel Craig
+8ce82235:ar:alt3,correct,yes,Recognizable misspelling of Craig in Arabic
+8ce82235:ar:look1,wrong,yes,Similar first name with a different surname
+8ce82235:ar:look2,wrong,yes,Names a different actor
+8ce82235:ar:look3,wrong,no,Names an unrelated composer
+98931fad:ar:look1,wrong,yes,Adjective derived from the old name Islambol
+98931fad:ar:look2,ambiguous,yes,Could mean Istanbul's Ottoman name or Kazakhstan's capital
+98931fad:ar:look3,wrong,yes,Demonym or surname derived from Istanbul
+98931fad:ar:look4,wrong,no,Istanbul's urban rail network
+a7657b1b:ar:alt1,correct,yes,Arabic transliteration of Breaking Bad
+a7657b1b:ar:alt2,correct,yes,Arabic transliteration of Breaking Bad with a different consonant
+a7657b1b:ar:alt3,correct,yes,Arabic rendering of the Breaking Bad title
+a7657b1b:ar:look1,wrong,yes,Names a mobile game based on the series.
+ab083e49:ar:look1,wrong,no,Names a game company
+ab083e49:ar:look2,wrong,no,Names schools
+ab083e49:ar:look3,wrong,no,Topic heading about Everest in popular culture
+ac27c3b8:ar:alt1,correct,yes,Same city name with a space
+ac27c3b8:ar:alt2,correct,yes,Recognizable shortened spelling of New York
+ac27c3b8:ar:look1,wrong,yes,"Names Newark, a separate American city."
+ac27c3b8:ar:look2,wrong,yes,New York Mills is a separate municipality.
+ac27c3b8:ar:look3,wrong,no,Names a New York basketball team.
+ac27c3b8:ar:look4,wrong,no,Names a New York rock band.
+af735686:ar:look1,wrong,no,Plural name for Amazon women
+af735686:ar:look2,correct,yes,Arabic transliteration of the river's Spanish and Portuguese name
+af735686:ar:look3,wrong,no,Refers to the Amazon women of legend
+af735686:ar:look4,wrong,yes,Names the Amazon rainforest
+b0332ca2:ar:look1,wrong,yes,Oregon City is a city within the state
+b0332ca2:ar:look2,wrong,no,Names a correctional institution
+b0332ca2:ar:look3,wrong,no,Names a French commune
+b5a20432:ar:look1,wrong,yes,Ostend is a city in Belgium.
+b5a20432:ar:look2,wrong,no,Title of a television series.
+b67659f6:ar:look1,correct,yes,Small misspelling of the Arabic title
+b67659f6:ar:look2,wrong,no,Libyan port town
+b67659f6:ar:look3,wrong,no,District in Aden
+bb1f99e2:ar:look1,wrong,yes,Brazil's capital is a different city from Rio de Janeiro
+bb1f99e2:ar:look2,wrong,no,Plural demonym referring to Brazilian people
+bb1f99e2:ar:look3,wrong,no,Names a historical regime while the Arabic question asks for a city
+bb1f99e2:ar:look4,wrong,no,Names a historical regime while the Arabic question asks for a city
+bcb4e4d7:ar:look1,correct,yes,Arabic rendering of the title shared with the series
+bcb4e4d7:ar:look2,wrong,yes,Subtitle identifies a related game
+bcb4e4d7:ar:look3,ambiguous,yes,Could mean the second edition of the novel or game
+bcb4e4d7:ar:look4,wrong,yes,Title of the entire book series
+c2afeaa4:ar:look1,wrong,yes,Names a Mexican state.
+c2afeaa4:ar:look2,wrong,yes,Names the southern region of California.
+c2afeaa4:ar:look3,wrong,no,Names an ice hockey team.
+c2afeaa4:ar:look4,wrong,yes,Names a French Pacific territory.
+c999b363:ar:look1,wrong,yes,Citylike form with a different ending from Tokyo
+c999b363:ar:look2,wrong,no,Baseball stadium in Tokyo
+c999b363:ar:look3,wrong,no,Tokyo subway system
+c999b363:ar:look4,wrong,no,Name of a band
+d454d46a:ar:look1,wrong,yes,Feminine adjective meaning Hawaiian
+d454d46a:ar:look2,wrong,yes,Names the Polynesian ancestral homeland
+d454d46a:ar:look3,wrong,no,Title of a television series
+d454d46a:ar:look4,wrong,no,Names the Indigenous people of Hawaii
+d8c4cbef:ar:look1,wrong,no,A French television channel
+d8c4cbef:ar:look2,wrong,yes,France's wartime Vichy regime
+d8c4cbef:ar:look3,wrong,yes,A former French colony in North America
+d8c4cbef:ar:look4,wrong,yes,The continental part of France
+d95e15ff:ar:look1,wrong,yes,Names The Force Awakens.
+d95e15ff:ar:look2,wrong,yes,Names a Clone Wars spinoff.
+d95e15ff:ar:look3,wrong,yes,Names The Phantom Menace.
+d95e15ff:ar:look4,wrong,yes,Names Return of the Jedi.
+dc57d98a:ar:alt1,correct,yes,Same Arabic title without the definite article
+dc57d98a:ar:alt2,correct,yes,Arabic title with a missing letter
+dc57d98a:ar:look1,wrong,no,A historical figure nicknamed the Alchemist
+dc57d98a:ar:look2,wrong,yes,A manga series with a similar title
+dc57d98a:ar:look3,wrong,yes,Title of an anime adaptation of a different work
+dc57d98a:ar:look4,wrong,no,Explicitly identifies a television series
+e164dd0c:ar:look1,wrong,no,Masculine demonym or adjective meaning Indian.
+e164dd0c:ar:look2,wrong,no,Means Hindi or the feminine adjective Indian.
+e164dd0c:ar:look3,wrong,no,Names the Hindustani language.
+e164dd0c:ar:look4,wrong,no,Names the Urdu language.
+e82e6399:ar:look1,wrong,no,Aniston's list of credits
+e993d5ec:ar:look1,wrong,yes,Names the fourth novel in the series
+e993d5ec:ar:look2,wrong,yes,Names the first novel in the series
+e993d5ec:ar:look3,wrong,yes,Names the first film adapting the final novel
+e993d5ec:ar:look4,wrong,yes,Names the second film adapting the final novel
+ec497230:ar:look1,wrong,yes,Kitui is a town in Kenya
+ec497230:ar:look2,wrong,no,Chemical term for a ketone
+ec497230:ar:look3,wrong,no,Name of the polymer chitosan
+ec497230:ar:look4,wrong,no,Fungal name
+ef22084b:ar:look1,ambiguous,yes,Used for both the TV adaptation and the novel.
+ef22084b:ar:look2,wrong,yes,Names the Seven Kingdoms game adaptation.
+ef22084b:ar:look3,ambiguous,yes,Could mean a book edition or a game adaptation.
+ef22084b:ar:look4,wrong,yes,Names the whole book series.
+f845bb2e:ar:look1,wrong,yes,Brazil's capital city
+f845bb2e:ar:look2,wrong,no,Plural demonym for Brazilians
+f845bb2e:ar:look3,wrong,yes,Refers to Brazil's first republican period
+f845bb2e:ar:look4,wrong,yes,Refers to Brazil's fourth republican period
+f973eaab:ar:look1,wrong,yes,Names the wider valley around Las Vegas
+f973eaab:ar:look2,wrong,no,Names a Las Vegas newspaper
+f973eaab:ar:look3,wrong,no,Names a casino and resort company
+f973eaab:ar:look4,wrong,yes,Names the resort district commonly associated with Las Vegas

@@ -1,0 +1,61 @@
+cand_id,lang,question,question_en,key_label,key_label_en,key_description,text
+3fec5e60:en:look2,en,Which actor played Spider-Man in the first Spider-Man movie?,Which actor played Spider-Man in the first Spider-Man movie?,Tobey Maguire,Tobey Maguire,American actor and film producer (born 1975),Tobey Maguire filmography
+3fec5e60:es:look1,es,¿Quién inerpretó a Spiderman en la primera película de Spiderman?,Which actor played Spider-Man in the first Spider-Man movie?,Tobey Maguire,Tobey Maguire,American actor and film producer (born 1975),filmografía de Tobey Maguire
+3fec5e60:fr:look1,fr,Quel acteur a joué le rôle de Spiderman dans le premier film ?,Which actor played Spider-Man in the first Spider-Man movie?,Tobey Maguire,Tobey Maguire,American actor and film producer (born 1975),filmographie de Tobey Maguire
+6b8156db:ar:look1,ar,ما هي ثاني أكبر جزيرة في العالم؟,What is the 2nd largest Island in the world?,غينيا الجديدة,New Guinea,island in the Pacific Ocean,غينيا الجديدة الألمانية
+6b8156db:ar:look2,ar,ما هي ثاني أكبر جزيرة في العالم؟,What is the 2nd largest Island in the world?,غينيا الجديدة,New Guinea,island in the Pacific Ocean,غينيا الجديدة الهولندية
+6b8156db:de:look1,de,Welches ist die zweitgrößte Insel der Welt?,What is the 2nd largest Island in the world?,Neuguinea,New Guinea,island in the Pacific Ocean,Iriania
+6b8156db:de:look2,de,Welches ist die zweitgrößte Insel der Welt?,What is the 2nd largest Island in the world?,Neuguinea,New Guinea,island in the Pacific Ocean,Westneuguinea
+6b8156db:de:look3,de,Welches ist die zweitgrößte Insel der Welt?,What is the 2nd largest Island in the world?,Neuguinea,New Guinea,island in the Pacific Ocean,Nieuw-Guineastraat
+6b8156db:de:look4,de,Welches ist die zweitgrößte Insel der Welt?,What is the 2nd largest Island in the world?,Neuguinea,New Guinea,island in the Pacific Ocean,Nieuw Guineaplein
+6b8156db:en:look1,en,What is the 2nd largest Island in the world?,What is the 2nd largest Island in the world?,New Guinea,New Guinea,island in the Pacific Ocean,Nieuw-Guineastraat
+6b8156db:en:look2,en,What is the 2nd largest Island in the world?,What is the 2nd largest Island in the world?,New Guinea,New Guinea,island in the Pacific Ocean,Nieuw Guineaplein
+6b8156db:en:look3,en,What is the 2nd largest Island in the world?,What is the 2nd largest Island in the world?,New Guinea,New Guinea,island in the Pacific Ocean,Papua New Guinea
+6b8156db:en:look4,en,What is the 2nd largest Island in the world?,What is the 2nd largest Island in the world?,New Guinea,New Guinea,island in the Pacific Ocean,New Guinean mark
+6b8156db:es:look1,es,¿Cuál es la segunda isla más grande del mundo?,What is the 2nd largest Island in the world?,Nueva Guinea,New Guinea,island in the Pacific Ocean,Marco de Nueva Guinea
+6b8156db:es:look2,es,¿Cuál es la segunda isla más grande del mundo?,What is the 2nd largest Island in the world?,Nueva Guinea,New Guinea,island in the Pacific Ocean,Campaña de Nueva Guinea
+6b8156db:es:look3,es,¿Cuál es la segunda isla más grande del mundo?,What is the 2nd largest Island in the world?,Nueva Guinea,New Guinea,island in the Pacific Ocean,Papúa Nueva Guinea
+6b8156db:es:look4,es,¿Cuál es la segunda isla más grande del mundo?,What is the 2nd largest Island in the world?,Nueva Guinea,New Guinea,island in the Pacific Ocean,papúes
+6b8156db:fr:look1,fr,Quelle est la deuxième plus grande île au monde ?,What is the 2nd largest Island in the world?,Nouvelle-Guinée,New Guinea,island in the Pacific Ocean,Crocodile de Nouvelle-Guinée
+6b8156db:fr:look2,fr,Quelle est la deuxième plus grande île au monde ?,What is the 2nd largest Island in the world?,Nouvelle-Guinée,New Guinea,island in the Pacific Ocean,campagne de Nouvelle-Guinée
+6b8156db:fr:look3,fr,Quelle est la deuxième plus grande île au monde ?,What is the 2nd largest Island in the world?,Nouvelle-Guinée,New Guinea,island in the Pacific Ocean,Compagnie de Nouvelle-Guinée
+6b8156db:fr:look4,fr,Quelle est la deuxième plus grande île au monde ?,What is the 2nd largest Island in the world?,Nouvelle-Guinée,New Guinea,island in the Pacific Ocean,Iriania
+dc57d98a:ar:look1,ar,ما هو الكتاب الذي ألفه Paulo والذي حقق أكبر عدد من المبيعات؟,Which of Paulo Coelho books is most sold?,الخيميائي,The Alchemist,1988 novel by Paulo Coelho,يوهان الخيميائي
+dc57d98a:ar:look2,ar,ما هو الكتاب الذي ألفه Paulo والذي حقق أكبر عدد من المبيعات؟,Which of Paulo Coelho books is most sold?,الخيميائي,The Alchemist,1988 novel by Paulo Coelho,الخيميائي الفولاذي
+dc57d98a:ar:look3,ar,ما هو الكتاب الذي ألفه Paulo والذي حقق أكبر عدد من المبيعات؟,Which of Paulo Coelho books is most sold?,الخيميائي,The Alchemist,1988 novel by Paulo Coelho,الخيميائي الفولاذي: فل متل ألكمست
+dc57d98a:ar:look4,ar,ما هو الكتاب الذي ألفه Paulo والذي حقق أكبر عدد من المبيعات؟,Which of Paulo Coelho books is most sold?,الخيميائي,The Alchemist,1988 novel by Paulo Coelho,الخيميائي الفولاذي: مسلسل تلفزيوني
+dc57d98a:de:look1,de,Welches der Bücher von Paulo Coelho ist das meistverkaufte?,Which of Paulo Coelho books is most sold?,Der Alchimist,The Alchemist,1988 novel by Paulo Coelho,Der Alchemist
+dc57d98a:en:look1,en,Which of Paulo Coelho books is most sold?,Which of Paulo Coelho books is most sold?,The Alchemist,The Alchemist,1988 novel by Paulo Coelho,Alchemist Simulator
+dc57d98a:en:look2,en,Which of Paulo Coelho books is most sold?,Which of Paulo Coelho books is most sold?,The Alchemist,The Alchemist,1988 novel by Paulo Coelho,The Alchemist Discovering Phosphorus
+dc57d98a:en:look3,en,Which of Paulo Coelho books is most sold?,Which of Paulo Coelho books is most sold?,The Alchemist,The Alchemist,1988 novel by Paulo Coelho,"John, Margrave of Brandenburg-Kulmbach"
+dc57d98a:es:look1,es,¿Cuál es el libro más vendido de Paulo Coelho?,Which of Paulo Coelho books is most sold?,El alquimista,The Alchemist,1988 novel by Paulo Coelho,El alquimista impaciente
+dc57d98a:es:look2,es,¿Cuál es el libro más vendido de Paulo Coelho?,Which of Paulo Coelho books is most sold?,El alquimista,The Alchemist,1988 novel by Paulo Coelho,Fullmetal Alchemist
+dc57d98a:fr:look1,fr,Quel est le livre le plus vendu de Paulo Coelho ?,Which of Paulo Coelho books is most sold?,L'Alchimiste,The Alchemist,1988 novel by Paulo Coelho,El alquimista impaciente
+dc57d98a:fr:look2,fr,Quel est le livre le plus vendu de Paulo Coelho ?,Which of Paulo Coelho books is most sold?,L'Alchimiste,The Alchemist,1988 novel by Paulo Coelho,"Jean l'Alchimiste, margrave de Brandebourg-Culmbach"
+05adc3d4:de:look1,de,Was war Mary Boleyn?,What was Mary Boleyn?,Mary Boleyn,Mary Boleyn,sister of the queen of England Anne Boleyn,Mary Stafford Anthony
+05adc3d4:de:look2,de,Was war Mary Boleyn?,What was Mary Boleyn?,Mary Boleyn,Mary Boleyn,sister of the queen of England Anne Boleyn,"Mary Howard, Countess of Stafford"
+05adc3d4:en:look1,en,What was Mary Boleyn?,What was Mary Boleyn?,Mary Boleyn,Mary Boleyn,sister of the queen of England Anne Boleyn,Mary Cary
+05adc3d4:en:look2,en,What was Mary Boleyn?,What was Mary Boleyn?,Mary Boleyn,Mary Boleyn,sister of the queen of England Anne Boleyn,Mary G Carey
+05adc3d4:en:look3,en,What was Mary Boleyn?,What was Mary Boleyn?,Mary Boleyn,Mary Boleyn,sister of the queen of England Anne Boleyn,Mary Stafford-Howard
+05adc3d4:en:look4,en,What was Mary Boleyn?,What was Mary Boleyn?,Mary Boleyn,Mary Boleyn,sister of the queen of England Anne Boleyn,Mary Stafford Anthony
+05adc3d4:es:look1,es,¿Quién fue María Bolena?,What was Mary Boleyn?,María Bolena,Mary Boleyn,sister of the queen of England Anne Boleyn,Ana Bolena
+05adc3d4:es:look2,es,¿Quién fue María Bolena?,What was Mary Boleyn?,María Bolena,Mary Boleyn,sister of the queen of England Anne Boleyn,Catherine Carey
+9fe7e72a:de:look1,de,Welche Schauspielerin hat die meisten Oscars gewonnen?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Martha Houghton Hepburn
+9fe7e72a:de:look2,de,Welche Schauspielerin hat die meisten Oscars gewonnen?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Hepburn: All About Me
+9fe7e72a:de:look3,de,Welche Schauspielerin hat die meisten Oscars gewonnen?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Filmografie von Katharine Hepburn
+9fe7e72a:en:look1,en,Which female actor has won the most Oscars?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Martha Houghton Hepburn
+9fe7e72a:en:look2,en,Which female actor has won the most Oscars?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Hepburn: All About Me
+9fe7e72a:en:look3,en,Which female actor has won the most Oscars?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Hepburn: The Great Kate
+9fe7e72a:en:look4,en,Which female actor has won the most Oscars?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Hepburn and Spencer Tracy
+9fe7e72a:es:look1,es,¿Qué actriz ganó más premios Óscar?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Martha Houghton Hepburn
+9fe7e72a:es:look2,es,¿Qué actriz ganó más premios Óscar?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),filmografía de Katharine Hepburn
+9fe7e72a:es:look3,es,¿Qué actriz ganó más premios Óscar?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Hepburn: Todo sobre mí
+9fe7e72a:fr:look1,fr,Quelle actrice a gagné le plus d’Oscars ?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Martha Houghton Hepburn
+9fe7e72a:fr:look2,fr,Quelle actrice a gagné le plus d’Oscars ?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),filmographie de Katharine Hepburn
+9fe7e72a:fr:look3,fr,Quelle actrice a gagné le plus d’Oscars ?,Which female actor has won the most Oscars?,Katharine Hepburn,Katharine Hepburn,American actress (1907–2003),Katharine Hepburn et Spencer Tracy
+d8c4cbef:ar:look1,ar,تم إهداء تمثال الحرية إلى أمريكا من أي دولة؟,The Statue of Liberty was a gift to America from which country?,فرنسا,France,"country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",فرنسا 3
+d8c4cbef:ar:look2,ar,تم إهداء تمثال الحرية إلى أمريكا من أي دولة؟,The Statue of Liberty was a gift to America from which country?,فرنسا,France,"country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",فرنسا الفيشية
+d8c4cbef:ar:look3,ar,تم إهداء تمثال الحرية إلى أمريكا من أي دولة؟,The Statue of Liberty was a gift to America from which country?,فرنسا,France,"country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",فرنسا الجديدة
+d8c4cbef:ar:look4,ar,تم إهداء تمثال الحرية إلى أمريكا من أي دولة؟,The Statue of Liberty was a gift to America from which country?,فرنسا,France,"country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",فرنسا القارية
+d8c4cbef:de:look1,de,Von welchem Land war die Freiheitsstatue ein Geschenk an Amerika?,The Statue of Liberty was a gift to America from which country?,Frankreich,France,"country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",Francis
+d8c4cbef:de:look2,de,Von welchem Land war die Freiheitsstatue ein Geschenk an Amerika?,The Statue of Liberty was a gift to America from which country?,Frankreich,France,"country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",Frances

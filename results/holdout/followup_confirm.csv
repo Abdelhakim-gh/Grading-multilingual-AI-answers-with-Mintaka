@@ -1,0 +1,35 @@
+test,group,measure,n,estimate,lower,upper,rule,passes
+H1prime,main,wrong_share_of_acceptances,192,0.5208333333333333,0.0,1.694915254237288,,
+H1prime,main,grades,192,"{""correct"": 191, ""wrong"": 1}",,,,
+H1prime,main_already_graded,grades,42,"{""correct"": 42}",,,,
+H1prime,holdout,wrong_share_of_acceptances,125,0.0,0.0,0.0,,
+H1prime,holdout,grades,125,"{""correct"": 125}",,,,
+H1prime,confirmatory_pool,wrong_share_of_acceptances,317,0.315,,1.488,one-sided 95% Clopper-Pearson upper <= 1.0%,False
+H1prime,confirmatory_pool,bootstrap_by_question,317,0.31545741324921134,0.0,1.0067961494135977,,
+H1_replication,gemma,extra_wrong_approvals,1204,-0.4983388704318937,-0.9966777408637874,-0.0831255195344971,upper <= 1.0 per 100 and calls saved > 0,True
+H1_replication,gemma,model_calls_saved,1204,22.093023255813954,18.52159468438538,25.643153526970952,,
+holdout_rates,m3:gemma,wrong_accepted,1204,3.1561461794019934,1.8257261410788383,4.738154613466334,,
+holdout_rates,m4:gemma,wrong_accepted,1204,2.6578073089700998,1.4107883817427387,4.152910221677256,,
+H1_replication,qwen,extra_wrong_approvals,1204,-0.33222591362126247,-0.6650041562759768,-0.08298755186721991,upper <= 1.0 per 100 and calls saved > 0,True
+H1_replication,qwen,model_calls_saved,1204,22.093023255813954,18.52159468438538,25.643153526970952,,
+holdout_rates,m3:qwen,wrong_accepted,1204,2.408637873754153,1.4107883817427387,3.568538826318908,,
+holdout_rates,m4:qwen,wrong_accepted,1204,2.0764119601328903,1.1627906976744187,3.1535269709543567,,
+H1_replication,aya,extra_wrong_approvals,1204,-1.495016611295681,-2.6578073089700998,-0.5809128630705395,upper <= 1.0 per 100 and calls saved > 0,True
+H1_replication,aya,model_calls_saved,1204,22.17607973421927,18.6046511627907,25.74750830564784,,
+holdout_rates,m3:aya,wrong_accepted,1204,5.232558139534884,3.568464730290456,7.059800664451828,,
+holdout_rates,m4:aya,wrong_accepted,1204,3.737541528239203,2.4896265560165975,5.145228215767634,,
+holdout_rates,m1,wrong_accepted,1204,0.6644518272425249,0.16611295681063123,1.3289036544850499,,
+holdout_rates,m2:exact,wrong_accepted,1204,0.0,0.0,0.0,,
+holdout_rates,m2:rules_v1,wrong_accepted,1204,0.0,0.0,0.0,,
+H4a,all,type_counts,99,"{""same_kind"": 44, ""invented"": 16, ""lookalike"": 5, ""hedge"": 4, ""related"": 10, ""key_doubt"": 20}",,,,
+H4a,all,lookalike_share,79,6.329113924050633,1.282051282051282,12.698412698412698,upper < 25%,True
+H4a,en,type_counts,10,"{""same_kind"": 5, ""key_doubt"": 5}",,,,
+H4a,fr,type_counts,22,"{""same_kind"": 10, ""lookalike"": 3, ""invented"": 3, ""related"": 2, ""key_doubt"": 4}",,,,
+H4a,ar,type_counts,29,"{""invented"": 7, ""same_kind"": 10, ""lookalike"": 2, ""hedge"": 1, ""related"": 5, ""key_doubt"": 4}",,,,
+H4a,de,type_counts,19,"{""same_kind"": 9, ""hedge"": 3, ""invented"": 3, ""key_doubt"": 3, ""related"": 1}",,,,
+H4a,es,type_counts,19,"{""same_kind"": 10, ""invented"": 3, ""key_doubt"": 4, ""related"": 2}",,,,
+H4b,gemma,ambiguous_minus_clear_wrong_accepted,1204,0.2786692552531136,-2.0555305887180286,2.6594059549716205,,
+H4b,qwen,ambiguous_minus_clear_wrong_accepted,1204,-1.4402313879313762,-3.2547130575944063,0.36933144617647484,,
+H4b,aya,ambiguous_minus_clear_wrong_accepted,1204,-4.664078080219766,-7.408748608757279,-2.0458646521974373,,
+H4b,pooled,ambiguous_minus_clear_wrong_accepted,3612,-1.9418800709660091,-3.6536051847488915,-0.2777740628869816,upper < +2.0 per 100 (pooled),True
+H4b,flag,ambiguous_answers,359,1205,,,,

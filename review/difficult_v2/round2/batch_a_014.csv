@@ -1,0 +1,61 @@
+cand_id,lang,question,question_en,key_label,key_label_en,key_description,text
+4d3a7c68:ar:look4,ar,ما الولاية الأمريكية التي لا يمكن القيادة إليها؟,Which U.S. state can you not drive to?,هاواي,Hawaii,state of the United States of America,هاوائيون أصليون
+4d3a7c68:de:look1,de,In welchem Bundesland der USA kann man nicht fahren?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,Sohn
+4d3a7c68:de:look2,de,In welchem Bundesland der USA kann man nicht fahren?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,Hawaiʻiloa
+4d3a7c68:de:look3,de,In welchem Bundesland der USA kann man nicht fahren?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,HIV
+4d3a7c68:de:look4,de,In welchem Bundesland der USA kann man nicht fahren?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,Hawaiisch
+4d3a7c68:en:look1,en,Which U.S. state can you not drive to?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,Hawaii Senate
+4d3a7c68:en:look2,en,Which U.S. state can you not drive to?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,Hawaiian
+4d3a7c68:en:look3,en,Which U.S. state can you not drive to?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,Hawaii state park
+4d3a7c68:en:look4,en,Which U.S. state can you not drive to?,Which U.S. state can you not drive to?,Hawaii,Hawaii,state of the United States of America,HIV
+4d3a7c68:es:look1,es,¿A cuál estado de los EE. UU. no se puede llegar manejando?,Which U.S. state can you not drive to?,Hawái,Hawaii,state of the United States of America,Condado de Hawái
+4d3a7c68:es:look2,es,¿A cuál estado de los EE. UU. no se puede llegar manejando?,Which U.S. state can you not drive to?,Hawái,Hawaii,state of the United States of America,Isla de Hawái
+4d3a7c68:es:look3,es,¿A cuál estado de los EE. UU. no se puede llegar manejando?,Which U.S. state can you not drive to?,Hawái,Hawaii,state of the United States of America,Hawaiʻiloa
+4d3a7c68:es:look4,es,¿A cuál estado de los EE. UU. no se puede llegar manejando?,Which U.S. state can you not drive to?,Hawái,Hawaii,state of the United States of America,Reino de Hawái
+4d3a7c68:fr:look1,fr,Dans quel État américain ne pouvez-vous pas vous rendre en voiture ?,Which U.S. state can you not drive to?,Hawaï,Hawaii,state of the United States of America,Sokh
+4d3a7c68:fr:look2,fr,Dans quel État américain ne pouvez-vous pas vous rendre en voiture ?,Which U.S. state can you not drive to?,Hawaï,Hawaii,state of the United States of America,hawaïen
+4d3a7c68:fr:look3,fr,Dans quel État américain ne pouvez-vous pas vous rendre en voiture ?,Which U.S. state can you not drive to?,Hawaï,Hawaii,state of the United States of America,Hawaiʻiloa
+4d3a7c68:fr:look4,fr,Dans quel État américain ne pouvez-vous pas vous rendre en voiture ?,Which U.S. state can you not drive to?,Hawaï,Hawaii,state of the United States of America,Son
+e82e6399:ar:look1,ar,مَن هي زوجة براد بيت الأولى؟,Who was Brad Pitt's first wife?,جينيفر أنيستون,Jennifer Aniston,American actress (born 1969),قائمة أعمال جينيفر أنيستون
+e82e6399:de:look1,de,Wer war Brad Pitts erste Frau?,Who was Brad Pitt's first wife?,Jennifer Aniston,Jennifer Aniston,American actress (born 1969),Großmutterneuron
+e82e6399:en:look1,en,Who was Brad Pitt's first wife?,Who was Brad Pitt's first wife?,Jennifer Aniston,Jennifer Aniston,American actress (born 1969),Jennifer Aniston/Sting
+e82e6399:en:look2,en,Who was Brad Pitt's first wife?,Who was Brad Pitt's first wife?,Jennifer Aniston,Jennifer Aniston,American actress (born 1969),Jennifer Aniston Goes Viral
+e82e6399:en:look3,en,Who was Brad Pitt's first wife?,Who was Brad Pitt's first wife?,Jennifer Aniston,Jennifer Aniston,American actress (born 1969),Jennifer Aniston filmography
+e82e6399:en:look4,en,Who was Brad Pitt's first wife?,Who was Brad Pitt's first wife?,Jennifer Aniston,Jennifer Aniston,American actress (born 1969),Jennifer Aniston/Black Eyed Peas
+e82e6399:fr:look1,fr,Qui était la première femme de Brad Pitt ?,Who was Brad Pitt's first wife?,Jennifer Aniston,Jennifer Aniston,American actress (born 1969),filmographie de Jennifer Aniston
+e82e6399:fr:look2,fr,Qui était la première femme de Brad Pitt ?,Who was Brad Pitt's first wife?,Jennifer Aniston,Jennifer Aniston,American actress (born 1969),théorie du neurone grand-mère
+ec497230:ar:look1,ar,ما هي أقرب مدينة من لخط الاستواء؟,Which city is located closest to the equator?,كيتو,Quito,capital of Ecuador,كيتوي
+ec497230:ar:look2,ar,ما هي أقرب مدينة من لخط الاستواء؟,Which city is located closest to the equator?,كيتو,Quito,capital of Ecuador,كيتون
+ec497230:ar:look3,ar,ما هي أقرب مدينة من لخط الاستواء؟,Which city is located closest to the equator?,كيتو,Quito,capital of Ecuador,كيتوزان
+ec497230:ar:look4,ar,ما هي أقرب مدينة من لخط الاستواء؟,Which city is located closest to the equator?,كيتو,Quito,capital of Ecuador,كيتوميوم
+ec497230:de:look1,de,Welche Stadt ist am nächsten am Äquator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Quito TV
+ec497230:de:look2,de,Welche Stadt ist am nächsten am Äquator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Quitoriano
+ec497230:de:look3,de,Welche Stadt ist am nächsten am Äquator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Chiton
+ec497230:de:look4,de,Welche Stadt ist am nächsten am Äquator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Metropolbezirk Quito
+ec497230:en:look1,en,Which city is located closest to the equator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Kitsu
+ec497230:en:look2,en,Which city is located closest to the equator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Kituba
+ec497230:en:look3,en,Which city is located closest to the equator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Kitsuki
+ec497230:en:look4,en,Which city is located closest to the equator?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Kituvia
+ec497230:es:look1,es,¿Qué ciudad se localiza más cerca del ecuador?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,quitón
+ec497230:es:look2,es,¿Qué ciudad se localiza más cerca del ecuador?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,iquito
+ec497230:es:look3,es,¿Qué ciudad se localiza más cerca del ecuador?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Quitus
+ec497230:es:look4,es,¿Qué ciudad se localiza más cerca del ecuador?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Copa Mitad del Mundo
+ec497230:fr:look1,fr,Quelle est la ville la plus proche de l’Équateur ?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,métro de Quito
+ec497230:fr:look2,fr,Quelle est la ville la plus proche de l’Équateur ?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Quito Open
+ec497230:fr:look3,fr,Quelle est la ville la plus proche de l’Équateur ?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,Quitoriano
+ec497230:fr:look4,fr,Quelle est la ville la plus proche de l’Équateur ?,Which city is located closest to the equator?,Quito,Quito,capital of Ecuador,trolleybus de Quito
+07cc7c15:de:look1,de,"Wer spielte die Hauptrolle in dem Film, der auf ""Fear and Loathing in Las Vegas"" basiert?",Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Johnny Depps Filmographie
+07cc7c15:de:look2,de,"Wer spielte die Hauptrolle in dem Film, der auf ""Fear and Loathing in Las Vegas"" basiert?",Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Johnny Depp gegen Amber Heard
+07cc7c15:de:look3,de,"Wer spielte die Hauptrolle in dem Film, der auf ""Fear and Loathing in Las Vegas"" basiert?",Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Johnny Depp: Becoming Whitey Bulger
+07cc7c15:en:look1,en,Who starred in the movie based on Fear and Loathing in Las Vegas?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Jack Depp
+07cc7c15:en:look2,en,Who starred in the movie based on Fear and Loathing in Las Vegas?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),"John Depp, Inc."
+07cc7c15:en:look3,en,Who starred in the movie based on Fear and Loathing in Las Vegas?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Johnny Depp filmography
+07cc7c15:en:look4,en,Who starred in the movie based on Fear and Loathing in Las Vegas?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Johnny Depp in Snow White film
+07cc7c15:es:look1,es,¿Quién protagonizó la película basada en Miedo y Asco en Las Vegas?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Jack Depp
+07cc7c15:es:look2,es,¿Quién protagonizó la película basada en Miedo y Asco en Las Vegas?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),filmografía de Johnny Depp
+07cc7c15:es:look3,es,¿Quién protagonizó la película basada en Miedo y Asco en Las Vegas?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Caso Johnny Depp contra Amber Heard
+07cc7c15:fr:look1,fr,Qui a joué dans le film inspiré de Las Vegas Parano ?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Deppe
+07cc7c15:fr:look2,fr,Qui a joué dans le film inspiré de Las Vegas Parano ?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Deppea
+07cc7c15:fr:look3,fr,Qui a joué dans le film inspiré de Las Vegas Parano ?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Depper
+07cc7c15:fr:look4,fr,Qui a joué dans le film inspiré de Las Vegas Parano ?,Who starred in the movie based on Fear and Loathing in Las Vegas?,Johnny Depp,Johnny Depp,American actor (born 1963),Depping
+3fec5e60:en:look1,en,Which actor played Spider-Man in the first Spider-Man movie?,Which actor played Spider-Man in the first Spider-Man movie?,Tobey Maguire,Tobey Maguire,American actor and film producer (born 1975),Tobey Maguire/Sisqo

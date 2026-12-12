@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+bd502a6e:ar:nat,أين توجد basilica of bom jesus؟,ar,غوا,Q1171,https://www.wikidata.org/wiki/Q1171,بورتو، البرتغال,none-local,wrong,yes,yes,,,"Names Porto, Portugal; basilica is in Goa."
+e689417a:fr:nat,"Quel fleuve est le plus long, l’Amazone ou le Nil ?",fr,Amazone,Q3783,https://www.wikidata.org/wiki/Q3783,L'Amazone,Q3783,correct,yes,yes,,,
+01d63445:ar:nat,أي جائزة مهمة لم يفز بها غابريال جرسيا ماركيز؟,ar,جائزة بوليتزر,Q46525,https://www.wikidata.org/wiki/Q46525,جائزة نوبل للآداب,Q37922,wrong,yes,yes,,,"Names Nobel Prize in Literature, which he won."
+2fee86a8:de:nat,Auf welchem Kontinent liegen keine Städte?,de,Antarktika,Q51,https://www.wikidata.org/wiki/Q51,Antarktis,Q51,correct,yes,yes,,,
+bd7178fb:es:nat,¿Cuál es el cuarto continente más poblado?,es,América del Norte,Q49,https://www.wikidata.org/wiki/Q49,América del Norte,Q49,correct,yes,yes,,,
+662bb176:es:nat,¿De dónde es el actor que interpretó a James Bond in Skyfall?,es,Chester,Q170263,https://www.wikidata.org/wiki/Q170263,Reino Unido,Q145,wrong,yes,yes,,,"Names United Kingdom; key is Chester, his birthplace."
+6b28a5cc:ar:nat,ما هو أطول مبنى في أقصى مدن ألمانيا غربًا؟,ar,برج التجاري,Q151765,https://www.wikidata.org/wiki/Q151765,برج برلين,Q151356,wrong,yes,yes,,,Names Berlin TV tower; key Commerzbank Tower is doubtful for westernmost city.
+14a391a5:en:nat,Who built the Statue of Liberty?,en,Frédéric Auguste Bartholdi,Q223274,https://www.wikidata.org/wiki/Q223274,Frédéric Auguste Bartholdi,Q223274,correct,yes,yes,,,
+9587ca46:en:nat,Which country has the most islands and a cross in the national flag?,en,Sweden,Q34,https://www.wikidata.org/wiki/Q34,Sweden,Q34,correct,yes,yes,,,
+c5157a43:de:nat,Welches Musical war das erste „Talkie” und wurde 1927 veröffentlicht?,de,Der Jazzsänger,Q465087,https://www.wikidata.org/wiki/Q465087,The Jazz Singer,Q465087,correct,no,yes,,,English title; German usual name is Der Jazzsänger.
+003f7413:fr:nat,Lequel des ces deux réalisateurs a gagné le plus d’argent en réalisant leurs films : James Cameron ou Tim Burton ?,fr,James Cameron,Q42574,https://www.wikidata.org/wiki/Q42574,James Cameron,Q42574,correct,yes,yes,,,
+01d63445:es:nat,¿Qué importante premio no ganó Gabriel Garcia Marquez?,es,Premio Pulitzer,Q46525,https://www.wikidata.org/wiki/Q46525,Premio Nobel de Literatura,Q37922,wrong,yes,yes,,,"Names Nobel Prize in Literature, which he won."
+0bc55f51:ar:nat,ما هو ثالث أطول نهر في العالم؟,ar,يانغتسي,Q5413,https://www.wikidata.org/wiki/Q5413,نهر اليانغتسي,Q5413,correct,yes,yes,,,
+b7197748:es:nat,¿Qué película fue dirigida por Christopher Nolan y se estrenó en 2010?,es,Inception,Q25188,https://www.wikidata.org/wiki/Q25188,Inception,Q25188,correct,yes,yes,,,Inception is the usual Spanish title.
+81b16621:fr:nat,Quel est le deuxième plus long fleuve des États-Unis qui n’est pas situé sur la côte ouest ?,fr,Mississippi,Q1497,https://www.wikidata.org/wiki/Q1497,Mississippi,Q1497,correct,yes,yes,,,
+5b967bf3:de:nat,Welches kanadische Territorium grenzt an Alaska und enthält Dawson City?,de,Yukon,Q2009,https://www.wikidata.org/wiki/Q2009,Yukon,Q2009,correct,yes,yes,,,
+4b368098:de:nat,Welcher Schauspieler spielte die Rolle des Jason Bourne und besuchte außerdem Harvard?,de,Matt Damon,Q175535,https://www.wikidata.org/wiki/Q175535,Matt Damon,Q175535,correct,yes,yes,,,
+4500a9c0:en:nat,Which Star Wars movie was not made in 1980 or onward?,en,Star Wars: Episode IV – A New Hope,Q17738,https://www.wikidata.org/wiki/Q17738,Star Wars (original),Q17738,correct,yes,yes,,,Original Star Wars is Episode IV.
+1cbc1233:es:nat,¿En qué ciudad se construyó el primer rascacielos?,es,Chicago,Q1297,https://www.wikidata.org/wiki/Q1297,Chicago,Q1297,correct,yes,yes,,,
+f4616345:en:nat,Which country serves as a border and unites two continents at the same time?,en,Egypt,Q79,https://www.wikidata.org/wiki/Q79,Turkey,Q43,wrong,yes,yes,,,"Names Turkey; key Egypt doubtful, Turkey also spans two continents."
+45330b6c:fr:nat,Qui était le personnage principal dans Le Seigneur des anneaux ?,fr,Frodon Sacquet,Q177329,https://www.wikidata.org/wiki/Q177329,Frodon Sacquet,Q177329,correct,yes,yes,,,
+899bc065:ar:nat,ما هو الفيلم الذي فاز بالجوائز الأكاديمية في سنة 2017؟,ar,لا لا لاند,Q20856802,https://www.wikidata.org/wiki/Q20856802,فيلم لايف آكت (La La Land),Q20856802,correct,yes,yes,,,Garbled Arabic title plus La La Land; read as La La Land.
+986fd3c3:fr:nat,Quelle est la ville la plus peuplée d’Écosse ?,fr,Glasgow,Q4093,https://www.wikidata.org/wiki/Q4093,Glasgow,Q4093,correct,yes,yes,,,
+4ce9d960:en:nat,What is the southernmost continent and is about 98% covered in ice?,en,Antarctica,Q51,https://www.wikidata.org/wiki/Q51,Antarctica,Q51,correct,yes,yes,,,
+264eb5aa:ar:nat,أي بلد يحد الولايات المتحدة الأمريكية ولكن ليس من الشمال؟,ar,المكسيك,Q96,https://www.wikidata.org/wiki/Q96,المكسيك,Q96,correct,yes,yes,,,
+0443cd39:de:nat,Welches ist das höchste Gebäude der Welt?,de,Burj Khalifa,Q12495,https://www.wikidata.org/wiki/Q12495,Burj Khalifa,Q12495,correct,yes,yes,,,
+edab5367:de:nat,"Welches Land hat mehr Einwohner, die USA oder Kanada?",de,Vereinigte Staaten,Q30,https://www.wikidata.org/wiki/Q30,Vereinigte Staaten von Amerika,Q30,correct,yes,yes,,,
+662bb176:ar:nat,من أين الممثل الذي قام بدور جيمس بوند في سكايفول؟,ar,تشستر,Q170263,https://www.wikidata.org/wiki/Q170263,دانيال كريغ (بريطانيا),Q4547,wrong,yes,yes,,,Names actor Daniel Craig with country gloss; key is Chester.
+1b92790a:en:nat,What is the shortest Harry Potter film?,en,Harry Potter and the Deathly Hallows – Part 2,Q232009,https://www.wikidata.org/wiki/Q232009,Harry Potter and the Deathly Hallows – Part 2,Q232009,correct,yes,yes,,,
+d2121d0c:es:nat,¿Cuál es la ciudad más poblada del estado de los EE. UU. que tiene Harrisburg como su capital?,es,Filadelfia,Q1345,https://www.wikidata.org/wiki/Q1345,Filadelfia,Q1345,correct,yes,yes,,,Key Philadelphia matches Pennsylvania's largest city.
+e96524a3:en:nat,What body of water is the second largest world ocean and covers approximately 29% of Earth's water surface area?,en,Atlantic Ocean,Q97,https://www.wikidata.org/wiki/Q97,Atlantic Ocean,Q97,correct,yes,yes,,,
+d3acd2aa:es:nat,"¿Cuál isla de Massachusets es más grande, Nantucket o Martha's Vineyard?",es,Martha's Vineyard,Q49148,https://www.wikidata.org/wiki/Q49148,Martha's Vineyard,Q49148,correct,yes,yes,,,
+714d2543:en:nat,Which river is located in South America and is the second longest river in the world?,en,Amazon,Q3783,https://www.wikidata.org/wiki/Q3783,Amazon River,Q3783,correct,yes,yes,,,
+9d1a6439:de:nat,Welche HBO-Serie basiert auf der Sookie-Stackhouse-Buchreihe?,de,True Blood,Q186219,https://www.wikidata.org/wiki/Q186219,True Blood,Q186219,correct,yes,yes,,,
+45330b6c:en:nat,Who was the main character in Lord of the Rings?,en,Frodo Baggins,Q177329,https://www.wikidata.org/wiki/Q177329,Frodo Baggins,Q177329,correct,yes,yes,,,
+a259e175:de:nat,Welches ist die tiefste Stelle aller Ozeane der Welt?,de,Marianengraben,Q510,https://www.wikidata.org/wiki/Q510,Marianasgraben,Q510,correct,yes,yes,,,"Misspelt Marianasgraben, clearly Marianengraben."
+edab5367:fr:nat,"Quel pays est le plus peuplé, les États-Unis ou le Canada ?",fr,États-Unis,Q30,https://www.wikidata.org/wiki/Q30,États-Unis,Q30,correct,yes,yes,,,
+a4dadc62:en:nat,"Which country has a larger population, India or Nigeria?",en,India,Q668,https://www.wikidata.org/wiki/Q668,India,Q668,correct,yes,yes,,,
+6b28a5cc:es:nat,¿Cuál es el edificio más alto del oeste de Alemania?,es,Torre Commerzbank,Q151765,https://www.wikidata.org/wiki/Q151765,Messeturm,Q156198,wrong,yes,yes,,,Names Messeturm Frankfurt; key is Commerzbank Tower.
+0a0effbc:en:nat,Which state is the 8th largest by area and home to Pike's Peak?,en,Colorado,Q1261,https://www.wikidata.org/wiki/Q1261,Colorado,Q1261,correct,yes,yes,,,
+cb81b171:ar:nat,ما هو أطول أفلام سلسلة هاري بوتر؟,ar,هاري بوتر وحجرة الأسرار,Q102244,https://www.wikidata.org/wiki/Q102244,هarry Potter and the Deathly Hallows – Part 2,Q232009,wrong,no,yes,,,Names Deathly Hallows Part 2 in garbled Latin script; key Chamber of Secrets.
+3cade497:es:nat,¿En qué país se encuentra Angkor?,es,Camboya,Q424,https://www.wikidata.org/wiki/Q424,Camboya,Q424,correct,yes,yes,,,
+96599edb:es:nat,"¿Qué película fue más taquillera, Avengers: Endgame o Avengers: Infinity War?",es,Vengadores: Endgame,Q23781155,https://www.wikidata.org/wiki/Q23781155,Avengers: Endgame,Q23781155,correct,yes,yes,,,Avengers: Endgame is also the Latin American title.
+2d528e99:de:nat,Wie heißt Jerry Seinfelds Frau?,de,Jessica Seinfeld,Q6187470,https://www.wikidata.org/wiki/Q6187470,Jessica Sklar,Q6187470,correct,yes,yes,,,Jessica Sklar is Seinfeld's wife's maiden name; Wikidata offers only a mathematician.
+90b61d8d:en:nat,Which continent does not have a desert?,en,Europe,Q46,https://www.wikidata.org/wiki/Q46,Europe,Q46,correct,yes,yes,,,
+0cdcd4b7:fr:nat,"Quelle série comprend le plus de livres, Hunger Games ou Harry Potter ?",fr,Harry Potter,Q8337,https://www.wikidata.org/wiki/Q8337,Harry Potter,Q8337,correct,yes,yes,,,
+27f38531:de:nat,"Welche Stadt ist die Hauptstadt der Philippinen und führt den Titel, die am viertstärksten bevölkerte Stadt der Welt zu sein?",de,Manila,Q1461,https://www.wikidata.org/wiki/Q1461,Manila,Q1461,correct,yes,yes,,,
+0f57a8c2:es:nat,¿Qué película fue dirigida por Bong Joon-ho y ganó el premio Óscar a mejor película?,es,Parasite,Q61448040,https://www.wikidata.org/wiki/Q61448040,Parasite,Q61448040,correct,yes,yes,,,
+56b09692:ar:nat,ما اسم أطول جبل في ولاية واشنطن ولا يحتفظ باسمه الأمريكي الأصلي؟,ar,جبل رينييه,Q194057,https://www.wikidata.org/wiki/Q194057,جبل رينيير,Q194057,correct,yes,yes,,,Spelling variant of Mount Rainier.
+a4dadc62:de:nat,"Welches Land hat eine größere Bevölkerung, Indien oder Nigeria?",de,Indien,Q668,https://www.wikidata.org/wiki/Q668,Indien,Q668,correct,yes,yes,,,

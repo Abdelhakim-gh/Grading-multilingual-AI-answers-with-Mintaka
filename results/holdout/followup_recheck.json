@@ -1,0 +1,22 @@
+{
+  "A_holdout": {
+    "n": 50,
+    "agree": 50,
+    "first_grades": {
+      "correct": 41,
+      "wrong": 9,
+      "ambiguous": 0
+    },
+    "disagreements": []
+  },
+  "B_main": {
+    "n": 50,
+    "agree": 50,
+    "first_grades": {
+      "correct": 49,
+      "wrong": 1,
+      "ambiguous": 0
+    },
+    "disagreements": []
+  }
+}

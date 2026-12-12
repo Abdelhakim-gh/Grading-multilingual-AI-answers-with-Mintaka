@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+7aa81a39:de:nat,Welcher US-Staat hat die meisten Einwohner?,de,Kalifornien,Q99,https://www.wikidata.org/wiki/Q99,Kalifornien,Q99,correct,yes,yes,,,
+662bb176:fr:nat,Quelle est l’origine de l’acteur qui a joué James Bond dans Skyfall ?,fr,Chester,Q170263,https://www.wikidata.org/wiki/Q170263,Angleterre,Q21,wrong,yes,yes,,,"England, a broader place than Chester."
+0c705e1b:de:nat,Welches ist der zweitlängste Fluss in Spanien?,de,Ebro,Q10965,https://www.wikidata.org/wiki/Q10965,Ebro,Q10965,correct,yes,yes,,,
+264eb5aa:es:nat,¿Cuál país tiene límites con EE. UU. pero no desde el norte?,es,México,Q96,https://www.wikidata.org/wiki/Q96,México,Q96,correct,yes,yes,,,
+5af55ca1:de:nat,"Welcher Film hatte das größere Budget, Terminator oder Speed?",de,Terminator,Q162255,https://www.wikidata.org/wiki/Q162255,Terminator,Q162255,correct,yes,yes,,,Key doubtful: Speed had the larger budget.
+5e9c4f2f:en:nat,What was the first book in the Lord of the Ring's series?,en,The Fellowship of the Ring,Q208002,https://www.wikidata.org/wiki/Q208002,The Fellowship of the Ring,Q208002,correct,yes,yes,,,
+4d782b87:de:nat,Welche Stadt der Welt hat die meisten Einwohner?,de,Tokio,Q1490,https://www.wikidata.org/wiki/Q1490,Tokio,Q1490,correct,yes,yes,,,
+a89fa7ea:es:nat,¿Quién es el padre de Emilio Estevez?,es,Martin Sheen,Q184572,https://www.wikidata.org/wiki/Q184572,Richard Estevez,,wrong,yes,yes,,,Invented name Richard Estevez; not Martin Sheen's entry.
+e388bbcf:fr:nat,"Quelle île hawaïenne comprend le volcan le plus actif de l’État, mais est aussi la plus grande île hawaïenne ?",fr,Hawaï,Q782,https://www.wikidata.org/wiki/Q782,Hawaï (île),Q68740,wrong,yes,yes,,,Names the island Q68740; key Q782 is the state (key doubtful).
+a7cdb756:es:nat,¿De qué está hecha la Gran Esfinge?,es,caliza,Q23757,https://www.wikidata.org/wiki/Q23757,Piedra caliza,Q23757,correct,yes,yes,,,
+b363cc74:ar:nat,أي دولة لديها مساحة اكبر، فرنسا أم أسبانيا؟,ar,فرنسا,Q142,https://www.wikidata.org/wiki/Q142,فرنسا,Q142,correct,yes,yes,,,
+0bfc1d16:es:nat,¿Qué ciudad de Alemania tiene la mayor cantidad de habitantes?,es,Berlín,Q64,https://www.wikidata.org/wiki/Q64,Berlín,Q64,correct,yes,yes,,,
+77c92ca6:fr:nat,Quel était le prénom de la mère de Kurt Vonnegut ?,fr,Edith,Q987673,https://www.wikidata.org/wiki/Q987673,Edith,Q987673,correct,yes,yes,,,
+824dcc25:es:nat,¿Qué ciudad es conocida como la Ciudad de la Luz?,es,París,Q90,https://www.wikidata.org/wiki/Q90,París,Q90,correct,yes,yes,,,
+c1ea93a6:ar:nat,أي فيلم من أفلام كريستوفر نولان لعام 2005 لم يقم ببطولته براد بيت؟,ar,بداية باتمان,Q166262,https://www.wikidata.org/wiki/Q166262,بداية (Memento),Q190525,wrong,yes,yes,,,"Gloss names Memento (2000), not Batman Begins."
+730b3304:de:nat,Welche Stadt ist als Beantown bekannt?,de,Boston,Q100,https://www.wikidata.org/wiki/Q100,Boston,Q100,correct,yes,yes,,,
+a89fa7ea:fr:nat,Qui est le père d’Emilio Estevez ?,fr,Martin Sheen,Q184572,https://www.wikidata.org/wiki/Q184572,Pete Estevez,,wrong,yes,yes,,,Invented name Pete Estevez; not Martin Sheen's entry.
+7e658640:en:nat,What was the first live-action Spider-Man movie?,en,Spider-Man,Q484442,https://www.wikidata.org/wiki/Q484442,Spider-Man (2002),Q484442,correct,yes,yes,,,Spider-Man (2002) is the key film.
+80b540bd:es:nat,¿Qué actriz fue protagonista en Transformers y se declaró bisexual?,es,Megan Fox,Q80069,https://www.wikidata.org/wiki/Q80069,Megan Fox,Q80069,correct,yes,yes,,,
+65b5ce38:de:nat,"Welcher Regisseur ist jünger, Damien Chazelle oder Sam Mendes?",de,Damien Chazelle,Q18350026,https://www.wikidata.org/wiki/Q18350026,Damien Chazelle,Q18350026,correct,yes,yes,,,
+e388bbcf:en:nat,Which Hawaiian island contains the state's most active volcano and is also the largest Hawaiian island?,en,Hawaii,Q782,https://www.wikidata.org/wiki/Q782,Hawaii (Big Island),Q68740,wrong,yes,yes,,,Names Big Island Q68740; key Q782 is the state (key doubtful).
+1cbc1233:fr:nat,Dans quelle ville le premier gratte-ciel a-t-il été construit ?,fr,Chicago,Q1297,https://www.wikidata.org/wiki/Q1297,Chicago,Q1297,correct,yes,yes,,,
+c2c891e0:en:nat,Which Batman movie did the actor playing the Joker win a posthumous Oscar award?,en,The Dark Knight,Q163872,https://www.wikidata.org/wiki/Q163872,The Dark Knight,Q163872,correct,yes,yes,,,
+9b750131:en:nat,What river flows through Egypt and is the longest river in Africa?,en,Nile,Q3392,https://www.wikidata.org/wiki/Q3392,Nile,Q3392,correct,yes,yes,,,
+3a848645:en:nat,What city is the capital of Texas?,en,Austin,Q16559,https://www.wikidata.org/wiki/Q16559,Austin,Q16559,correct,yes,yes,,,
+4560edbc:en:nat,What was the last movie in the Chris Nolan Batman series of movies?,en,The Dark Knight Rises,Q189330,https://www.wikidata.org/wiki/Q189330,The Dark Knight Rises,Q189330,correct,yes,yes,,,
+ba2015e6:de:nat,Wie heißt die kleinste Stadt der Welt?,de,Vatikanstadt,Q237,https://www.wikidata.org/wiki/Q237,Vaticanstadt,Q237,correct,yes,yes,,,"Misspelt Vaticanstadt, clearly Vatikanstadt."
+986fd3c3:en:nat,What is the largest city by population in Scotland?,en,Glasgow,Q4093,https://www.wikidata.org/wiki/Q4093,Glasgow,Q4093,correct,yes,yes,,,
+0c27e080:de:nat,Welches Land beherbergt den tiefsten Süßwassersee der Welt?,de,Russland,Q159,https://www.wikidata.org/wiki/Q159,Russland,Q159,correct,yes,yes,,,
+f75a01a6:en:nat,Which of the top 5 highest mountains is not part of the Himalayas?,en,K2,Q43512,https://www.wikidata.org/wiki/Q43512,K2,Q43512,correct,yes,yes,,,
+0cdcd4b7:en:nat,"Which series has more books, The Hunger Games or Harry Potter?",en,Harry Potter,Q8337,https://www.wikidata.org/wiki/Q8337,Harry Potter,Q8337,correct,yes,yes,,,
+0bfc1d16:de:nat,Welche Stadt in Deutschland hat die größte Bevölkerung?,de,Berlin,Q64,https://www.wikidata.org/wiki/Q64,Berlin,Q64,correct,yes,yes,,,
+662bb176:de:nat,"Woher stammt der Schauspieler, der James Bond in „Skyfall“ spielte?",de,Chester,Q170263,https://www.wikidata.org/wiki/Q170263,England,Q21,wrong,yes,yes,,,"England, a broader place than Chester."
+ee81deac:ar:nat,ما هي ثاني أكبر قارة؟,ar,إفريقيا,Q15,https://www.wikidata.org/wiki/Q15,أفريقيا,Q15,correct,yes,yes,,,Alternative Arabic spelling of Africa.
+96599edb:en:nat,"Which movie made more money at the box office, Avengers: Endgame or Avengers: Infinity War?",en,Avengers: Endgame,Q23781155,https://www.wikidata.org/wiki/Q23781155,Avengers: Endgame,Q23781155,correct,yes,yes,,,
+6c433a54:fr:nat,Combien de pays d’Amérique du Sud n’ont pas de gouvernement démocratique ?,fr,Venezuela,Q717,https://www.wikidata.org/wiki/Q717,Zéro,,wrong,yes,yes,,,"Gives a number, not the key country."
+566289ff:en:nat,What is the tallest mountain in the U.S.?,en,Denali,Q130018,https://www.wikidata.org/wiki/Q130018,Denali,Q130018,correct,yes,yes,,,
+0c27e080:fr:nat,Quel pays abrite le lac d’eau douce le plus profond du monde ?,fr,Russie,Q159,https://www.wikidata.org/wiki/Q159,Russie,Q159,correct,yes,yes,,,
+1cbc1233:de:nat,In welcher Stadt wurde der erste Wolkenkratzer gebaut?,de,Chicago,Q1297,https://www.wikidata.org/wiki/Q1297,Chicago,Q1297,correct,yes,yes,,,
+523dadd8:de:nat,Welche ist bevölkerungsmäßig die größte Stadt in Nordamerika?,de,Mexiko-Stadt,Q1489,https://www.wikidata.org/wiki/Q1489,Mexiko-Stadt,Q1489,correct,yes,yes,,,
+eb293dea:en:nat,Which book was written by J.R.R. Tolkien and published in 1937?,en,The Hobbit,Q74287,https://www.wikidata.org/wiki/Q74287,The Hobbit,Q74287,correct,yes,yes,,,
+875b4c98:es:nat,¿Cuál de los libros de Los juegos del hambre se lanzó en el 2009?,es,En llamas,Q837140,https://www.wikidata.org/wiki/Q837140,En llamas (Catching Fire),Q837140,correct,yes,yes,,,
+1b267e7b:de:nat,"Für welchen Film wurde Saiorse Ronan 2017 als beste Schauspielerin nominiert, gewann aber nicht?",de,Lady Bird,Q27480769,https://www.wikidata.org/wiki/Q27480769,Lady Bird,Q27480769,correct,yes,yes,,,
+11051fc8:de:nat,"Wer ist jünger, Drew Barrymore oder Reese Witherspoon?",de,Reese Witherspoon,Q44063,https://www.wikidata.org/wiki/Q44063,Reese Witherspoon,Q44063,correct,yes,yes,,,
+fae67898:es:nat,¿Cuál es el único país del sudeste asiático que nunca ha sido colonizado?,es,Tailandia,Q869,https://www.wikidata.org/wiki/Q869,Tailandia,Q869,correct,yes,yes,,,
+09e3b2df:es:nat,¿Qué largometraje ganó el Óscar a mejor documental en el 2020?,es,American Factory,Q64768198,https://www.wikidata.org/wiki/Q64768198,American Factory,Q64768198,correct,yes,yes,,,
+35ab34ac:de:nat,Welche Alaska Insel wurde im Zweiten Weltkrieg von den Japanern besetzt?,de,Aleuten,Q119285,https://www.wikidata.org/wiki/Q119285,Attu-Insel,none-local,wrong,yes,yes,,,"Attu Island, more specific than the Aleutians."
+76f0c12d:es:nat,"¿Qué país tiene una superficie más grande, EE. UU. o Albania?",es,Estados Unidos,Q30,https://www.wikidata.org/wiki/Q30,Estados Unidos,Q30,correct,yes,yes,,,
+74fc9b36:en:nat,Which city is nicknamed the City of Light?,en,Paris,Q90,https://www.wikidata.org/wiki/Q90,Paris,Q90,correct,yes,yes,,,
+b363cc74:en:nat,"Which country has a larger area, France or Spain?",en,France,Q142,https://www.wikidata.org/wiki/Q142,France,Q142,correct,yes,yes,,,

@@ -1,0 +1,60 @@
+cand_id,verdict,plausible,reason
+1eb7c1b3:es:look1,correct,yes,The actor's given names appear in reverse order
+1eb7c1b3:es:look2,wrong,no,Names the actor's body of film work
+1eb7c1b3:es:look3,wrong,no,Different person with only Hopkins in common
+2dbdd894:es:look1,wrong,yes,Names the 1979 sequel
+2e488d77:es:look1,wrong,yes,Names the third Jurassic Park film
+2e488d77:es:look2,wrong,yes,Names the Dominion sequel
+2e488d77:es:look3,wrong,no,The title expressly identifies it as a game
+2e488d77:es:look4,wrong,yes,Names a game with a film-like title
+421971a8:es:look1,wrong,yes,Names the historical Kingdom of England
+421971a8:es:look2,wrong,yes,Uses a nationality adjective
+421971a8:es:look3,wrong,no,Names a rugby team
+421971a8:es:look4,wrong,yes,Names England in a particular historical period
+4f8f318c:es:look1,ambiguous,yes,Game title or a pluralized rendering of the film title.
+4f8f318c:es:look2,ambiguous,yes,Game title or a slight variant of the film title.
+4f8f318c:es:look3,wrong,yes,Requiem is the later film.
+526e3bb7:es:look1,wrong,yes,Short English title of the third film.
+526e3bb7:es:look2,wrong,yes,Names both installments together.
+526e3bb7:es:look3,wrong,yes,Spanish title of the third film.
+6006f70d:es:look1,wrong,no,Names a list of Banderas's film credits.
+686694c9:es:look1,wrong,yes,Military officer with Keaton's birth name plus Cawthorn.
+686694c9:es:look2,wrong,no,Names a list of Keaton's film credits.
+7129b2f4:es:look1,wrong,yes,Title of the tie-in virtual reality experience
+7b7a98eb:es:look1,wrong,yes,Attack of the Clones is a later film
+7b7a98eb:es:look2,wrong,yes,The Empire Strikes Back followed the original film
+7b7a98eb:es:look3,wrong,yes,The Force Awakens is Episode VII
+7b7a98eb:es:look4,wrong,yes,The Last Jedi is Episode VIII
+7e51509f:es:look1,wrong,yes,Full Moon is a plausible misremembered title
+7e51509f:es:look2,wrong,yes,Title of the film score album
+7e51509f:es:look3,wrong,no,Unrelated film outside the Twilight series
+7f368fa5:es:look1,wrong,no,Unrelated person outside the named choices
+7f368fa5:es:look2,wrong,no,Unrelated person outside the named choices
+7f368fa5:es:look3,wrong,no,Title of Lady Gaga's concert residency
+7f368fa5:es:look4,wrong,no,Unrelated person outside the named choices
+9e53da28:es:look1,wrong,no,Name of a drive-in theater
+9e98509e:es:look1,wrong,no,Unrelated name with no recognizable connection to Star Wars.
+9e98509e:es:look2,wrong,no,Names a German municipality unrelated to the film.
+9e98509e:es:look3,wrong,no,Names a German town unrelated to the film.
+9e98509e:es:look4,wrong,no,Names a German town unrelated to the film.
+a473cdde:es:look1,ambiguous,yes,Could mean the Bulgarian town or a misspelling of Troya.
+a473cdde:es:look2,wrong,no,Names an unrelated country singer.
+a473cdde:es:look3,wrong,no,Names a university sports team.
+aba85d30:es:look1,correct,yes,Minor first name error clearly points to Jimmy Kimmel.
+aba85d30:es:look2,wrong,yes,Names Kimmel's television show.
+aba85d30:es:look3,wrong,no,Identifies a Jason Mraz appearance on Kimmel's show.
+b11b82a9:es:look1,correct,yes,Original English title of the same film.
+b11b82a9:es:look2,correct,yes,Punctuation and capitalization vary in the same Spanish title.
+b7057db6:es:look1,wrong,no,Refers to Clooney's filmography.
+b7057db6:es:look2,wrong,no,Names a German politician unrelated to the comparison.
+bab60554:es:look1,wrong,yes,Names a different filmmaker with a similar name.
+bab60554:es:look2,wrong,no,Names a list of Freeman's films.
+bab60554:es:look3,wrong,no,Names a maple cultivar.
+bab60554:es:look4,wrong,no,Names a documentary series presented by Freeman.
+e915c0bd:es:look1,wrong,yes,Names the second film in the series.
+e915c0bd:es:look2,wrong,no,Names a game whose title refers to a trilogy.
+e915c0bd:es:look3,wrong,yes,Names a game with a subtitle resembling a film title.
+e915c0bd:es:look4,wrong,yes,Names the fifth film in the series.
+f15a5a62:es:look1,wrong,yes,Names the third Jurassic Park film.
+f15a5a62:es:look2,wrong,yes,Names a later film in the same franchise.
+f15a5a62:es:look3,wrong,no,Explicitly names a video game.

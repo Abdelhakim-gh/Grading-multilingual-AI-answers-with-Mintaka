@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+42c55b4e:fr:look4,wrong,no,French word for church
+68989bc4:es:look1,correct,yes,Original English title of the same book
+48f8bcb2:fr:look1,wrong,no,Reads as a title about the filmmaker
+d454d46a:ar:look1,wrong,yes,Feminine adjective meaning Hawaiian
+d454d46a:ar:look2,wrong,yes,Names the Polynesian ancestral homeland
+d454d46a:ar:look3,wrong,no,Title of a television series
+d454d46a:ar:look4,wrong,no,Names the Indigenous people of Hawaii
+d454d46a:de:look1,wrong,no,German word for son
+d454d46a:de:look2,wrong,yes,Names a legendary Hawaiian navigator
+d454d46a:de:look3,wrong,no,Acronym for a virus
+d454d46a:de:look4,wrong,yes,Names the language or means Hawaiian
+d454d46a:en:look1,wrong,no,Names the state legislature's upper chamber
+d454d46a:en:look2,wrong,yes,Adjective or demonym for Hawaii
+d454d46a:en:look3,wrong,no,Refers to a park within Hawaii
+d454d46a:en:look4,wrong,no,Acronym for a virus
+d454d46a:es:look1,wrong,yes,Names a county within the state
+d454d46a:es:look2,wrong,yes,Names one island within the state
+d454d46a:es:look3,wrong,yes,Names a legendary Hawaiian navigator
+d454d46a:es:look4,wrong,yes,Names the former independent kingdom
+d454d46a:fr:look1,wrong,no,Names a district of Uzbekistan
+d454d46a:fr:look2,wrong,yes,Adjective or demonym for Hawaii
+d454d46a:fr:look3,wrong,yes,Names a legendary Hawaiian navigator
+d454d46a:fr:look4,wrong,no,No apparent reference to a US state
+430bff30:ar:look1,wrong,yes,Healy is a different surname
+430bff30:ar:look2,wrong,yes,Hilton is a different surname
+430bff30:ar:look3,wrong,yes,Joe Hill Louis was a blues musician
+430bff30:ar:look4,wrong,yes,Hildebrand is a different surname
+430bff30:de:look1,wrong,yes,Hillman is a different surname
+430bff30:de:look2,wrong,yes,Hillock is a different surname
+430bff30:de:look3,wrong,yes,Joe Hill Louis was a blues musician
+430bff30:en:look1,correct,yes,Minor spelling variation of Joe Hill
+430bff30:en:look2,wrong,yes,Hillock is a different surname
+430bff30:en:look3,wrong,yes,Hiller is a different surname
+430bff30:en:look4,wrong,yes,Hilder is a different surname
+430bff30:es:look1,wrong,yes,Hillman is a different surname
+430bff30:es:look2,wrong,yes,Joe Hill Louis was a blues musician
+430bff30:es:look3,wrong,no,Reads as the title of a work
+430bff30:fr:look1,wrong,yes,Hillman is a different surname
+430bff30:fr:look2,wrong,yes,Hillock is a different surname
+430bff30:fr:look3,wrong,yes,Joe Hill Louis was a blues musician
+2b4dcdfc:fr:look1,wrong,yes,Castellari's earlier film with a similar English title
+2cc1a1f6:ar:look1,wrong,yes,Names Toquerville in Utah
+2cc1a1f6:ar:look2,wrong,no,Names a stadium in Tokyo
+2cc1a1f6:ar:look3,wrong,no,Names Tokyo's subway operator
+2cc1a1f6:ar:look4,wrong,no,Names a German band
+2cc1a1f6:de:look1,wrong,no,Names a university in Tokyo
+2cc1a1f6:de:look2,wrong,no,Names Tokyo Station
+2cc1a1f6:de:look3,wrong,no,Names a German band
+2cc1a1f6:de:look4,wrong,no,Names a university in Tokyo
+2cc1a1f6:en:look1,wrong,no,Title of a city building video game
+2cc1a1f6:en:look2,wrong,no,Names an art museum in Tokyo
+2cc1a1f6:en:look3,wrong,yes,Names a different Asian locality
+2cc1a1f6:en:look4,wrong,no,Given name with no apparent geographic connection
+2cc1a1f6:es:look1,wrong,no,Names a television broadcaster
+2cc1a1f6:es:look2,wrong,no,Names a university in Tokyo
+2cc1a1f6:es:look3,wrong,no,Names Tokyo's stock exchange
+2cc1a1f6:es:look4,wrong,no,Names a German band
+2cc1a1f6:fr:look1,wrong,no,Names a university in Tokyo
+2cc1a1f6:fr:look2,wrong,no,Names Tokyo's metropolitan government
+2cc1a1f6:fr:look3,wrong,no,Names Tokyo's streetcar system

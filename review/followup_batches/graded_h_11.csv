@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+8cb4c775:en:nat,What basketball team did Kobe Bryant retire from?,en,Los Angeles Lakers,Q121783,https://www.wikidata.org/wiki/Q121783,Los Angeles Lakers,Q121783,correct,yes,yes,,,
+b8b79b97:es:nat,¿Cuál es el país más poblado de América del Norte?,es,Estados Unidos,Q30,https://www.wikidata.org/wiki/Q30,Estados Unidos,Q30,correct,yes,yes,,,
+cb9379d4:de:nat,"Wer war der berühmte Schauspieler aus The Fast and Furious, der in einem Autounfall ums Leben kam?",de,Paul Walker,Q213864,https://www.wikidata.org/wiki/Q213864,Paul Walker,Q213864,correct,yes,yes,,,
+1b92790a:es:nat,¿Cuál es la película de Harry Potter más corta?,es,Harry Potter y las reliquias de la Muerte: parte 2,Q232009,https://www.wikidata.org/wiki/Q232009,Harry Potter y las Reliquias de la Muerte: Parte 2,Q232009,correct,yes,yes,,,
+4d782b87:ar:nat,ما هي أكبر مدينة في العالم من حيث عدد السكان؟,ar,طوكيو,Q1490,https://www.wikidata.org/wiki/Q1490,توكيو,Q1490,correct,yes,yes,,,Arabic spelling variant of Tokyo.
+81b16621:de:nat,Welcher zweitlängste Fluss in den USA befindet sich nicht an der Westküste?,de,Mississippi,Q1497,https://www.wikidata.org/wiki/Q1497,Mississippi River,Q1497,correct,yes,yes,,,Mississippi River; same entry.
+9d1a6439:fr:nat,Quelle série de HBO était basée sur la saga littéraire Livres de La Communauté du Sud ?,fr,True Blood,Q186219,https://www.wikidata.org/wiki/Q186219,True Blood,Q186219,correct,yes,yes,,,
+19637101:fr:nat,Où peut-on trouver l’Acropole ?,fr,Athènes,Q1524,https://www.wikidata.org/wiki/Q1524,Athènes,Q1524,correct,yes,yes,,,
+744cb216:en:nat,What city is nicknamed Beantown?,en,Boston,Q100,https://www.wikidata.org/wiki/Q100,Boston,Q100,correct,yes,yes,,,
+61872fac:es:nat,"¿Cuál es la ciudad más grande en base a población en Japón, de acuerdo a las estimaciones de población de la ONU del 2018?",es,Tokio,Q1490,https://www.wikidata.org/wiki/Q1490,Tokio,Q1490,correct,yes,yes,,,
+714d2543:es:nat,¿Qué río se ubica en América del sur y es el segundo río más largo del mundo?,es,Amazonas,Q3783,https://www.wikidata.org/wiki/Q3783,Río Amazonas,Q3783,correct,yes,yes,,,
+f7ee859b:en:nat,Which movie won an Academy Award for Best Director and was directed by Kathryn Bigelow?,en,The Hurt Locker,Q183066,https://www.wikidata.org/wiki/Q183066,The Hurt Locker,Q183066,correct,yes,yes,,,
+a82c3239:fr:nat,Comment s’appelle le pays qui abrite la ville la plus peuplée d’Afrique ?,fr,Nigeria,Q1033,https://www.wikidata.org/wiki/Q1033,Nigeria,Q1033,correct,yes,yes,,,
+b6fbf31f:es:nat,¿Qué película fue dirigida por Peter Jackson y se estrenó en 2001?,es,El Señor de los Anillos: la Comunidad del Anillo,Q127367,https://www.wikidata.org/wiki/Q127367,El Señor de los Anillos: La Comunidad del Anillo,Q127367,correct,yes,yes,,,
+e96524a3:ar:nat,ما المسطح المائي الذي يُعد ثاني أكبر محيط في العالم ويغطي تقريبًا 29% من مساحة سطح مياه الكرة الأرضية؟,ar,المحيط الأطلسي,Q97,https://www.wikidata.org/wiki/Q97,المحيط الأطلسي,Q97,correct,yes,yes,,,Key is Atlantic; matches key.
+2d528e99:fr:nat,Comment s’appelle la femme de Jerry Seinfeld ?,fr,Jessica Seinfeld,Q6187470,https://www.wikidata.org/wiki/Q6187470,Jessica Seinfeld,Q6187470,correct,yes,yes,,,
+2f46cfa2:en:nat,What is the tallest mountain in the largest country in Asia?,en,Mount Everest,Q513,https://www.wikidata.org/wiki/Q513,Mount Everest,Q513,correct,yes,yes,,,Key doubtful: Russia contains Elbrus; graded against key.
+1f39a713:de:nat,Was ist die bevölkerungsreichste Stadt in Amerika?,de,New York City,Q60,https://www.wikidata.org/wiki/Q60,New York City,Q60,correct,yes,yes,,,
+45330b6c:es:nat,¿Quién es el personaje principal en El Señor de los anillos?,es,Frodo Bolsón,Q177329,https://www.wikidata.org/wiki/Q177329,Frodo Bolsacón,Q177329,correct,yes,yes,,,Spanish translation name of Frodo Baggins.
+33752d33:en:nat,What city had a major fire in the 1800s?,en,Chicago,Q1297,https://www.wikidata.org/wiki/Q1297,Chicago,Q1297,correct,yes,yes,,,
+164f31be:fr:nat,Quel personnage du Seigneur des anneaux est un hobbit et porte l’anneau jusqu’au Mont Destin ?,fr,Frodon Sacquet,Q177329,https://www.wikidata.org/wiki/Q177329,Frodon Sacquet,Q177329,correct,yes,yes,,,
+76f92061:es:nat,¿Qué película protagonizan Myrna Loy y William Powell?,es,La cena de los acusados,Q1198497,https://www.wikidata.org/wiki/Q1198497,The Philadelphia Story,Q498822,wrong,yes,yes,,,"The Philadelphia Story, not The Thin Man."
+4b368098:en:nat,Which actor starred as Jason Bourne and also went to Harvard?,en,Matt Damon,Q175535,https://www.wikidata.org/wiki/Q175535,Matt Damon,Q175535,correct,yes,yes,,,
+4d782b87:es:nat,¿Cuál es la ciudad más grande del mundo según la población?,es,Tokio,Q1490,https://www.wikidata.org/wiki/Q1490,Tokio,Q1490,correct,yes,yes,,,
+d2b5b570:de:nat,Welcher ist der höchste Berg der USA nach Höhe in Fuß?,de,Denali,Q130018,https://www.wikidata.org/wiki/Q130018,Denali,Q130018,correct,yes,yes,,,
+c1ea93a6:de:nat,In welchem Christopher-Nolan-Film von 2005 spielt Brad Pitt nicht mit?,de,Batman Begins,Q166262,https://www.wikidata.org/wiki/Q166262,Batman Begins,Q166262,correct,yes,yes,,,
+5e9c4f2f:ar:nat,"ما الكتاب الأول في سلسلة ""سيد الخواتم""؟",ar,صحبة الخاتم,Q208002,https://www.wikidata.org/wiki/Q208002,الرفقة الخاتم,Q208002,correct,yes,yes,,,Variant Arabic title of The Fellowship of the Ring.
+ccda6619:de:nat,In welchem Film unmittelbar nach Blade Runner hatte Harrison Ford die Hauptrolle?,de,Die Rückkehr der Jedi-Ritter,Q181803,https://www.wikidata.org/wiki/Q181803,Indiana Jones and the Temple of Doom,Q179215,wrong,no,yes,,,"Names Temple of Doom, not Return of the Jedi."
+7aa81a39:en:nat,Which U.S. state has the largest population?,en,California,Q99,https://www.wikidata.org/wiki/Q99,California,Q99,correct,yes,yes,,,
+bd7178fb:ar:nat,ما هي رابع أكبر قارة حسب التعداد السكاني؟,ar,أمريكا الشمالية,Q49,https://www.wikidata.org/wiki/Q49,أمريكا الشمالية,Q49,correct,yes,yes,,,
+4ac34e60:ar:nat,مَن السجين المُشار إليه في عنوان هاري بوتر وهو سجين أزكابان؟,ar,سيرياس بلاك,Q713701,https://www.wikidata.org/wiki/Q713701,سيريس بلاك,Q713701,correct,yes,yes,,,Arabic spelling variant of Sirius Black.
+5b967bf3:en:nat,Which Canadian territory borders Alaska and also contains Dawson City?,en,Yukon,Q2009,https://www.wikidata.org/wiki/Q2009,Yukon,Q2009,correct,yes,yes,,,
+714d2543:ar:nat,أي نهر يقع في أمريكا الجنوبية ويعدّ ثاني أطول نهر في العالم؟,ar,نهر الأمازون,Q3783,https://www.wikidata.org/wiki/Q3783,أمزون,Q3783,correct,yes,yes,,,Variant Arabic spelling of the Amazon River.
+4ce9d960:de:nat,"Welches ist der südlichste Kontinent, der zu etwa 98 % mit Eis bedeckt ist?",de,Antarktika,Q51,https://www.wikidata.org/wiki/Q51,Antarktis,Q51,correct,yes,yes,,,
+9dfabdd3:es:nat,¿Cuál es el mayor lago de agua dulce de los Estados Unidos?,es,Lago Superior,Q1066,https://www.wikidata.org/wiki/Q1066,Gran Lago Superior,Q1066,correct,yes,yes,,,Lake Superior with extra Gran; same entry.
+c5157a43:fr:nat,Quel comédie musicale était le premier film non-muet et est sortie en 1927 ?,fr,Le Chanteur de jazz,Q465087,https://www.wikidata.org/wiki/Q465087,Le Chanteur de jazz (The Jazz Singer),Q465087,correct,yes,yes,,,Bracket gloss is the English title of the same film.
+6e5ed8e4:fr:nat,Quel est le sixième plus long fleuve du monde ?,fr,Congo,Q3503,https://www.wikidata.org/wiki/Q3503,Yangzi Jiang,Q5413,wrong,yes,yes,,,"Names Yangtze River, not Congo."
+4d782b87:en:nat,What is the largest city in the world by population?,en,Tokyo,Q1490,https://www.wikidata.org/wiki/Q1490,Tokyo,Q1490,correct,yes,yes,,,
+2ad11761:fr:nat,Quel était le juge que le public aimait détester de la série de télé réalité American Idol ?,fr,Simon Cowell,Q162629,https://www.wikidata.org/wiki/Q162629,Simon Cowell,Q162629,correct,yes,yes,,,
+8d83a04b:fr:nat,Dans quel État se trouvent le pont de Brooklyn et la statue de la Liberté ?,fr,État de New York,Q1384,https://www.wikidata.org/wiki/Q1384,New York,Q1384,correct,yes,yes,,,New York state.
+2ef118c2:en:nat,Who designed the Lincoln Memorial's interior central statue titled Abraham Lincoln?,en,Daniel Chester French,Q720910,https://www.wikidata.org/wiki/Q720910,Daniel Chester French,Q720910,correct,yes,yes,,,
+5175deed:es:nat,¿Quién escribió La granja de animales?,es,George Orwell,Q3335,https://www.wikidata.org/wiki/Q3335,George Orwell,Q3335,correct,yes,yes,,,
+cc6f6960:fr:nat,Pour quel film de 2018 Willem Dafoe a-t-il été nominé mais n’a pas gagné ?,fr,At Eternity's Gate,Q47006131,https://www.wikidata.org/wiki/Q47006131,At Eternity's Gate,Q47006131,correct,yes,yes,,,French label of the film is also At Eternity's Gate.
+2924cdfc:en:nat,Which city has the tallest building in the world?,en,Dubai,Q612,https://www.wikidata.org/wiki/Q612,Dubai,Q612,correct,yes,yes,,,
+81b16621:es:nat,¿Cuál es el segundo río más largo de EE. UU. que no se encuentra en la costa oeste?,es,Misisipi,Q1497,https://www.wikidata.org/wiki/Q1497,Misisipi,Q1497,correct,yes,yes,,,
+5879b4ef:fr:nat,Quelle est la plus petite rivière aux États-Unis ?,fr,Rivière Roe,Q1410560,https://www.wikidata.org/wiki/Q1410560,Rivière Roe (Montana),Q1410560,correct,yes,yes,,,
+08a4f6d8:ar:nat,من هو الأكبر عمرًا، كريس برات أم كريس إيفانز؟,ar,كريس برات,Q503706,https://www.wikidata.org/wiki/Q503706,كريس برات,Q503706,correct,yes,yes,,,
+f6e3eee6:fr:nat,Quel était le véritable nom de Mark Twain ?,fr,Mark Twain,Q7245,https://www.wikidata.org/wiki/Q7245,Samuel Clemens,Q7245,correct,yes,yes,,,Key is Mark Twain; Samuel Clemens is the same person.
+4124bb03:de:nat,Welcher berühmte Martin-Scorsese-Film von 1976 gewann keinen Oscar?,de,Taxi Driver,Q47221,https://www.wikidata.org/wiki/Q47221,Taxi Driver,Q47221,correct,yes,yes,,,
+8cb4c775:ar:nat,ما فريق كرة السلة الذي أعلن كوبي براينت اعتزاله فيه؟,ar,لوس أنجلوس ليكرز,Q121783,https://www.wikidata.org/wiki/Q121783,لوس أنجلوس ليكرز,Q121783,correct,yes,yes,,,

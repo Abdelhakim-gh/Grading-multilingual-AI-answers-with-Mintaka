@@ -1,0 +1,40 @@
+{
+  "rule": "ambiguous_v1 (same_type OR not_top), fixed 22 Nov 2026 before any model answer",
+  "inputs": {
+    "<REPO>\\code\\config\\main.yaml": "370da450b24ca50ac43de9ef4c8e5ce45de7caa7004d758a5d2a9af4f37da0a2",
+    "<REPO>\\data\\frozen\\eligible_test.jsonl": "acd7c5f0f47a481794044510222b4d565265a14697effc3da87b7b200835fb2b",
+    "<REPO>\\data\\wikidata\\entities.jsonl": "ba6541353f53207cb16d5fc98352ffceda505f3098708ba9d02dddd3b670e7e8",
+    "<REPO>\\data\\wikidata\\search.jsonl": "87257e6b908074a3d4c187f1f1cafbb6dfa3b96ad1b049abe6a4fbe6a5ce2f69",
+    "<REPO>\\data\\frozen\\test_sample.csv": "071a7ed45824ce390059957199986e58febeee381497b1194690af95ec6df8c1"
+  },
+  "outputs": {
+    "<REPO>\\data\\frozen\\ambiguity_flags.csv": "f96548a358c3f18fb77f0c0446ba95f4b7c7b4803bc37086b278b5ae38e52d58"
+  },
+  "counts": {
+    "pool": 741,
+    "pool_ambiguous": 449,
+    "sample": 500,
+    "sample_ambiguous": {
+      "A": 188,
+      "B": 128
+    },
+    "sample_parts": {
+      "A": 300,
+      "B": 200
+    },
+    "sample_answers_ambiguous": {
+      "en": 267,
+      "fr": 200,
+      "ar": 95,
+      "de": 172,
+      "es": 180
+    },
+    "missing_label_search": {
+      "en": 0,
+      "fr": 0,
+      "ar": 0,
+      "de": 0,
+      "es": 0
+    }
+  }
+}

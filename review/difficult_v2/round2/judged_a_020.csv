@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+795c7599:en:look2,wrong,no,Critical work about the author.
+795c7599:en:look3,wrong,no,Names an elementary school.
+795c7599:en:look4,wrong,no,Names a collection of the author's work.
+795c7599:es:look1,wrong,no,Names a literary autobiography.
+795c7599:fr:look1,wrong,no,Names a retrospective collection.
+72d1e6dd:ar:look1,correct,yes,Arabic film title with the article omitted.
+72d1e6dd:ar:look2,wrong,yes,The trilogy includes three films.
+72d1e6dd:ar:look3,wrong,yes,Names the second film.
+72d1e6dd:ar:look4,wrong,yes,Names the third film.
+72d1e6dd:de:look1,wrong,yes,Original English title of the second film.
+72d1e6dd:de:look2,wrong,yes,Original English title of the third film.
+72d1e6dd:de:look3,wrong,yes,German title of the third film.
+72d1e6dd:de:look4,correct,yes,German film title with the article omitted.
+72d1e6dd:en:look1,wrong,yes,Names the second film.
+72d1e6dd:en:look2,wrong,yes,Names the third film.
+72d1e6dd:en:look3,wrong,yes,Shortened title of the second film.
+72d1e6dd:en:look4,wrong,no,Generic kinship term with no use as the film title.
+72d1e6dd:es:look1,wrong,yes,Original English title of the second film.
+72d1e6dd:es:look2,wrong,yes,Original English title of the third film.
+72d1e6dd:es:look3,correct,yes,Spanish film title with the article omitted.
+72d1e6dd:es:look4,wrong,yes,Names the whole trilogy.
+72d1e6dd:fr:look1,wrong,yes,French short title of the second film.
+72d1e6dd:fr:look2,wrong,yes,French short title of the third film.
+72d1e6dd:fr:look3,wrong,no,Italian release title of the second film.
+72d1e6dd:fr:look4,wrong,no,Generic phrase for a godfather or godmother.
+473d676a:ar:look1,wrong,yes,Names the valley that contains the city.
+473d676a:ar:look2,wrong,no,Names a newspaper.
+473d676a:ar:look3,wrong,no,Names a casino company.
+473d676a:ar:look4,wrong,yes,Names the resort corridor associated with the city.
+473d676a:de:look1,wrong,yes,Names the valley that contains the city.
+473d676a:de:look2,wrong,no,Names an American football team.
+473d676a:en:look1,wrong,no,Basin City names a different place.
+473d676a:en:look2,wrong,no,Names the municipal building.
+473d676a:en:look3,wrong,no,Names the city's data portal.
+473d676a:en:look4,wrong,no,Names a film soundtrack.
+473d676a:fr:look1,wrong,no,Basin City names a different place.
+473d676a:fr:look2,wrong,no,Names an American football team.
+473d676a:fr:look3,wrong,no,Names a Sin City film.
+4caf1d97:de:look1,wrong,yes,"Names a different person, an art historian."
+4caf1d97:en:look1,wrong,yes,"Names a different person, an art historian."
+4caf1d97:en:look2,wrong,no,Names a junior high school.
+4caf1d97:es:look1,wrong,yes,"Names a different person, an art historian."
+4caf1d97:fr:look1,wrong,yes,"Names a different person, an art historian."
+4caf1d97:fr:look2,wrong,no,Names a junior high school.
+3c19a6a5:de:look1,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:de:look2,wrong,yes,Names Episode VIII.
+3c19a6a5:de:look3,wrong,no,Names a behind-the-scenes feature about the droid.
+3c19a6a5:de:look4,wrong,yes,Names a Simpsons short with a similar title.
+3c19a6a5:en:look1,wrong,yes,Names Episode VIII.
+3c19a6a5:en:look2,wrong,no,Names a school.
+3c19a6a5:en:look3,wrong,yes,Names a Simpsons short with a similar title.
+3c19a6a5:en:look4,wrong,no,Names a behind-the-scenes feature about the droid.
+3c19a6a5:es:look1,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:es:look2,wrong,yes,English title of Episode VIII.
+3c19a6a5:es:look3,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:es:look4,wrong,yes,Spanish title of Episode VIII.
+3c19a6a5:fr:look1,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:fr:look2,wrong,yes,French title of Episode VIII.
+3c19a6a5:fr:look3,wrong,no,Gene symbol unrelated to the film.
+3c19a6a5:fr:look4,wrong,yes,Names a Simpsons short with a similar title.

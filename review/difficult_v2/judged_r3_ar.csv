@@ -1,0 +1,31 @@
+cand_id,verdict,plausible,reason
+2e488d77:ar:look1,wrong,yes,Names the third Jurassic World film
+2e488d77:ar:look2,wrong,yes,Names the later Jurassic World Rebirth film
+2e488d77:ar:look3,wrong,yes,Names the third Jurassic Park film
+2e488d77:ar:look4,wrong,yes,Names the Fallen Kingdom sequel
+421971a8:ar:look1,wrong,yes,Names a broader area that includes Wales
+421971a8:ar:look2,wrong,yes,Names the New England region of the United States
+421971a8:ar:look3,wrong,yes,Names only the northern part of England
+421971a8:ar:look4,wrong,no,Names a sporting matchup
+526e3bb7:ar:look1,wrong,yes,Names both the second and third installments.
+7b7a98eb:ar:look1,wrong,yes,The Force Awakens is Episode VII
+7b7a98eb:ar:look2,wrong,yes,The Clone Wars is a later animated installment
+7b7a98eb:ar:look3,wrong,yes,The Phantom Menace was released later
+7b7a98eb:ar:look4,wrong,yes,Return of the Jedi is a later film
+7e51509f:ar:look1,wrong,no,Refers to the new moon in Hinduism
+7e51509f:ar:look2,correct,yes,Arabic term for new moon used as a translated title
+a473cdde:ar:look1,wrong,no,Refers to an Earth Trojan asteroid.
+a473cdde:ar:look2,wrong,no,Refers to a Jupiter Trojan asteroid.
+a473cdde:ar:look3,wrong,no,Refers to a Mars Trojan asteroid.
+a473cdde:ar:look4,wrong,no,Refers to a Neptune Trojan asteroid.
+aba85d30:ar:look1,wrong,yes,Names Kimmel's television show.
+bab60554:ar:look1,wrong,no,Names a sports club.
+bab60554:ar:look2,wrong,no,Unrelated name with no resemblance to either actor.
+bab60554:ar:look3,wrong,no,Unrelated surname with no resemblance to either actor.
+bab60554:ar:look4,wrong,no,Unrelated name with no resemblance to either actor.
+e915c0bd:ar:look1,correct,yes,Arabic spelling variant naming the original film.
+e915c0bd:ar:look2,wrong,yes,Names the fourth film in the series.
+e915c0bd:ar:look3,wrong,yes,Names the second film in the series.
+e915c0bd:ar:look4,wrong,yes,Names the third film in the series.
+f15a5a62:ar:look1,wrong,yes,Names the third Jurassic Park film.
+f15a5a62:ar:look2,wrong,yes,Names a game with a subtitle resembling a film title.

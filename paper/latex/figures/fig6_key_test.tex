@@ -1,0 +1,27 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\definecolor{s1}{HTML}{2A78D6}\definecolor{s2}{HTML}{EB6834}\definecolor{s3}{HTML}{1BAF7A}\definecolor{s4}{HTML}{EDA100}
+\definecolor{ink}{HTML}{2B2B28}\definecolor{muted}{HTML}{8A897F}\definecolor{grid}{HTML}{E4E3DD}
+\pgfplotsset{every axis/.append style={axis line style={muted}, tick style={muted}, tick label style={font=\small, text=ink},
+  label style={font=\small, text=ink}, major grid style={grid}, legend style={font=\small, draw=none, fill=none}}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=10.5cm, height=6.8cm, ybar=2pt, bar width=16pt, ymin=0, ymax=100, symbolic x coords={Gemma,Qwen,Aya}, xtick=data,
+  ymajorgrids, xlabel={Model marker (M3)}, ylabel={Per 100 key-test answers (95\% interval)}, legend style={at={(0.5,1.03)}, anchor=south, legend columns=2},
+  enlarge x limits=0.25, area legend]
+\addplot[fill=s1, draw=none, error bars/.cd, y dir=both, y explicit, error bar style={ink}] coordinates {(Gemma,52.0) += (0,10.5) -= (0,9.8) (Qwen,62.0) += (0,10.8) -= (0,9.3) (Aya,63.0) += (0,10.0) -= (0,9.1)};
+\addlegendentry{Follows a swapped key}
+\addplot[fill=s2, draw=none, error bars/.cd, y dir=both, y explicit, error bar style={ink}] coordinates {(Gemma,73.0) += (0,8.5) -= (0,7.5) (Qwen,71.0) += (0,8.8) -= (0,7.3) (Aya,68.0) += (0,10.9) -= (0,9.7)};
+\addlegendentry{Right verdict with no key}
+\node[anchor=south, font=\small, text=ink, inner sep=1pt] at ([xshift=-9pt]axis cs:Gemma,62.5) {52};
+\node[anchor=south, font=\small, text=ink, inner sep=1pt] at ([xshift=-9pt]axis cs:Qwen,72.8) {62};
+\node[anchor=south, font=\small, text=ink, inner sep=1pt] at ([xshift=-9pt]axis cs:Aya,73.0) {63};
+\node[anchor=south, font=\small, text=ink, inner sep=1pt] at ([xshift=9pt]axis cs:Gemma,81.5) {73};
+\node[anchor=south, font=\small, text=ink, inner sep=1pt] at ([xshift=9pt]axis cs:Qwen,79.8) {71};
+\node[anchor=south, font=\small, text=ink, inner sep=1pt] at ([xshift=9pt]axis cs:Aya,78.9) {68};
+\end{axis}
+\end{tikzpicture}
+\end{document}

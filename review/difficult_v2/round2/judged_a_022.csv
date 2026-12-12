@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+a60bcc70:es:look1,wrong,yes,A similarly named art historian is a different person.
+a60bcc70:fr:look1,wrong,yes,A similarly named art historian is a different person.
+a60bcc70:fr:look2,wrong,no,Names a junior high school.
+bfe59e33:de:look1,correct,yes,Hyphenation and capitalization vary without changing the film title.
+bfe59e33:de:look2,wrong,no,Names an architecture firm unrelated to the film.
+bfe59e33:de:look3,wrong,yes,Names the city where the film is set.
+bfe59e33:en:look1,wrong,no,Names an architecture firm unrelated to the film.
+bfe59e33:en:look2,wrong,yes,Names the city where the film is set.
+bfe59e33:es:look1,wrong,no,Names an architecture firm unrelated to the film.
+bfe59e33:es:look2,wrong,yes,Names the city where the film is set.
+bfe59e33:fr:look1,wrong,no,Names an architecture firm unrelated to the film.
+bfe59e33:fr:look2,wrong,yes,Names the city where the film is set.
+d9f6fe84:de:look1,wrong,yes,The final vowel forms a surname or adjective derived from Damavand.
+d9f6fe84:de:look2,wrong,no,Names an Iranian naval vessel.
+d9f6fe84:de:look3,wrong,no,A photo caption describing a view of the mountain.
+d9f6fe84:en:look1,wrong,yes,The final vowel forms a surname or adjective derived from Damavand.
+d9f6fe84:en:look2,wrong,no,Scientific name of a plant genus.
+d9f6fe84:en:look3,wrong,no,Names a trekking itinerary associated with the mountain.
+d9f6fe84:en:look4,wrong,no,Names an Iranian naval vessel.
+d9f6fe84:es:look1,wrong,yes,The final vowel forms a surname or adjective derived from Damavand.
+d9f6fe84:es:look2,wrong,yes,Names the county that shares the mountain's name.
+d9f6fe84:fr:look1,wrong,yes,The final vowel forms a surname or adjective derived from Damavand.
+d9f6fe84:fr:look2,wrong,no,Scientific name of a plant genus.
+d9f6fe84:fr:look3,wrong,yes,Names an administrative area that shares the mountain's name.
+d9f6fe84:fr:look4,wrong,no,Names a mineral water brand.
+5990982f:ar:look1,wrong,yes,Names the similarly named Hamburg district of St. Pauli.
+5990982f:ar:look2,ambiguous,yes,Could mean the apostle or a rendering of the city.
+5990982f:ar:look3,wrong,yes,Renders the distinct place name St. Paul's.
+5990982f:ar:look4,wrong,yes,Names the Austrian city of St. Poelten.
+5990982f:de:look1,wrong,no,The German question asks for a date of death.
+5990982f:de:look2,wrong,no,A city name cannot give the requested date of death.
+5990982f:de:look3,wrong,no,Names an apostle when the German question asks for a date.
+5990982f:de:look4,wrong,no,Names a settler when the German question asks for a date.
+5990982f:en:look1,correct,yes,Hyphenated spelling of Saint Paul in this context.
+5990982f:en:look2,wrong,no,Catalogue label for the front of an item depicting Saint Paul.
+5990982f:en:look3,wrong,no,Catalogue label for the back of an item depicting Saint Paul.
+5990982f:en:look4,wrong,yes,Names the similarly named Brazilian city.
+5990982f:es:look1,correct,yes,Hyphenated spelling of Saint Paul in this context.
+5990982f:es:look2,wrong,yes,Names the similarly named Brazilian city.
+5990982f:es:look3,wrong,no,Names a school with a similar name.
+5990982f:es:look4,wrong,yes,Names St. Paul's Bay in Malta.
+5990982f:fr:look1,wrong,yes,Names the similarly named Brazilian city.
+5990982f:fr:look2,wrong,no,Names Paul the Apostle.
+3a0a9ef4:de:look1,wrong,yes,German title of Fleming's novel.
+3a0a9ef4:de:look2,wrong,yes,A German television film with the same subtitle.
+3a0a9ef4:de:look3,wrong,yes,A German television episode with the same subtitle.
+3a0a9ef4:de:look4,wrong,yes,Names the audio graphic novel adaptation.
+3a0a9ef4:en:look1,wrong,yes,Names the audio graphic novel adaptation.
+3a0a9ef4:en:look2,wrong,no,Names a Korean television series unrelated to James Bond.
+3a0a9ef4:es:look1,wrong,yes,Names the audio graphic novel adaptation.
+3a0a9ef4:es:look2,wrong,no,Names a Brazilian soap opera unrelated to James Bond.
+507af740:ar:look1,wrong,yes,Names Detroit's American football team.
+507af740:ar:look2,wrong,yes,Names Detroit's basketball team.
+507af740:ar:look3,wrong,yes,Names Detroit's ice hockey team.
+507af740:de:look1,wrong,no,Names a squash tournament.
+507af740:de:look2,wrong,no,Names a jazz album.
+507af740:de:look3,wrong,yes,Names the river beside Detroit.
+507af740:de:look4,wrong,yes,Names Detroit's American football team.
+507af740:en:look1,wrong,no,Names a passenger steamship.
+507af740:en:look2,wrong,no,Names a jazz album.

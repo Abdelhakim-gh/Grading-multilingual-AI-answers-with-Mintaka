@@ -1,0 +1,51 @@
+cand_id,verdict,plausible,reason
+1ea0c735:ar:look2,wrong,yes,Names an imperial gathering held in Delhi.
+a735999b:fr:look2,wrong,no,Names a documentary series presented by the director.
+9975f24e:ar:look3,wrong,no,Names the film Mississippi Burning.
+d56299f3:es:look2,wrong,yes,Names a Castle episode with a similar Spanish title.
+3b4ea56d:ar:alt1,correct,yes,Recognizable Arabic rendering of the novel's title.
+7ebba131:en:look2,wrong,no,Names a cosmonaut unrelated to the film.
+24bc648b:de:look1,wrong,yes,Names the actress's mother.
+ccd71591:de:alt1,correct,no,Country code for Argentina.
+d56299f3:en:look3,wrong,yes,Names a podcast with a similar title.
+9975f24e:ar:alt3,correct,yes,Recognizable Arabic spelling variant of Mississippi River.
+24bc648b:es:look1,wrong,yes,Names the actress's mother.
+75420938:fr:alt1,correct,yes,Original English title of the novel.
+b884f4ae:fr:look2,wrong,yes,French title of a different film.
+fde1e04f:en:look1,wrong,yes,Names issue four of the Avengers comic series.
+861d2cb4:fr:alt3,correct,yes,Fuller name of Doris Lessing.
+ca5da19a:es:alt2,correct,yes,Spanish rendering of Delaware's nickname.
+1cb45ced:de:alt2,correct,yes,Literary pseudonym used by Doris Lessing.
+705b7763:en:look4,ambiguous,yes,The added word leaves the exact peak unclear.
+55d90bff:es:alt1,correct,yes,Recognizable form of William Bradley Pitt.
+a7502aef:en:look1,wrong,yes,Names a different Mark Sinclair.
+4442487a:es:look3,correct,yes,Spanish country name with a definite article.
+6d4dced4:es:alt1,correct,yes,Johnny Depp's given names and surname.
+7ebba131:es:look3,wrong,no,Names Lady Gaga's concert residency.
+5d8dc3ff:en:look2,wrong,yes,Names the Scottish judge who shared the director's name.
+a7502aef:fr:alt2,correct,yes,Longer name used for Vin Diesel.
+6506581f:ar:alt1,correct,yes,Names the New Testament without the definite articles.
+0bc9f1dd:en:look2,wrong,no,Names a university in the state.
+c4542bce:en:look2,wrong,no,Names a dinosaur genus inspired by Godzilla.
+a7502aef:fr:look1,wrong,yes,Names a different performer.
+75420938:de:look3,wrong,yes,Names the historical death march to Volary.
+1ea0c735:en:look3,wrong,yes,Specifies a district within Delhi.
+1ea0c735:de:look2,wrong,yes,Names a German locality with a similar spelling.
+24d038ec:ar:look1,wrong,no,Names a Czech town unrelated to the film.
+861d2cb4:de:look1,ambiguous,yes,Could be a misspelling or name the literary scholar.
+0bc9f1dd:fr:look1,wrong,no,Abbreviation for a drug.
+ca5da19a:es:look2,wrong,no,Names a university in the state.
+f12bea6a:de:alt1,correct,yes,Uses a straight apostrophe for the Hawaiian consonant.
+d56299f3:es:alt2,correct,yes,Film title with the initial article omitted.
+99dbd28d:ar:look1,wrong,yes,Arabic rendering of Paxtang with a spelling close to Pakistan.
+40becd0c:ar:look3,wrong,no,Names a basketball team based in the city.
+ca5da19a:es:look4,wrong,no,Names a medical journal.
+0fe0cc36:en:look4,wrong,no,Scientific name of a plant unrelated to the novel.
+1ea0c735:ar:look1,wrong,yes,Names New Delhi within the larger Delhi area.
+7ebba131:de:look2,wrong,no,Names someone unrelated to the singer or film.
+2ba64f93:de:look4,wrong,no,Names a monthly periodical with a similar title.
+40becd0c:en:look4,wrong,no,Names a festival.
+55d90bff:ar:alt3,correct,yes,Arabic transliteration of William Bradley Pitt.
+24bc648b:es:alt1,correct,yes,Full name of the actress.
+8e1db257:fr:alt1,correct,yes,Uses Will Smith's given name.
+2ba64f93:en:look1,correct,yes,Novel title with the initial article omitted.

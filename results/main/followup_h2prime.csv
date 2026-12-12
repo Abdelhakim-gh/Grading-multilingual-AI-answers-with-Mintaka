@@ -1,0 +1,12 @@
+run,measure,lang,answers,decided_exact,clash_after_rules,clash_share_of_decided,none_to_decided_after_rules,several_exact_share,several_rules_share
+main,answers,en,500,78,3,3.85,2,77.0,77.8
+main,answers,fr,500,101,15,14.85,13,51.8,57.4
+main,answers,ar,500,102,1,0.98,4,27.0,27.6
+main,answers,de,500,111,0,0.0,1,55.6,56.0
+main,answers,es,500,114,17,14.91,23,49.4,56.2
+main,answers,all,2500,506,36,7.11,43,52.16,55.0
+main,key_names_shared,en,538,,,,,85.87,86.25
+main,key_names_shared,fr,538,,,,,75.09,76.77
+main,key_names_shared,ar,538,,,,,43.68,44.05
+main,key_names_shared,de,538,,,,,74.72,74.91
+main,key_names_shared,es,538,,,,,73.05,74.16

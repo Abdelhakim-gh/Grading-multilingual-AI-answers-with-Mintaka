@@ -1,0 +1,3 @@
+item_id,file,key_qid,true_qid,from,to,judge_note
+e78a52bd:fr:nat,graded_h_01.csv,Q21,Q84,correct,wrong,"London, in England; sentence answer, more specific than key"
+e388bbcf:ar:nat,graded_h_09.csv,Q782,Q68740,correct,wrong,Names the island of Hawaii; key points to the state

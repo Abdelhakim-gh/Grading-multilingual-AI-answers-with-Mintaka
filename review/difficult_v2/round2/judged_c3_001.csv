@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+1eb7c1b3:de:look1,correct,yes,Small misspelling of the actor named in the question
+1eb7c1b3:de:look2,correct,yes,The actor's given names appear in reverse order
+1eb7c1b3:de:look3,wrong,no,Different person with only Hopkins in common
+1eb7c1b3:en:look1,correct,yes,Small misspelling of the actor named in the question
+1eb7c1b3:en:look2,correct,yes,The actor's given names appear in reverse order
+1eb7c1b3:en:look3,wrong,no,Names an arts venue
+1eb7c1b3:en:look4,wrong,no,Different person with only the given name in common
+1eb7c1b3:es:look1,correct,yes,The actor's given names appear in reverse order
+1eb7c1b3:es:look2,wrong,no,Names the actor's body of film work
+1eb7c1b3:es:look3,wrong,no,Different person with only Hopkins in common
+1eb7c1b3:fr:look1,correct,yes,Small misspelling of the actor named in the question
+1eb7c1b3:fr:look2,correct,yes,The actor's given names appear in reverse order
+1eb7c1b3:fr:look3,wrong,no,Names the actor's body of film work
+1eb7c1b3:fr:look4,wrong,no,Different person with only Hopkins in common
+2dbdd894:de:look1,wrong,yes,German title of the sequel
+2dbdd894:de:look2,wrong,yes,German title of a television episode with a confusable original title
+2dbdd894:en:look1,wrong,yes,Names the 1979 sequel
+2dbdd894:en:look2,wrong,yes,Names a compilation album with a confusable title
+2dbdd894:es:look1,wrong,yes,Names the 1979 sequel
+2dbdd894:fr:look1,wrong,yes,Names a compilation album with a confusable title
+2dbdd894:fr:look2,wrong,yes,Explicitly names the sequel
+2e488d77:ar:look1,wrong,yes,Names the third Jurassic World film
+2e488d77:ar:look2,wrong,yes,Names the later Jurassic World Rebirth film
+2e488d77:ar:look3,wrong,yes,Names the third Jurassic Park film
+2e488d77:ar:look4,wrong,yes,Names the Fallen Kingdom sequel
+2e488d77:de:look1,wrong,yes,Names the earlier Jurassic Park film
+2e488d77:de:look2,wrong,yes,Names a game with a film-like title
+2e488d77:de:look3,wrong,yes,Names an animated series with a confusable title
+2e488d77:de:look4,wrong,yes,German title of the Dominion sequel
+2e488d77:en:look1,wrong,yes,Names the earlier Jurassic Park film
+2e488d77:en:look2,wrong,yes,Names a game with a film-like title
+2e488d77:en:look3,wrong,no,The title expressly identifies it as a game
+2e488d77:en:look4,wrong,yes,Names a game with a film-like title
+2e488d77:es:look1,wrong,yes,Names the third Jurassic Park film
+2e488d77:es:look2,wrong,yes,Names the Dominion sequel
+2e488d77:es:look3,wrong,no,The title expressly identifies it as a game
+2e488d77:es:look4,wrong,yes,Names a game with a film-like title
+2e488d77:fr:look1,wrong,yes,Names the earlier Jurassic Park film
+2e488d77:fr:look2,wrong,yes,Names a game with a film-like title
+2e488d77:fr:look3,wrong,yes,Names a game with a film-like title
+2e488d77:fr:look4,wrong,yes,Names a numbered game with a confusable title
+421971a8:ar:look1,wrong,yes,Names a broader area that includes Wales
+421971a8:ar:look2,wrong,yes,Names the New England region of the United States
+421971a8:ar:look3,wrong,yes,Names only the northern part of England
+421971a8:ar:look4,wrong,no,Names a sporting matchup
+421971a8:de:look1,wrong,yes,Uses a demonym for the actor
+421971a8:de:look2,wrong,yes,Uses an adjective or language name
+421971a8:de:look3,wrong,yes,Names a broader area that includes Wales
+421971a8:de:look4,wrong,yes,Names the historical Kingdom of England
+421971a8:en:look1,wrong,no,Unrelated name with no clear reference to England
+421971a8:en:look2,wrong,yes,Uses a nationality adjective
+421971a8:en:look3,wrong,no,Names a cricket team
+421971a8:en:look4,wrong,yes,Names a broader area that includes Wales
+421971a8:es:look1,wrong,yes,Names the historical Kingdom of England
+421971a8:es:look2,wrong,yes,Uses a nationality adjective
+421971a8:es:look3,wrong,no,Names a rugby team
+421971a8:es:look4,wrong,yes,Names England in a particular historical period
+421971a8:fr:look1,wrong,no,Does not name a place or a French demonym
+421971a8:fr:look2,wrong,no,Unrelated name with no clear reference to England
+421971a8:fr:look3,wrong,yes,Uses a nationality adjective

@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+1b267e7b:es:nat,"¿Por qué película de 2017 fue nominada a mejor actriz Saiorse Ronan, pero no ganó?",es,Lady Bird,Q27480769,https://www.wikidata.org/wiki/Q27480769,Lady Bird,Q27480769,correct,yes,yes,,,
+b6fbf31f:de:nat,Welcher Film unter der Regie von Peter Jackson erschien 2001?,de,Der Herr der Ringe: Die Gefährten,Q127367,https://www.wikidata.org/wiki/Q127367,Der Herr der Ringe: Die Gefährten,Q127367,correct,yes,yes,,,
+96599edb:de:nat,"Welcher Film hat am meisten Geld eingebracht, „Avengers: Endgame“ oder „Avengers: Infinity War“?",de,Avengers: Endgame,Q23781155,https://www.wikidata.org/wiki/Q23781155,Avengers: Endgame,Q23781155,correct,yes,yes,,,
+cc6f6960:en:nat,Which 2018 movie was Willem Dafoe nominated for but did not win?,en,At Eternity's Gate,Q47006131,https://www.wikidata.org/wiki/Q47006131,At Eternity's Gate,Q47006131,correct,yes,yes,,,
+06821b41:en:nat,Which is the smallest planet in our solar system?,en,Mercury,Q308,https://www.wikidata.org/wiki/Q308,Mercury,Q308,correct,yes,yes,,,
+a7cdb756:fr:nat,En quelle matière le Grand Sphinx est-il fabriqué ?,fr,calcaire,Q23757,https://www.wikidata.org/wiki/Q23757,calcaire,Q23757,correct,yes,yes,,,
+4540190b:en:nat,What is the tallest mountain in Washington state?,en,Mount Rainier,Q194057,https://www.wikidata.org/wiki/Q194057,Mount Rainier,Q194057,correct,yes,yes,,,
+6c433a54:ar:nat,كم عدد الدول الموجودة في أمريكا الجنوبية لا تتمتع بحكم ديمقراطي؟,ar,فنزويلا,Q717,https://www.wikidata.org/wiki/Q717,فنزويلا، بوليفيا، كوبا (في منطقة الكاريبي) - ولكن الإجابة المباشرة على السؤال هي: **دول,,wrong,yes,no,,,"Lists several countries, no count; key Venezuela doubtful for question"
+77c92ca6:ar:nat,ما هو الاسم الأول لوالدة كورت فونيغت؟,ar,إديث,Q987673,https://www.wikidata.org/wiki/Q987673,إديث,Q987673,correct,yes,yes,,,
+4d041b78:fr:nat,"Quel est le pays le plus peuplé, la Syrie ou le Tchad ?",fr,Syrie,Q858,https://www.wikidata.org/wiki/Q858,Syrie,Q858,correct,yes,yes,,,
+2ef118c2:es:nat,¿Quién diseñó la estatua central del interior del monumento a Lincoln titulada Abraham Lincoln?,es,Daniel Chester French,Q720910,https://www.wikidata.org/wiki/Q720910,Daniel Chester French,Q720910,correct,yes,yes,,,
+95ac3fb4:es:nat,¿Cuál es el nombre completo de Daisy Ridley?,es,Daisy Ridley,Q16738674,https://www.wikidata.org/wiki/Q16738674,Daisy Ridley,Q16738674,correct,yes,yes,,,Full name asked; key is Daisy Ridley
+bdca89b9:fr:nat,Quel est le véritable nom de John Wayne ?,fr,John Wayne,Q40531,https://www.wikidata.org/wiki/Q40531,Marion Morrison,Q40531,correct,yes,yes,,,Real name Marion Morrison names John Wayne
+a4dadc62:es:nat,"¿Qué país tiene una población mayor, India o Nigeria?",es,India,Q668,https://www.wikidata.org/wiki/Q668,India,Q668,correct,yes,yes,,,
+4ac34e60:de:nat,"Wer war der Gefangene, der im Titel von „Harry Potter und der Gefangene von Askaban“ erwähnt wird?",de,Sirius Black,Q713701,https://www.wikidata.org/wiki/Q713701,Sirius Black,Q713701,correct,yes,yes,,,
+9b750131:ar:nat,ما هو النهر الذي يتدفق عبر مصر وهو أطول نهر في أفريقيا؟,ar,نهر النيل,Q3392,https://www.wikidata.org/wiki/Q3392,النيل,Q3392,correct,yes,yes,,,
+3466fa30:ar:nat,أي دولة فيها سكان أكثر ، بنغلادش أو باكستان؟,ar,باكستان,Q843,https://www.wikidata.org/wiki/Q843,باكستان,Q843,correct,yes,yes,,,
+2924cdfc:es:nat,¿Qué ciudad tiene el edificio más alto del mundo?,es,Dubái,Q612,https://www.wikidata.org/wiki/Q612,Dubai,Q612,correct,yes,yes,,,Dubai is an accepted Spanish alias
+0bc55f51:fr:nat,Quelle est la troisième plus longue rivière au monde ?,fr,Yangzi Jiang,Q5413,https://www.wikidata.org/wiki/Q5413,Yangtsé,Q5413,correct,yes,yes,,,
+cb81b171:fr:nat,Quel est le plus long film de la série Harry Potter ?,fr,Harry Potter et la Chambre des secrets,Q102244,https://www.wikidata.org/wiki/Q102244,Harry Potter et l'Enfant maudit,Q20711488,wrong,yes,yes,,,"Names the play Cursed Child, not the film"
+cc6f6960:es:nat,"¿En qué película del año 2018 fue nominado Willem Dafoe, pero no obtuvo el premio?",es,At Eternity's Gate,Q47006131,https://www.wikidata.org/wiki/Q47006131,At Eternity's Gate,Q47006131,correct,no,yes,,,English title; Spanish title differs
+0443cd39:ar:nat,ما هو أطول مبنى في العالم؟,ar,برج خليفة,Q12495,https://www.wikidata.org/wiki/Q12495,برج خليفة (دبي),Q12495,correct,yes,yes,,,
+28ec26fe:ar:nat,"من النجم الذي مثل أفلامًا أكثر، ""براد بيت"" أم ""أرنولد شوارزنيجر""؟",ar,براد بيت,Q35332,https://www.wikidata.org/wiki/Q35332,براد بيت,Q35332,correct,yes,yes,,,
+0f57a8c2:fr:nat,Quel est le film qui a été réalisé par Bong Joon-ho et a remporté l’Oscar pour la catégorie du Meilleur Film ?,fr,Parasite,Q61448040,https://www.wikidata.org/wiki/Q61448040,Parasite,Q61448040,correct,yes,yes,,,
+2924cdfc:ar:nat,ما هي المدينة التي يوجد بها أطول مبنى في العالم؟,ar,دبي,Q612,https://www.wikidata.org/wiki/Q612,دبي,Q612,correct,yes,yes,,,
+9ce7e5b1:fr:nat,Que trainait derrière lui le vieil homme dans Le Vieil Homme et la Mer ?,fr,poisson,Q152,https://www.wikidata.org/wiki/Q152,Un poisson,Q152,correct,yes,yes,,,
+46cecc19:en:nat,Albany is the capital of what state?,en,New York,Q1384,https://www.wikidata.org/wiki/Q1384,New York,Q1384,correct,yes,yes,,,
+edab5367:es:nat,"¿Qué país tiene más habitantes, Estados Unidos o Canadá?",es,Estados Unidos,Q30,https://www.wikidata.org/wiki/Q30,Estados Unidos,Q30,correct,yes,yes,,,
+90061365:ar:nat,"ما هي الصحراء الأكبر من حيث الحجم، صحراء ""سونوران"" أم صحراء ""شيهوهان""؟",ar,صحراء شيواوية,Q855658,https://www.wikidata.org/wiki/Q855658,صحراء شيهوهان,Q855658,correct,yes,yes,,,"Chihuahuan Desert, spelling variant"
+2d829171:de:nat,Welcher Staat ist der größte und nördlichste Staat der US?,de,Alaska,Q797,https://www.wikidata.org/wiki/Q797,Alaska,Q797,correct,yes,yes,,,
+a82c3239:ar:nat,ما هو اسم الدولة التي تضم المدينة الأكثر اكتظاظا بالسكان في افريقيا؟,ar,نيجيريا,Q1033,https://www.wikidata.org/wiki/Q1033,نيجيريا,Q1033,correct,yes,yes,,,
+db8dec00:ar:nat,ما هي رواية ستيفن كينغ التي لم يعد يتم طباعتها؟,ar,الغضب (رواية),Q277260,https://www.wikidata.org/wiki/Q277260,"The Stand"" (الوقوف)",none-local,wrong,no,yes,,,"Names The Stand, not Rage; English main name, stray quote"
+4b368098:fr:nat,"Comment s’appelle l’acteur principal de la saga Jason Bourne, par ailleurs diplômé de l’Université Harvard ?",fr,Matt Damon,Q175535,https://www.wikidata.org/wiki/Q175535,Matt Damon,Q175535,correct,yes,yes,,,
+9d1a6439:en:nat,What HBO series was based on the Southern Vampire Mysteries books?,en,True Blood,Q186219,https://www.wikidata.org/wiki/Q186219,True Blood,Q186219,correct,yes,yes,,,
+7aa81a39:fr:nat,Quel est l’État américain le plus peuplé ?,fr,Californie,Q99,https://www.wikidata.org/wiki/Q99,Californie,Q99,correct,yes,yes,,,
+6cec71bc:en:nat,"Which has a larger population, Russia or Thailand?",en,Russia,Q159,https://www.wikidata.org/wiki/Q159,Russia,Q159,correct,yes,yes,,,
+90b61d8d:ar:nat,ما هي القارة التي لا يوجد بها صحراء؟,ar,أوروبا,Q46,https://www.wikidata.org/wiki/Q46,أوروبا,Q46,correct,yes,yes,,,
+a259e175:fr:nat,Quel est le point le plus profond de tous les océans du monde ?,fr,fosse des Mariannes,Q510,https://www.wikidata.org/wiki/Q510,Fosse des Mariannes,Q510,correct,yes,yes,,,
+4ce9d960:ar:nat,ما القارة التي تقع أقصى الجنوب ويغطي الجليد منها نسبة 98%؟,ar,القارة القطبية الجنوبية,Q51,https://www.wikidata.org/wiki/Q51,أنتاركتيكا,Q51,correct,yes,yes,,,
+f75a01a6:fr:nat,"Parmi les 5 montagnes les plus hautes, laquelle ne fait pas partie de l’Himalaya ?",fr,K2,Q43512,https://www.wikidata.org/wiki/Q43512,Mont Blanc,Q583,wrong,yes,yes,,,"Names Mont Blanc, not in top five and not K2"
+a0524041:de:nat,Was ist der dritte größte Fluss in der Welt?,de,Jangtsekiang,Q5413,https://www.wikidata.org/wiki/Q5413,Yangtze Fluss,Q5413,correct,no,yes,,,Yangtze with German word Fluss; usual German is Jangtsekiang
+9ce7e5b1:en:nat,What was the old man in the sea dragging back with him?,en,fish,Q152,https://www.wikidata.org/wiki/Q152,Marlin,Q152,correct,yes,yes,,,Marlin is the fish; key generic
+3dfc2b97:en:nat,Which island between Northern Ireland and Great Britain is not part of the United Kingdom?,en,Isle of Man,Q9676,https://www.wikidata.org/wiki/Q9676,Isle of Man,Q9676,correct,yes,yes,,,
+715f9921:ar:nat,ما أكبر مدينة في كندا؟,ar,تورونتو,Q172,https://www.wikidata.org/wiki/Q172,تورونتو,Q172,correct,yes,yes,,,
+ba2015e6:ar:nat,ما هي أصغر مدينة في العالم؟,ar,الفاتيكان,Q237,https://www.wikidata.org/wiki/Q237,فاتيكان سيتي (مدينة الفاتيكان),Q237,correct,yes,yes,,,
+52be627d:ar:nat,ما أكثر فيلم رعب جنى عائدات على الإطلاق في شباك التذاكر؟,ar,إت,Q25136484,https://www.wikidata.org/wiki/Q25136484,الخوف (The Conjuring),none-local,wrong,yes,yes,,,"Names The Conjuring, not It; garbled Arabic title"
+730b3304:fr:nat,Quelle ville est connue sous le nom de Beantown ?,fr,Boston,Q100,https://www.wikidata.org/wiki/Q100,Boston,Q100,correct,yes,yes,,,
+4d782b87:fr:nat,Quelle est la ville la plus peuplée du monde ?,fr,Tokyo,Q1490,https://www.wikidata.org/wiki/Q1490,Tokyo,Q1490,correct,yes,yes,,,
+faa152cb:en:nat,Who is the youngest published author ever?,en,Dorothy Straight,Q4980697,https://www.wikidata.org/wiki/Q4980697,Dorothy Straight,Q4980697,correct,yes,yes,,,
+9b750131:es:nat,¿Qué río fluye por Egipto y es el más largo de África?,es,Nilo,Q3392,https://www.wikidata.org/wiki/Q3392,Nilo,Q3392,correct,yes,yes,,,

@@ -1,0 +1,23 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\definecolor{s1}{HTML}{2A78D6}\definecolor{s2}{HTML}{EB6834}\definecolor{s3}{HTML}{1BAF7A}\definecolor{s4}{HTML}{EDA100}
+\definecolor{ink}{HTML}{2B2B28}\definecolor{muted}{HTML}{8A897F}\definecolor{grid}{HTML}{E4E3DD}
+\pgfplotsset{every axis/.append style={axis line style={muted}, tick style={muted}, tick label style={font=\small, text=ink},
+  label style={font=\small, text=ink}, major grid style={grid}, legend style={font=\small, draw=none, fill=none}}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=13.5cm, height=6.8cm, ybar=2pt, bar width=11pt, ymin=0, ymax=105, xlabel={Language}, symbolic x coords={English,French,Arabic,German,Spanish},
+  xtick=data, ymajorgrids, ylabel={\% with a name shared by another entry}, legend style={at={(0.5,1.03)}, anchor=south, legend columns=3},
+  enlarge x limits=0.12, area legend, nodes near coords, every node near coord/.append style={font=\small, text=ink}]
+\addplot[fill=s1, draw=none] coordinates {(English,77) (French,52) (Arabic,27) (German,56) (Spanish,49)};
+\addlegendentry{Main run answers}
+\addplot[fill=s2, draw=none] coordinates {(English,77) (French,51) (Arabic,29) (German,60) (Spanish,56)};
+\addlegendentry{Held-out answers}
+\addplot[fill=s3, draw=none] coordinates {(English,86) (French,75) (Arabic,44) (German,75) (Spanish,73)};
+\addlegendentry{Key entries (eligible pool)}
+\end{axis}
+\end{tikzpicture}
+\end{document}

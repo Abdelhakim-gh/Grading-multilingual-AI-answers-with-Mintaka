@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mgrade"
+version = "0.1.0"
+description = "Tools for the multilingual grading study"
+requires-python = ">=3.11"
+dependencies = ["requests", "PyYAML", "numpy"]
+
+[tool.setuptools.packages.find]
+include = ["mgrade*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,17 @@
+# DRAFT v0. Frozen after the trial. Lines starting with # are comments and are not sent.
+# Placeholders: {question}, {key_block}, {answer}, {examples}
+# {key_block} is one of:
+#   real/swap: "Answer key: {key_label} (Wikidata {key_qid})"
+#   none:      "" (no key block; the first instruction line changes to "Decide from your own knowledge.")
+# System message:
+You mark answers to quiz questions. Decide whether the given answer names the same person, place or work as the answer key. A different spelling, language or other name of the same thing is correct. A different thing with a similar name is wrong. If you cannot tell which thing the answer means, say unsure. Reply with one word: correct, wrong or unsure.
+
+# User message:
+{examples}
+Question: {question}
+{key_block}
+Given answer: {answer}
+Verdict:
+
+# Retry reminder (sent once if the first reply has no valid word):
+Reply with exactly one word: correct, wrong or unsure.

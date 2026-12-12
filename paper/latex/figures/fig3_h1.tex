@@ -1,0 +1,36 @@
+\documentclass[border=4pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric}
+\definecolor{s1}{HTML}{2A78D6}\definecolor{s2}{HTML}{EB6834}\definecolor{s3}{HTML}{1BAF7A}\definecolor{s4}{HTML}{EDA100}
+\definecolor{ink}{HTML}{2B2B28}\definecolor{muted}{HTML}{8A897F}\definecolor{grid}{HTML}{E4E3DD}
+\pgfplotsset{every axis/.append style={axis line style={muted}, tick style={muted}, tick label style={font=\small, text=ink},
+  label style={font=\small, text=ink}, major grid style={grid}, legend style={font=\small, draw=none, fill=none}}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=12cm, height=8.6cm, xmin=-5.5, xmax=1.8, ytick={0,...,8}, yticklabels={{Gemma, Part A},{Gemma, Part B},{Gemma, held-out},{Qwen, Part A},{Qwen, Part B},{Qwen, held-out},{Aya, Part A},{Aya, Part B},{Aya, held-out}},
+  y dir=reverse, xmajorgrids, xlabel={Extra wrong approvals of M4 over M3, per 100 answers (95\% interval)},
+  ylabel={Model and data set},
+  legend style={at={(0.5,1.02)}, anchor=south, legend columns=3}, legend cell align=left, enlarge y limits=0.08, clip=false]
+\draw[ink, dashed, line width=0.8pt] (axis cs:1,-0.6) -- (axis cs:1,8.6);
+\node[font=\small, text=ink, anchor=west, inner sep=1pt, align=left] at (axis cs:1.05,-0.2) {limit\\+1.0};
+\draw[muted, line width=0.6pt] (axis cs:0,-0.6) -- (axis cs:0,8.6);
+\addplot[only marks, mark=*, mark size=2.6pt, color=s1, error bars/.cd, x dir=both, x explicit, error bar style={color=s1, line width=0.9pt}] coordinates {(-0.681,0) += (0.681,0) -= (1.448,0) (-0.681,3) += (0.681,0) -= (1.448,0) (-2.044,6) += (2.044,0) -= (2.676,0)};
+\addlegendentry{Main, Part A}
+\addplot[only marks, mark=square*, mark size=2.6pt, color=s2, error bars/.cd, x dir=both, x explicit, error bar style={color=s2, line width=0.9pt}] coordinates {(-0.885,1) += (0.885,0) -= (1.827,0) (-0.885,4) += (0.885,0) -= (1.827,0) (-1.771,7) += (1.771,0) -= (2.682,0)};
+\addlegendentry{Main, Part B}
+\addplot[only marks, mark=triangle*, mark size=2.6pt, color=s3, error bars/.cd, x dir=both, x explicit, error bar style={color=s3, line width=0.9pt}] coordinates {(-0.498,2) += (0.415,0) -= (0.498,0) (-0.332,5) += (0.249,0) -= (0.333,0) (-1.495,8) += (0.914,0) -= (1.163,0)};
+\addlegendentry{Held-out questions}
+\node[anchor=south, font=\small, text=s1, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-0.681,0) {$-$0.68};
+\node[anchor=south, font=\small, text=s2, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-0.885,1) {$-$0.89};
+\node[anchor=south, font=\small, text=s3, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-0.498,2) {$-$0.50};
+\node[anchor=south, font=\small, text=s1, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-0.681,3) {$-$0.68};
+\node[anchor=south, font=\small, text=s2, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-0.885,4) {$-$0.89};
+\node[anchor=south, font=\small, text=s3, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-0.332,5) {$-$0.33};
+\node[anchor=south, font=\small, text=s1, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-2.044,6) {$-$2.04};
+\node[anchor=south, font=\small, text=s2, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-1.771,7) {$-$1.77};
+\node[anchor=south, font=\small, text=s3, fill=white, inner sep=1pt, yshift=3pt] at (axis cs:-1.495,8) {$-$1.50};
+\end{axis}
+\end{tikzpicture}
+\end{document}

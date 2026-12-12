@@ -1,0 +1,8 @@
+{
+  "_note": "Synthetic Wikidata search response",
+  "search": [
+    {"id": "Q217", "label": "Moldau", "description": "example country", "match": {"type": "label", "language": "de", "text": "Moldau"}},
+    {"id": "Q111", "label": "Vltava", "match": {"type": "alias", "language": "de", "text": "Moldau"}}
+  ],
+  "success": 1
+}

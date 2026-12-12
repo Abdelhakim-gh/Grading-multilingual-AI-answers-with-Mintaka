@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+56ef7c69:ar:look1,wrong,yes,Similar sounding name of a mountain near Mecca
+56ef7c69:ar:look2,wrong,yes,Similar sounding name with a different ending
+56ef7c69:ar:look3,wrong,no,Name of a Tunisian fish dish
+56ef7c69:ar:look4,wrong,no,Name of an Iranian village
+56ef7c69:de:look1,wrong,no,Name of a Quebec political party
+56ef7c69:de:look2,wrong,no,Quebec's legislative assembly
+56ef7c69:de:look3,wrong,no,Name of a regional variety of French
+56ef7c69:de:look4,wrong,no,Quebec's heritage register
+56ef7c69:en:look1,wrong,yes,Demonym or adjective derived from Quebec
+56ef7c69:en:look2,wrong,no,Initialism with no standard meaning as Quebec
+56ef7c69:en:look3,wrong,no,Name of a Quebec political party
+56ef7c69:en:look4,wrong,no,Name of an organization based in Quebec
+56ef7c69:es:look1,wrong,no,Name of a Quebec political party
+56ef7c69:es:look2,wrong,no,Initialism with no standard meaning as Quebec
+56ef7c69:es:look3,wrong,no,City in the Philippines
+56ef7c69:es:look4,wrong,no,Single letter shown in two cases
+56ef7c69:fr:look1,wrong,yes,Names an inhabitant or a publication
+56ef7c69:fr:look2,wrong,yes,Demonym or adjective derived from Quebec
+56ef7c69:fr:look3,wrong,no,Initialism with no standard meaning as Quebec
+56ef7c69:fr:look4,wrong,no,Name of a video game publisher
+e2319a2c:es:look1,wrong,no,Soundtrack recording with the novella's title
+b9ef3f9d:de:look1,ambiguous,yes,Could mean the 2009 film or the shortened 1979 title
+b9ef3f9d:de:look2,wrong,yes,Title of a later Star Trek film
+b9ef3f9d:de:look3,wrong,yes,Title of a later Star Trek film
+b9ef3f9d:de:look4,wrong,yes,Title of a later Star Trek film
+b9ef3f9d:en:look1,wrong,no,Different title with no clear Star Trek connection
+b9ef3f9d:en:look2,wrong,no,Film reference guide
+b9ef3f9d:en:look3,wrong,no,Catalogue style numbering fails to identify the 1979 film
+b9ef3f9d:en:look4,wrong,no,Film industry almanac
+98931fad:ar:look1,wrong,yes,Adjective derived from the old name Islambol
+98931fad:ar:look2,ambiguous,yes,Could mean Istanbul's Ottoman name or Kazakhstan's capital
+98931fad:ar:look3,wrong,yes,Demonym or surname derived from Istanbul
+98931fad:ar:look4,wrong,no,Istanbul's urban rail network
+98931fad:de:look1,wrong,no,Istanbul's urban rail network
+98931fad:de:look2,wrong,yes,University in Istanbul
+98931fad:de:look3,correct,yes,Historical German name for Istanbul
+98931fad:de:look4,wrong,yes,Metropolitan municipality administering the wider area
+98931fad:en:look1,wrong,yes,Province containing the city
+98931fad:en:look2,wrong,yes,University in Istanbul
+98931fad:en:look3,wrong,no,Digital edition of a board game
+98931fad:en:look4,wrong,yes,Technical university in Istanbul
+98931fad:es:look1,wrong,no,Numbered label fails to name the city itself
+98931fad:es:look2,wrong,no,Numbered label fails to name the city itself
+98931fad:es:look3,wrong,no,Name of Istanbul's Ataturk airport
+98931fad:es:look4,wrong,yes,Province containing the city
+98931fad:fr:look1,correct,yes,Recognizable variant of the historical city name Stamboul
+98931fad:fr:look2,wrong,no,Abbreviated name of the metropolitan municipality
+98931fad:fr:look3,wrong,no,Football club in Istanbul
+98931fad:fr:look4,wrong,no,Furniture name incorporating the city name
+e974a203:de:look1,wrong,yes,Marcia B. Hall is a different author
+e974a203:en:look1,wrong,yes,Marcia B. Hall is a different author
+e974a203:en:look2,wrong,no,Name of a junior high school
+e974a203:es:look1,wrong,yes,Marcia B. Hall is a different author
+e974a203:fr:look1,wrong,yes,Marcia B. Hall is a different author
+e974a203:fr:look2,wrong,no,Name of a junior high school
+75fc7534:de:look1,wrong,yes,The actor's father bore the senior suffix
+75fc7534:de:look2,wrong,no,Listing of the actor's recordings
+75fc7534:de:look3,wrong,no,Dancehall duo with a member using the actor's name
+75fc7534:en:look1,wrong,no,Listing of the actor's film credits
+75fc7534:en:look2,wrong,no,Dancehall duo with a member using the actor's name

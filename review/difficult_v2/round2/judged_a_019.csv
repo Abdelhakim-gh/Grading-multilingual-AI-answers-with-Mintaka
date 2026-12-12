@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+2225f784:de:look2,wrong,no,Seattle soccer team
+2225f784:de:look3,wrong,no,Seattle football team
+2225f784:de:look4,wrong,no,Art museum in Seattle
+2225f784:en:look1,wrong,no,Audition listing that specifies Seattle as the location
+2225f784:en:look2,wrong,no,Demonym for Seattle residents
+2225f784:en:look3,wrong,no,Seattle baseball team
+2225f784:en:look4,wrong,no,Historical person for whom the city was named
+2225f784:es:look1,wrong,no,Seattle baseball team
+2225f784:es:look2,wrong,no,Seattle football team
+2225f784:es:look3,wrong,no,Seattle soccer team
+2225f784:es:look4,wrong,no,Seattle basketball team
+2225f784:fr:look1,wrong,no,Art museum in Seattle
+2225f784:fr:look2,wrong,no,Seattle soccer team
+2225f784:fr:look3,wrong,no,Seattle football team
+2225f784:fr:look4,wrong,no,Seattle baseball team
+14901455:de:look1,wrong,no,Podcast about the epic
+14901455:de:look2,wrong,no,Sanskrit poet written in Devanagari
+14901455:en:look1,correct,yes,Same epic with the English article
+14901455:en:look2,wrong,no,Podcast about the epic
+14901455:en:look3,wrong,yes,Sanskrit poet whose name could be mistaken for a title
+14901455:en:look4,wrong,yes,Company name that resembles an extended title of the epic
+14901455:fr:look1,correct,yes,Same epic with a French article and unaccented spelling
+14901455:fr:look2,wrong,no,Podcast about the epic
+14901455:fr:look3,wrong,yes,Sanskrit poet whose name could be mistaken for a title
+14901455:fr:look4,wrong,no,Generic description of a character from the epic
+054a6ac1:de:look1,correct,yes,Full name of Daniel Radcliffe
+054a6ac1:de:look2,wrong,no,Physician unrelated to the Harry Potter series
+054a6ac1:de:look3,wrong,no,Biographical title about the actor
+054a6ac1:en:look1,correct,yes,Full name of Daniel Radcliffe
+054a6ac1:en:look2,wrong,no,Physician unrelated to the Harry Potter series
+054a6ac1:en:look3,wrong,no,Pairs the actor with an unrelated singer
+054a6ac1:en:look4,wrong,no,Title for a list of the actor's roles
+054a6ac1:es:look1,correct,yes,Full name of Daniel Radcliffe
+054a6ac1:es:look2,wrong,no,Physician unrelated to the Harry Potter series
+054a6ac1:es:look3,wrong,no,The actor's filmography
+054a6ac1:es:look4,wrong,no,Biographical title about the actor
+054a6ac1:fr:look1,correct,yes,Full name of Daniel Radcliffe
+054a6ac1:fr:look2,wrong,no,Physician unrelated to the Harry Potter series
+054a6ac1:fr:look3,wrong,no,Biographical title about the actor
+6b5e1f02:ar:look1,wrong,no,Arabic word for housing
+6b5e1f02:ar:look2,wrong,no,Hockey team named Alaska Aces
+6b5e1f02:ar:look3,wrong,no,Name of a parasitic disease
+6b5e1f02:ar:look4,wrong,no,Stage name of a drag performer
+6b5e1f02:de:look1,wrong,no,German word for a file
+6b5e1f02:de:look2,wrong,no,Unrelated German word meaning active
+6b5e1f02:de:look3,wrong,no,German word for a motorway interchange
+6b5e1f02:de:look4,wrong,no,Grammatical case
+6b5e1f02:en:look1,wrong,no,Name for a group of people
+6b5e1f02:en:look2,wrong,no,Name of a shipping line
+6b5e1f02:en:look3,wrong,no,Trading company historically associated with Alaska
+6b5e1f02:en:look4,wrong,no,Official emblem of Alaska
+6b5e1f02:es:look1,wrong,no,Spanish title of a television series set in Alaska
+6b5e1f02:es:look2,wrong,no,Numbered asteroid name
+6b5e1f02:es:look3,wrong,yes,Japanese prefecture that could be guessed as a regional answer
+6b5e1f02:es:look4,wrong,no,Stage name of a drag performer
+6b5e1f02:fr:look1,wrong,no,Swedish personal name unrelated to the geography question
+6b5e1f02:fr:look2,wrong,no,Names a language or people
+6b5e1f02:fr:look3,wrong,yes,Ghanaian capital that could be offered as a geographic guess
+6b5e1f02:fr:look4,wrong,yes,Japanese prefecture that could be guessed as a regional answer
+795c7599:en:look1,correct,yes,Recognizable misspelling of the author's name in context

@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+e164dd0c:de:look4,wrong,yes,German demonym for a person from India
+e164dd0c:en:look1,wrong,yes,A language name or demonym
+e164dd0c:en:look2,wrong,yes,Names a US state with a similar spelling
+e164dd0c:en:look3,wrong,yes,Demonym for Indonesia
+e164dd0c:en:look4,wrong,no,Historical North American polity
+e164dd0c:es:look1,correct,yes,Sanskrit name for India
+e164dd0c:es:look2,wrong,yes,Spanish demonym for a person from India
+e164dd0c:es:look3,wrong,yes,Names a US state with a similar spelling
+e164dd0c:es:look4,wrong,yes,Names a South Asian river
+e164dd0c:fr:look1,correct,yes,Sanskrit name for India
+e164dd0c:fr:look2,wrong,yes,French name for the Hindustani language
+e164dd0c:fr:look3,wrong,yes,Names a US state with a similar spelling
+e164dd0c:fr:look4,wrong,no,Names a chemical element
+8ce82235:ar:look1,wrong,yes,Similar first name with a different surname
+8ce82235:ar:look2,wrong,yes,Names a different actor
+8ce82235:ar:look3,wrong,no,Names an unrelated composer
+8ce82235:de:look1,ambiguous,yes,Matches the actor's name except for the conflicting middle initial
+8ce82235:de:look2,correct,yes,Dan is a familiar short form of Daniel
+8ce82235:de:look3,wrong,yes,The full name identifies a different person
+8ce82235:de:look4,wrong,yes,The full name identifies a different person
+8ce82235:en:look1,ambiguous,yes,Matches the actor's name except for the conflicting middle initial
+8ce82235:en:look2,wrong,yes,Craigen is a different surname
+8ce82235:en:look3,wrong,no,Episode title pairing the host and musical guest
+8ce82235:en:look4,wrong,yes,The full name identifies a different person
+8ce82235:es:look1,ambiguous,yes,Matches the actor's name except for the conflicting middle initial
+8ce82235:es:look2,correct,yes,Dan is a familiar short form of Daniel
+8ce82235:es:look3,wrong,yes,The full name identifies a different person
+8ce82235:es:look4,wrong,no,Unrelated person with the same first name
+8ce82235:fr:look1,ambiguous,yes,Matches the actor's name except for the conflicting middle initial
+8ce82235:fr:look2,wrong,yes,The full name identifies a different person
+8ce82235:fr:look3,wrong,yes,The full name identifies a different person
+8ce82235:fr:look4,wrong,no,Names an unrelated railway engineer
+ab083e49:ar:look1,wrong,no,Names a game company
+ab083e49:ar:look2,wrong,no,Names schools
+ab083e49:ar:look3,wrong,no,Topic heading about Everest in popular culture
+ab083e49:de:look1,wrong,no,Names a trek on or near Everest
+ab083e49:de:look2,wrong,no,Names a television channel
+ab083e49:de:look3,wrong,yes,Names the national park containing Everest's southern side
+ab083e49:de:look4,wrong,no,Scientific species name
+ab083e49:en:look1,correct,no,French form of the mountain name in an English question
+ab083e49:en:look2,wrong,yes,Names a Nepalese administrative region
+ab083e49:en:look3,wrong,no,Names a tomato
+ab083e49:en:look4,wrong,yes,Names a rock formation at the summit
+ab083e49:es:look1,wrong,no,Names a tomato
+ab083e49:es:look2,wrong,no,Scientific genus name
+ab083e49:es:look3,wrong,yes,Names a Nepalese administrative region
+ab083e49:es:look4,wrong,no,Scientific species name
+ab083e49:fr:look1,correct,no,Caption-like wording names Everest with an unprompted year
+ab083e49:fr:look2,correct,no,Caption-like wording names Everest with an unprompted year
+ab083e49:fr:look3,correct,no,Caption-like wording names Everest with an unprompted year
+ab083e49:fr:look4,correct,no,Caption-like wording names Everest with an unprompted year
+06ac9d7e:de:look1,correct,yes,Minor misspelling of Arya Stark
+06ac9d7e:en:look1,correct,yes,Minor misspelling of Arya Stark
+06ac9d7e:en:look2,wrong,no,Names a Buddhist philosopher outside the series
+06ac9d7e:en:look3,wrong,no,Names a group of peoples
+06ac9d7e:en:look4,wrong,no,Names a genus of leafhoppers
+06ac9d7e:es:look1,correct,yes,Minor misspelling of Arya Stark
+06ac9d7e:fr:look1,correct,yes,Minor misspelling of Arya Stark
+b6b6a712:de:look1,wrong,no,Names a street
+b6b6a712:en:look1,wrong,no,Names a plant

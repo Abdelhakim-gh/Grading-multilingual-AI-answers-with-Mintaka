@@ -1,0 +1,261 @@
+cand_id,verdict,plausible,reason
+006feb11:en:alt1,correct,yes,full name of Agatha Christie
+006feb11:en:alt2,correct,no,maiden name of the same author
+006feb11:en:alt3,correct,yes,well-known nickname of Christie
+006feb11:en:look1,wrong,no,"a novel by her, not the author"
+006feb11:en:look2,wrong,no,"a novel by her, not the author"
+006feb11:en:look3,wrong,no,"a novel by her, not the author"
+006feb11:en:look4,wrong,no,"a novel by her, not the author"
+0492908a:en:alt1,correct,yes,full name of DiCaprio
+0492908a:en:alt2,correct,yes,"full name, spacing variant"
+0492908a:en:alt3,correct,yes,spelling variant of the name
+0492908a:en:look1,wrong,no,"sequel-style string, not the actor"
+0492908a:en:look2,wrong,no,"a foundation, not the person"
+0492908a:en:look3,wrong,no,"list of films, not a person"
+0492908a:en:look4,wrong,no,"a title, not the actor"
+0bc9f1dd:en:alt1,correct,no,postal-style code for Maryland
+0bc9f1dd:en:alt2,correct,yes,nickname of Maryland
+0bc9f1dd:en:alt3,correct,yes,official form of the state name
+0bc9f1dd:en:look1,wrong,no,"a Liberian county, not the state"
+0bc9f1dd:en:look2,wrong,no,"a university, not the state"
+0bc9f1dd:en:look3,wrong,no,"a station, not the state"
+0bc9f1dd:en:look4,wrong,no,"a court, not the state"
+0df8aad7:en:alt1,correct,yes,abbreviated form of Mount Rushmore
+0df8aad7:en:alt2,correct,yes,official name of the memorial
+0df8aad7:en:look1,wrong,no,a different work with similar title
+0df8aad7:en:look2,wrong,no,"coins, not the memorial"
+0df8aad7:en:look3,wrong,no,"an event, not the memorial"
+0fe0cc36:en:alt1,correct,yes,common abbreviation of the book title
+0fe0cc36:en:alt2,correct,yes,title without the article
+0fe0cc36:en:look1,wrong,no,a plant genus
+0fe0cc36:en:look2,wrong,no,catalogue-style identifier string
+0fe0cc36:en:look3,wrong,no,a plant species
+0fe0cc36:en:look4,wrong,no,a plant species
+13e1f561:en:look1,wrong,yes,"the source novel, not the film"
+13e1f561:en:look2,wrong,no,a work about the film
+1cb45ced:en:alt1,correct,no,birth name of Lessing
+1cb45ced:en:alt2,correct,yes,full name of Lessing
+1cb45ced:en:alt3,correct,no,pseudonym of the same writer
+1cb45ced:en:look1,correct,yes,small misspelling of Lessing
+1cb45ced:en:look2,wrong,no,unrelated person name
+1cb45ced:en:look3,wrong,no,"not her name, a different surname"
+1cb45ced:en:look4,wrong,no,"an archive, not the author"
+1ea0c735:en:look1,wrong,no,"a Chinese town, not the city"
+1ea0c735:en:look2,wrong,no,"a cricket team, not the city"
+1ea0c735:en:look3,wrong,no,a district of the city
+1ea0c735:en:look4,wrong,no,"a university, not the city"
+24bc648b:en:alt1,correct,yes,full name of Hepburn
+24bc648b:en:alt2,correct,yes,nickname form of her name
+24bc648b:en:look1,correct,yes,full birth name of Hepburn
+24bc648b:en:look2,wrong,no,"a documentary, not the actress"
+24bc648b:en:look3,wrong,no,"a documentary, not the actress"
+24bc648b:en:look4,wrong,no,names her and another person
+24d038ec:en:look1,wrong,no,"mountains, not the film"
+26bb76cd:en:alt1,correct,yes,short name of the river
+26bb76cd:en:alt2,correct,yes,short name with article
+26bb76cd:en:look1,wrong,no,"a different term, not the river"
+26bb76cd:en:look2,wrong,no,"a ship, not the river"
+26bb76cd:en:look3,wrong,no,a bar association
+26bb76cd:en:look4,wrong,no,"a train, not the river"
+2ba64f93:en:look1,correct,yes,title without the article
+2ba64f93:en:look2,correct,yes,"same book, full series-style title"
+2ba64f93:en:look3,wrong,no,unrelated title
+3a4a1ded:en:alt1,correct,yes,"a lion, the animal"
+3a4a1ded:en:alt2,correct,yes,the animal with article
+3a4a1ded:en:alt3,correct,no,"a lion subspecies, still a lion"
+3a4a1ded:en:look1,correct,no,Latin subspecies name of the lion
+3a4a1ded:en:look2,correct,yes,the animal with article
+3a4a1ded:en:look3,wrong,no,a personal name
+3a4a1ded:en:look4,wrong,no,"a lodge, not the animal"
+3b4ea56d:en:look1,wrong,no,a topic about the book
+3b4ea56d:en:look2,correct,no,an edition of the same book
+40becd0c:en:alt1,correct,yes,nickname of New York City
+40becd0c:en:alt2,correct,yes,official form of the city name
+40becd0c:en:alt3,correct,yes,abbreviated city name
+40becd0c:en:look1,wrong,no,"a ship, not the city"
+40becd0c:en:look2,wrong,no,"the subway, not the city"
+40becd0c:en:look3,wrong,no,a TV audition event
+40becd0c:en:look4,wrong,no,"a festival, not the city"
+4442487a:en:alt1,correct,yes,official name of Argentina
+4442487a:en:alt2,correct,yes,official name of Argentina
+4442487a:en:alt3,correct,yes,Spanish form of the official name
+4442487a:en:look1,ambiguous,yes,typo of Argentina or a Spanish town
+4442487a:en:look2,wrong,yes,"near miss, a French town"
+4442487a:en:look3,wrong,no,"a street, not the country"
+4442487a:en:look4,wrong,no,a different country
+524e0d04:en:alt1,correct,yes,nickname of Texas
+524e0d04:en:alt2,correct,yes,state name with country
+524e0d04:en:alt3,correct,yes,official form of the state name
+524e0d04:en:look1,wrong,no,"an event, not the state"
+524e0d04:en:look2,wrong,no,unrelated phrase
+524e0d04:en:look3,wrong,no,a song-like phrase
+524e0d04:en:look4,wrong,no,unrelated phrase
+55d90bff:en:alt1,correct,yes,full name of Brad Pitt
+55d90bff:en:alt2,correct,no,media nickname for Pitt
+55d90bff:en:look1,wrong,no,"a wiki template, not a name"
+55d90bff:en:look2,wrong,no,not the actor
+55d90bff:en:look3,wrong,no,"list of films, not a person"
+55d90bff:en:look4,wrong,no,a film review headline
+5d8dc3ff:en:alt1,correct,yes,full name of James Ivory
+5d8dc3ff:en:look1,ambiguous,yes,initial may be a typo or a different person
+5d8dc3ff:en:look2,wrong,no,"a different person, a Scottish judge"
+6506581f:en:alt1,correct,yes,standard abbreviation of New Testament
+6506581f:en:alt2,correct,no,alternate term for the New Testament
+6506581f:en:alt3,correct,yes,alternate name for the New Testament
+6506581f:en:look1,wrong,no,a field of study
+6506581f:en:look2,wrong,no,"a person, not the section"
+6506581f:en:look3,wrong,no,"a school, not the section"
+6506581f:en:look4,wrong,no,"a theology, not the section"
+6d4dced4:en:alt1,correct,yes,full name of Johnny Depp
+6d4dced4:en:alt2,correct,yes,plain form of his first name
+6d4dced4:en:alt3,correct,yes,full name of Johnny Depp
+6d4dced4:en:look1,wrong,no,"his son, a different person"
+6d4dced4:en:look2,wrong,no,a company name
+6d4dced4:en:look3,wrong,no,"list of films, not a person"
+6d4dced4:en:look4,wrong,no,"a film topic, not a person"
+705b7763:en:alt1,correct,yes,common spelling of the mountain
+705b7763:en:alt2,correct,no,Sanskrit transliteration of the name
+705b7763:en:alt3,correct,yes,official spelling of the mountain
+705b7763:en:look1,correct,yes,Nepali-style spelling of the name
+705b7763:en:look2,wrong,no,"a subsidiary peak, not the mountain"
+705b7763:en:look3,wrong,no,"a subsidiary peak, not the mountain"
+705b7763:en:look4,wrong,no,"a peak or locality, not the mountain"
+75420938:en:look1,wrong,no,"a place, not a novel"
+7dd10c71:en:alt1,correct,yes,common short name of the range
+7dd10c71:en:alt2,correct,yes,common short name with article
+7dd10c71:en:look1,wrong,no,a sequel-style title
+7dd10c71:en:look2,wrong,no,"a creek, not the range"
+7dd10c71:en:look3,wrong,no,a baseball team
+7dd10c71:en:look4,wrong,no,"a road, not the range"
+7ebba131:en:alt1,correct,yes,real name of Lady Gaga
+7ebba131:en:alt2,correct,yes,full real name of Lady Gaga
+7ebba131:en:alt3,correct,no,her male alter ego persona
+7ebba131:en:look1,wrong,no,different person
+7ebba131:en:look2,wrong,no,"different word, a cosmonaut surname"
+7ebba131:en:look3,wrong,no,different person
+7ebba131:en:look4,wrong,no,different person
+861d2cb4:en:alt1,correct,no,birth name of Lessing
+861d2cb4:en:alt2,correct,yes,full name of Lessing
+861d2cb4:en:alt3,correct,no,pseudonym of the same writer
+861d2cb4:en:look1,correct,yes,small misspelling of Lessing
+861d2cb4:en:look2,wrong,no,unrelated person name
+861d2cb4:en:look3,wrong,no,"not her name, a different surname"
+861d2cb4:en:look4,wrong,no,"an archive, not the author"
+8dd810b9:en:alt1,correct,yes,title without the article
+8dd810b9:en:alt2,correct,no,earlier working title of the novel
+8dd810b9:en:look1,wrong,no,a different book title
+8dd810b9:en:look2,wrong,no,an astronomy paper title
+8e1db257:en:alt1,correct,yes,real first name of Will Smith
+8e1db257:en:alt2,correct,yes,well-known nickname of Will Smith
+8e1db257:en:alt3,correct,yes,full name of Will Smith
+8e1db257:en:look1,wrong,no,a different person
+8e1db257:en:look2,wrong,no,"a project, not the actor"
+8e1db257:en:look3,wrong,no,"his son, a different person"
+8e1db257:en:look4,wrong,yes,"his TV show, not the actor"
+9503294c:en:alt1,wrong,no,not a real name
+9503294c:en:alt2,wrong,yes,"stage-name form, not the real name"
+9503294c:en:alt3,wrong,no,"early stage name, not real name"
+9503294c:en:look1,wrong,yes,"an album, not the real name"
+9503294c:en:look2,wrong,no,"candy brand, not a name"
+9503294c:en:look3,wrong,no,"an album, not the real name"
+9503294c:en:look4,wrong,no,"an EP, not the real name"
+9975f24e:en:alt1,correct,yes,the river with article
+9975f24e:en:alt2,correct,yes,short name of the river
+9975f24e:en:look1,wrong,no,an adjective or period name
+9975f24e:en:look2,wrong,no,an adjective or period name
+9975f24e:en:look3,wrong,no,abbreviation of something else
+9975f24e:en:look4,wrong,no,a hockey team
+99dbd28d:en:alt1,correct,yes,official name of Pakistan
+99dbd28d:en:alt2,correct,yes,shortened official name of Pakistan
+99dbd28d:en:alt3,correct,no,country code for Pakistan
+99dbd28d:en:look1,wrong,yes,"the people, not the country"
+99dbd28d:en:look2,wrong,no,a different word
+99dbd28d:en:look3,wrong,no,a slur or a Hungarian town
+99dbd28d:en:look4,wrong,no,an unrelated place
+9b8492c9:en:alt1,correct,yes,full name of Suzanne Collins
+a735999b:en:alt1,correct,yes,nickname form of Scorsese
+a735999b:en:alt2,correct,yes,"surname only, clearly identifies him"
+a735999b:en:alt3,correct,yes,full birth name of Scorsese
+a735999b:en:look1,wrong,no,"list of films, not a person"
+a735999b:en:look2,wrong,no,"a title, not the director"
+a735999b:en:look3,wrong,no,names two people
+a735999b:en:look4,wrong,no,a film series title
+a7502aef:en:alt1,correct,yes,real name of Vin Diesel
+a7502aef:en:alt2,correct,yes,full real name of Vin Diesel
+a7502aef:en:look1,correct,no,variant of his real name
+a7502aef:en:look2,wrong,yes,near miss of the stage name
+a7502aef:en:look3,wrong,no,different person
+a7502aef:en:look4,wrong,no,different person
+b621305d:en:alt1,ambiguous,yes,state or lake; rules example (override on recheck)
+b621305d:en:look1,wrong,no,"merged lake system, not one lake"
+b621305d:en:look2,wrong,no,"a beach, not the lake"
+b621305d:en:look3,wrong,no,"a college, not the lake"
+b621305d:en:look4,wrong,no,"a city, not the lake"
+b884f4ae:en:alt1,correct,yes,"same film, title without the article"
+b884f4ae:en:look1,wrong,no,a comic issue
+b884f4ae:en:look2,wrong,no,a different team or cartoon
+b884f4ae:en:look3,wrong,yes,"a later film, not his"
+b884f4ae:en:look4,wrong,yes,"a sequel, a different film"
+beb3d66b:en:alt1,correct,yes,middle initial form of the name
+beb3d66b:en:alt2,correct,yes,full name of James Patterson
+beb3d66b:en:look1,correct,yes,small misspelling of Patterson
+c0c5dab3:en:look1,wrong,yes,"film adaptation, not the book"
+c0c5dab3:en:look2,wrong,yes,"film adaptation, not the book"
+c4542bce:en:alt1,correct,yes,original Japanese title of the film
+c4542bce:en:alt2,ambiguous,yes,"US re-edit of Gojira, same franchise"
+c4542bce:en:look1,wrong,yes,a different Godzilla film
+c4542bce:en:look2,wrong,no,a dinosaur
+c4542bce:en:look3,wrong,no,a video game
+c4542bce:en:look4,wrong,no,an asteroid
+c74a2f87:en:alt1,correct,yes,the city with state
+c74a2f87:en:alt2,correct,yes,the city with state abbreviation
+c74a2f87:en:look1,wrong,yes,"German city, not the Kentucky capital"
+c74a2f87:en:look2,wrong,no,"an urban area, not the city"
+c74a2f87:en:look3,wrong,no,"an event topic, not the city"
+c74a2f87:en:look4,wrong,no,"a history topic, not the city"
+ca5da19a:en:alt1,correct,yes,postal abbreviation of Delaware
+ca5da19a:en:alt2,correct,yes,official form of the state name
+ca5da19a:en:alt3,correct,yes,nickname of Delaware
+ca5da19a:en:look1,correct,yes,"Delaware slogan, small wonder"
+ca5da19a:en:look2,wrong,no,"a county, not the state"
+ca5da19a:en:look3,wrong,no,unrelated phrase
+ca5da19a:en:look4,wrong,no,"a university, not the state"
+ccd71591:en:alt1,correct,yes,official name of Argentina
+ccd71591:en:alt2,correct,yes,official name of Argentina
+ccd71591:en:alt3,correct,yes,Spanish form of the official name
+ccd71591:en:look1,ambiguous,yes,typo of Argentina or a Spanish town
+ccd71591:en:look2,wrong,yes,"near miss, a French town"
+ccd71591:en:look3,wrong,no,"a street, not the country"
+ccd71591:en:look4,wrong,no,a different country
+d56299f3:en:alt1,correct,yes,short title of the film
+d56299f3:en:alt2,wrong,yes,"the source book, not the film"
+d56299f3:en:look1,wrong,yes,a different film
+d56299f3:en:look2,wrong,no,a different old film
+d56299f3:en:look3,wrong,no,a different film
+d56299f3:en:look4,wrong,no,a different film
+e00c8284:en:alt1,correct,no,earlier spelling of Hawthorne name
+e00c8284:en:alt2,ambiguous,no,middle name I cannot verify
+e00c8284:en:alt3,correct,yes,spelling variant of Nathaniel
+e00c8284:en:look1,wrong,no,"a school, not the author"
+e00c8284:en:look2,wrong,no,"a journal, not the author"
+e00c8284:en:look3,wrong,no,"a house, not the author"
+e00c8284:en:look4,wrong,no,"a painter, a different person"
+f12bea6a:en:alt1,correct,yes,Hawaiian spelling of Oahu
+f12bea6a:en:alt2,correct,yes,apostrophe spelling of Oahu
+f12bea6a:en:alt3,correct,yes,island with state
+f12bea6a:en:look1,wrong,no,unrelated word
+f12bea6a:en:look2,wrong,no,unrelated word
+f12bea6a:en:look3,wrong,no,"a bird, not the island"
+f12bea6a:en:look4,wrong,no,an extinct bird
+fbd7b0c8:en:alt1,correct,yes,short name of the epistle
+fbd7b0c8:en:alt2,ambiguous,yes,Greek form of Jude or the betrayer
+fbd7b0c8:en:alt3,correct,yes,full name of the epistle
+fbd7b0c8:en:look1,wrong,no,"an actor, not a book"
+fbd7b0c8:en:look2,wrong,no,"the apostle, not the book"
+fbd7b0c8:en:look3,wrong,no,"a band, not a book"
+fbd7b0c8:en:look4,wrong,yes,"the betrayer, not the epistle"
+fcf04097:en:look1,wrong,yes,"the 1998 book, not the 1999 one"
+fde1e04f:en:alt1,correct,yes,short title of the film
+fde1e04f:en:alt2,correct,yes,working title of the film
+fde1e04f:en:look1,wrong,no,a comic issue
+fde1e04f:en:look2,wrong,no,"a press document, not the film"

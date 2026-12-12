@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+4d3a7c68:ar:look4,wrong,no,Indigenous Hawaiian people
+4d3a7c68:de:look1,wrong,no,German word for son
+4d3a7c68:de:look2,wrong,yes,Name of a legendary Hawaiian navigator and a canoe
+4d3a7c68:de:look3,wrong,no,Unrelated virus abbreviation
+4d3a7c68:de:look4,wrong,yes,Hawaiian language name or adjective
+4d3a7c68:en:look1,wrong,no,Hawaii's state legislative chamber
+4d3a7c68:en:look2,wrong,yes,Hawaiian adjective or demonym
+4d3a7c68:en:look3,wrong,no,Generic description of a park in Hawaii
+4d3a7c68:en:look4,wrong,no,Unrelated virus abbreviation
+4d3a7c68:es:look1,wrong,yes,County within the state
+4d3a7c68:es:look2,wrong,yes,One island within the state
+4d3a7c68:es:look3,wrong,yes,Name of a legendary Hawaiian navigator and a canoe
+4d3a7c68:es:look4,wrong,yes,Historical Hawaiian kingdom
+4d3a7c68:fr:look1,wrong,no,Uzbek enclave in Kyrgyzstan
+4d3a7c68:fr:look2,wrong,yes,Hawaiian adjective or demonym
+4d3a7c68:fr:look3,wrong,yes,Name of a legendary Hawaiian navigator and a canoe
+4d3a7c68:fr:look4,wrong,no,Unrelated French form
+e82e6399:ar:look1,wrong,no,Aniston's list of credits
+e82e6399:de:look1,wrong,no,Unrelated neuroscience term
+e82e6399:en:look1,wrong,no,Paired guest names
+e82e6399:en:look2,wrong,no,Title describing Aniston going viral
+e82e6399:en:look3,wrong,no,Aniston's list of screen credits
+e82e6399:en:look4,wrong,no,Paired guest names
+e82e6399:fr:look1,wrong,no,Aniston's list of screen credits
+e82e6399:fr:look2,wrong,no,Unrelated neuroscience theory
+ec497230:ar:look1,wrong,yes,Kitui is a town in Kenya
+ec497230:ar:look2,wrong,no,Chemical term for a ketone
+ec497230:ar:look3,wrong,no,Name of the polymer chitosan
+ec497230:ar:look4,wrong,no,Fungal name
+ec497230:de:look1,wrong,no,Television name
+ec497230:de:look2,wrong,no,Unrelated surname
+ec497230:de:look3,wrong,no,Name of a mollusk or ancient garment
+ec497230:de:look4,wrong,yes,Metropolitan district includes the city and surrounding parishes
+ec497230:en:look1,wrong,no,Unrelated name without a clear city referent
+ec497230:en:look2,wrong,no,Central African language
+ec497230:en:look3,wrong,yes,City in Japan
+ec497230:en:look4,wrong,yes,Stream in Kenya
+ec497230:es:look1,wrong,no,Name of a mollusk or ancient garment
+ec497230:es:look2,ambiguous,yes,Could be a misspelling of Quito or Iquitos
+ec497230:es:look3,wrong,yes,Indigenous people associated with Quito
+ec497230:es:look4,wrong,no,Name of a cup competition
+ec497230:fr:look1,wrong,no,Quito's metro system
+ec497230:fr:look2,wrong,no,Tennis tournament in Quito
+ec497230:fr:look3,wrong,no,Unrelated surname
+ec497230:fr:look4,wrong,no,Quito's trolleybus system
+07cc7c15:de:look1,wrong,no,Depp's list of screen credits
+07cc7c15:de:look2,wrong,no,Names a lawsuit
+07cc7c15:de:look3,wrong,no,Title about another role
+07cc7c15:en:look1,wrong,yes,Name used by the actor's son
+07cc7c15:en:look2,wrong,no,Names a corporation
+07cc7c15:en:look3,wrong,no,Depp's list of screen credits
+07cc7c15:en:look4,wrong,no,Phrase about Depp appearing in a different film
+07cc7c15:es:look1,wrong,yes,Name used by the actor's son
+07cc7c15:es:look2,wrong,no,Depp's list of screen credits
+07cc7c15:es:look3,wrong,no,Names a lawsuit
+07cc7c15:fr:look1,correct,yes,Minor spelling error in Depp's surname
+07cc7c15:fr:look2,wrong,no,Name of a plant genus
+07cc7c15:fr:look3,wrong,yes,Plausible confusion with a different surname
+07cc7c15:fr:look4,wrong,yes,Plausible confusion with a different surname
+3fec5e60:en:look1,wrong,no,Paired guest names

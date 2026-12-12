@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+28c79e06:de:nat,In welchem Tim-Burton-Film von 1990 spielte Johnny Depp mit?,de,Edward mit den Scherenhänden,Q217182,https://www.wikidata.org/wiki/Q217182,Edward mit den Scherenhänden,Q217182,correct,yes,yes,,,
+f2dd1ba0:de:nat,Wen heiratet Harry Potter?,de,Ginny Weasley,Q187923,https://www.wikidata.org/wiki/Q187923,Ginevra Weasley,Q187923,correct,yes,yes,,,Ginevra is Ginny Weasley full first name.
+000dcb1b:en:nat,What was the third Twilight movie chronologically?,en,The Twilight Saga: Eclipse,Q217010,https://www.wikidata.org/wiki/Q217010,The Twilight Saga: Eclipse,Q217010,correct,yes,yes,,,
+03128ae3:en:nat,Who is the youngest Weasley child in the Harry Potter Chamber of Secrets?,en,Ginny Weasley,Q187923,https://www.wikidata.org/wiki/Q187923,Ginny Weasley,Q187923,correct,yes,yes,,,
+fbbe89fa:ar:nat,"من كتب ""Looking For Alaska""؟",ar,جون غرين,Q630446,https://www.wikidata.org/wiki/Q630446,جون جرين,Q630446,correct,yes,yes,,,
+f54143f8:fr:nat,Quel est le deuxième plus grand océan ?,fr,océan Atlantique,Q97,https://www.wikidata.org/wiki/Q97,Océan Atlantique,Q97,correct,yes,yes,,,
+1d447a64:es:nat,¿Qué sistema montañoso principal está en la Costa Este de Estados Unidos pero no en la Oeste?,es,Apalaches,Q93332,https://www.wikidata.org/wiki/Q93332,Montañas Apalaches,Q93332,correct,yes,yes,,,
+e034936a:ar:nat,أي ولاية في الولايات المتحدة الأمريكية لديها أصغر مساحة من الأرض؟,ar,رود آيلاند,Q1387,https://www.wikidata.org/wiki/Q1387,رود آيلاند,Q1387,correct,yes,yes,,,
+a03e6f1e:fr:nat,Quelle ville appelle-t-on The Big Easy ?,fr,La Nouvelle-Orléans,Q34404,https://www.wikidata.org/wiki/Q34404,La Nouvelle-Orléans,Q34404,correct,yes,yes,,,
+accc4472:ar:nat,من لديه أبناء أكثر، جيم كاري أم آدم ساندلر؟,ar,آدم ساندلر,Q132952,https://www.wikidata.org/wiki/Q132952,آدم ساندلر,Q132952,correct,yes,yes,,,
+281683c4:en:nat,Which actor won for his role as Abraham Lincoln at the Academy Awards?,en,Daniel Day-Lewis,Q166389,https://www.wikidata.org/wiki/Q166389,Daniel Day-Lewis,Q166389,correct,yes,yes,,,
+98e02349:en:nat,Who directed the first Spider-Man trilogy?,en,Sam Raimi,Q275402,https://www.wikidata.org/wiki/Q275402,Sam Raimi,Q275402,correct,yes,yes,,,
+917f3dc5:es:nat,"¿Qué torre es más alta, la Torre de Tokio o la Torre Eiffel?",es,Torre de Tokio,Q183536,https://www.wikidata.org/wiki/Q183536,Torre de Tokio,Q183536,correct,yes,yes,,,
+d23fd879:ar:nat,ما هي أكبر مدينة في المكسيك من حيث عدد السكان وفقا لتقديرات الأمم المتحدة للسكان لعام 2018؟,ar,مدينة مكسيكو,Q1489,https://www.wikidata.org/wiki/Q1489,مدينة مكسيكو,Q1489,correct,yes,yes,,,
+409dee88:ar:nat,مَن صديق هاري بوتر المقرب؟,ar,رون ويزلي,Q173998,https://www.wikidata.org/wiki/Q173998,رون ويزلي,Q173998,correct,yes,yes,,,
+0ac033b6:fr:nat,Quel auteur a écrit le roman Beloved et remporté le Prix Nobel de littérature ?,fr,Toni Morrison,Q72334,https://www.wikidata.org/wiki/Q72334,Toni Morrison,Q72334,correct,yes,yes,,,
+faddfa04:es:nat,¿Quién escribió Cómo matar a un ruiseñor?,es,Harper Lee,Q182658,https://www.wikidata.org/wiki/Q182658,Harper Lee,Q182658,correct,yes,yes,,,
+d8b66c3f:ar:nat,مَن هو أكبر نجم سنيمائي سنًا يفوز بجائزة الأوسكار لأفضل ممثل؟,ar,أنتوني هوبكنز,Q65932,https://www.wikidata.org/wiki/Q65932,انتوني هوبكنز,Q65932,correct,yes,yes,,,
+d04c5180:en:nat,Who is the main protagonist in the Die Hard movies?,en,John McClane,Q2082223,https://www.wikidata.org/wiki/Q2082223,John McClane,Q2082223,correct,yes,yes,,,
+07a6be0e:de:nat,Wer spielte die Rolle von Troy im High School Musical?,de,Zac Efron,Q45229,https://www.wikidata.org/wiki/Q45229,Zac Efron,Q45229,correct,yes,yes,,,
+1de0209d:fr:nat,Quel est le plus grand parc national de l’État le plus à l’ouest des États-Unis ?,fr,parc national de Wrangell–Saint-Élie,Q748597,https://www.wikidata.org/wiki/Q748597,Parc national de Wrangell-St. Elias,Q748597,correct,yes,yes,,,Same park; English St. Elias spelling inside a French name.
+e6d11f62:de:nat,Welcher Ozean ist der kleinste der Welt?,de,Arktischer Ozean,Q788,https://www.wikidata.org/wiki/Q788,Arktischer Ozean,Q788,correct,yes,yes,,,
+9c20797c:es:nat,¿Qué serie de Jon Favreau no ganó el Emmy a Mejor Serie Dramática en 2021?,es,The Mandalorian,Q56876444,https://www.wikidata.org/wiki/Q56876444,The Mandalorian,Q56876444,correct,yes,yes,,,
+57ed9851:de:nat,"Welcher Schauspieler war in „Jerry Maguire” und wurde in Syracuse, New York, geboren?",de,Tom Cruise,Q37079,https://www.wikidata.org/wiki/Q37079,Tom Cruise,Q37079,correct,yes,yes,,,
+02e31eb6:ar:nat,ما المدينة التي تكون عاصمة فلوريدا؟,ar,تالاهاسي,Q37043,https://www.wikidata.org/wiki/Q37043,تالاهاسي,Q37043,correct,yes,yes,,,
+c11196a0:es:nat,¿Quién interpretó Dr Gonzo en la película basada en Miedo y Asco en Las Vegas?,es,Benicio del Toro,Q193668,https://www.wikidata.org/wiki/Q193668,Benicio del Toro,Q193668,correct,yes,yes,,,
+6f9b2497:en:nat,"Which river is the longest one in the United States and has 17,200 dams and reservoirs?",en,Missouri River,Q5419,https://www.wikidata.org/wiki/Q5419,Missouri River,Q5419,correct,yes,yes,,,
+d9ec438e:es:nat,¿Cuál es el mayor túnel submarino en Japón?,es,Túnel Seikan,Q99250,https://www.wikidata.org/wiki/Q99250,Túnel Seikan,Q99250,correct,yes,yes,,,
+4328d3dd:en:nat,What is actor Charlie Sheen's real name?,en,Charlie Sheen,Q103939,https://www.wikidata.org/wiki/Q103939,Carlos Irwin Estevez,Q103939,correct,yes,yes,,,Birth name of Charlie Sheen; same person.
+0ac033b6:es:nat,¿Cuál autor escribió la novela Beloved y ganó un Premio Nobel en Literatura?,es,Toni Morrison,Q72334,https://www.wikidata.org/wiki/Q72334,Toni Morrison,Q72334,correct,yes,yes,,,
+f4496fdd:de:nat,Woran ist Lewis Carroll gestorben?,de,Lungenentzündung,Q12192,https://www.wikidata.org/wiki/Q12192,Lungenentzündung,Q12192,correct,yes,yes,,,
+c0b53fd7:en:nat,What was American author Mark Twain's real name?,en,Mark Twain,Q7245,https://www.wikidata.org/wiki/Q7245,Samuel Langhorne Clemens,Q7245,correct,yes,yes,,,Birth name of Mark Twain; same person.
+4328d3dd:es:nat,¿Cuál es el nombre verdadero del actor Charlie Sheen?,es,Charlie Sheen,Q103939,https://www.wikidata.org/wiki/Q103939,Carlos Irwin Estevez,Q103939,correct,yes,yes,,,Birth name of Charlie Sheen; same person.
+f54d1a2f:es:nat,¿Cuáles son los edificios más altos en la ciudad capital de Malasia?,es,Torres Petronas,Q83063,https://www.wikidata.org/wiki/Q83063,Torres Petronas,Q83063,correct,yes,yes,,,
+eea0e121:ar:nat,"ما هو النهر الذي يقع في ""أمريكا الجنوبية"" والذي يصل طوله إلى 3999 ميل؟",ar,نهر الأمازون,Q3783,https://www.wikidata.org/wiki/Q3783,نهر الأمازون,Q3783,correct,yes,yes,,,
+c5db2ffc:en:nat,Who wrote the movie that's based on the Harry Potter book released in 2004?,en,Steve Kloves,Q362061,https://www.wikidata.org/wiki/Q362061,Steve Kloves,Q362061,correct,yes,yes,,,No Potter book came out in 2004; key fits the 2004 film.
+5e35a245:en:nat,Who wrote the original Tarzan books?,en,Edgar Rice Burroughs,Q148234,https://www.wikidata.org/wiki/Q148234,Edgar Rice Burroughs,Q148234,correct,yes,yes,,,
+38415b7b:ar:nat,"ما أول كتاب في سلسلة ""سيد الخواتم""؟",ar,صحبة الخاتم,Q208002,https://www.wikidata.org/wiki/Q208002,رفقة الخاتم,Q208002,correct,yes,yes,,,Alternate Arabic title of The Fellowship of the Ring.
+4328d3dd:fr:nat,Quel est le véritable nom de l’acteur Charlie Sheen ?,fr,Charlie Sheen,Q103939,https://www.wikidata.org/wiki/Q103939,Carlos Irwin Estevez,Q103939,correct,yes,yes,,,Birth name of Charlie Sheen; same person.
+e6d11f62:es:nat,¿Cuál es el océano más pequeño del mundo?,es,océano Ártico,Q788,https://www.wikidata.org/wiki/Q788,Océano Glacial Ártico,Q788,correct,yes,yes,,,
+44ae04a2:fr:nat,"Quel est le pays le plus peuplé, le Cambodge ou la Zambie ?",fr,Zambie,Q953,https://www.wikidata.org/wiki/Q953,Zambie,Q953,correct,yes,yes,,,
+47f83560:fr:nat,Quel est le volcan le plus haut du monde ?,fr,Nevado Ojos del Salado,Q233836,https://www.wikidata.org/wiki/Q233836,Ojos del Salado,Q233836,correct,yes,yes,,,
+7a87886e:es:nat,¿Qué montaña ha tenido más de 100 ascensos exitosos y es también la montaña más alta del mundo?,es,Everest,Q513,https://www.wikidata.org/wiki/Q513,Monte Everest,Q513,correct,yes,yes,,,
+d28e564f:de:nat,Welche Filmschauspielerin war bereits mit Cooke Maroney verheiratet und spielte in den „X-Men“-Filmen mit?,de,Jennifer Lawrence,Q189490,https://www.wikidata.org/wiki/Q189490,Jennifer Lawrence,Q189490,correct,yes,yes,,,
+f8468ede:fr:nat,Quelle ville est surnommée The Big Easy ?,fr,La Nouvelle-Orléans,Q34404,https://www.wikidata.org/wiki/Q34404,La Nouvelle-Orléans,Q34404,correct,yes,yes,,,
+b41980c9:es:nat,¿Cuál película del UCM fue la primera en no tener una escena post créditos?,es,Vengadores: Endgame,Q23781155,https://www.wikidata.org/wiki/Q23781155,Vengadores: Endgame,Q23781155,correct,yes,yes,,,
+613a27be:ar:nat,ما هو أعلى جبل في الولايات المتحدة؟,ar,دينالي,Q130018,https://www.wikidata.org/wiki/Q130018,دينالي,Q130018,correct,yes,yes,,,
+030ae4e5:ar:nat,ما هي الشخصية في رواية الحارس في حقل الشوفان التي لديها أخت صغيرة وتم طردها من المدرسة الداخلية؟,ar,هولدن كولفيلد,Q720235,https://www.wikidata.org/wiki/Q720235,هولدن كولفيلد,Q720235,correct,yes,yes,,,
+597d01a8:de:nat,Wie lautet Brie Larsons voller Name?,de,Brie Larson,Q29328,https://www.wikidata.org/wiki/Q29328,Brie Larson,Q29328,wrong,yes,yes,,,Repeats stage name; full name Brianne Sidonie Desaulniers not given. Key doubtful.
+faddfa04:en:nat,Who wrote To Kill a Mockingbird?,en,Harper Lee,Q182658,https://www.wikidata.org/wiki/Q182658,Harper Lee,Q182658,correct,yes,yes,,,

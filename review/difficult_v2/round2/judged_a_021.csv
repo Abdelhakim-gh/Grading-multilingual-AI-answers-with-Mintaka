@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+f845bb2e:ar:look1,wrong,yes,Brazil's capital city
+f845bb2e:ar:look2,wrong,no,Plural demonym for Brazilians
+f845bb2e:ar:look3,wrong,yes,Refers to Brazil's first republican period
+f845bb2e:ar:look4,wrong,yes,Refers to Brazil's fourth republican period
+f845bb2e:de:look1,wrong,yes,Brazil's capital city
+f845bb2e:de:look2,wrong,no,Brazilian football club
+f845bb2e:de:look3,wrong,yes,Historical Brazilian empire
+f845bb2e:de:look4,wrong,no,Capital city of Slovakia
+f845bb2e:en:look1,wrong,yes,Brazil's capital city
+f845bb2e:en:look2,wrong,no,City in Romania
+f845bb2e:en:look3,wrong,no,Scientific name for a nematode genus
+f845bb2e:en:look4,wrong,no,Scientific name for a cyanobacterial genus
+f845bb2e:es:look1,wrong,yes,Brazil's capital city
+f845bb2e:es:look2,wrong,no,Capital city of Belgium
+f845bb2e:es:look3,wrong,no,Capital city of Slovakia
+f845bb2e:es:look4,wrong,no,City in Czechia
+f845bb2e:fr:look1,correct,yes,Former official name of Brazil's federal republic
+f845bb2e:fr:look2,wrong,no,Plural demonym for Brazilians
+f845bb2e:fr:look3,wrong,yes,Similar sounding name of a French commune
+f845bb2e:fr:look4,correct,yes,Historical spelling of Brazil in this country comparison
+bccea539:de:look1,wrong,yes,Names Mark Twain's wife
+bccea539:de:look2,wrong,no,Rose cultivar named for Twain
+bccea539:de:look3,wrong,no,Award named for Twain
+bccea539:en:look1,wrong,no,Numbered asteroid named for Twain
+bccea539:en:look2,correct,no,Twain's real name with a French occupational label
+bccea539:en:look3,wrong,yes,Names Mark Twain's wife
+bccea539:en:look4,wrong,no,Rose cultivar named for Twain
+bccea539:es:look1,wrong,no,Title of a film about Twain
+bccea539:es:look2,wrong,yes,Names Mark Twain's wife
+bccea539:es:look3,wrong,no,Rose cultivar named for Twain
+bccea539:es:look4,wrong,no,Picnic shelter at a park named for Twain
+bccea539:fr:look1,wrong,no,Lake named for Twain
+bccea539:fr:look2,wrong,yes,Names Mark Twain's wife
+bccea539:fr:look3,wrong,no,Award named for Twain
+bccea539:fr:look4,wrong,no,Refers to Twain's house
+89b57ea5:en:look1,wrong,no,Template identifier for Brad Pitt
+89b57ea5:en:look2,wrong,no,Refers to Brad Pitt's cousin
+89b57ea5:en:look3,wrong,no,Refers to the actor's list of films
+89b57ea5:en:look4,wrong,no,Article headline about Pitt and Ad Astra
+89b57ea5:es:look1,correct,yes,Joking name used for Brad Pitt
+89b57ea5:es:look2,wrong,no,Refers to the actor's list of films
+89b57ea5:es:look3,wrong,no,Refers to Brad Pitt's cousin
+89b57ea5:es:look4,wrong,no,Names a Spanish footballer
+89b57ea5:fr:look1,wrong,no,Refers to the actor's list of films
+f973eaab:ar:look1,wrong,yes,Names the wider valley around Las Vegas
+f973eaab:ar:look2,wrong,no,Names a Las Vegas newspaper
+f973eaab:ar:look3,wrong,no,Names a casino and resort company
+f973eaab:ar:look4,wrong,yes,Names the resort district commonly associated with Las Vegas
+f973eaab:de:look1,wrong,yes,Names the wider valley around Las Vegas
+f973eaab:de:look2,wrong,no,Names a professional American football team
+f973eaab:en:look1,wrong,yes,Fictional city also nicknamed Sin City
+f973eaab:en:look2,wrong,no,Names the municipal building
+f973eaab:en:look3,wrong,no,Names the city's public data website
+f973eaab:en:look4,wrong,no,Names the soundtrack of the Sin City film
+f973eaab:fr:look1,wrong,yes,Fictional city also nicknamed Sin City
+f973eaab:fr:look2,wrong,no,Names a professional American football team
+f973eaab:fr:look3,wrong,no,Names a film sequel with a distinct subtitle
+a60bcc70:de:look1,wrong,yes,Names a similarly named art historian
+a60bcc70:en:look1,wrong,yes,Names a similarly named art historian
+a60bcc70:en:look2,wrong,no,Names a junior high school

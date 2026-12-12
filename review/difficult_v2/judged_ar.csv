@@ -1,0 +1,120 @@
+cand_id,verdict,plausible,reason
+006feb11:ar:alt1,correct,yes,spelling variant of Agatha Christie
+006feb11:ar:alt2,correct,yes,spelling variant without hamza
+006feb11:ar:alt3,correct,no,"Christie pseudonym, same person but obscure"
+006feb11:ar:look1,wrong,yes,"Christie's Poirot series, not the author"
+006feb11:ar:look2,wrong,yes,"Christie's Marple series, not the author"
+006feb11:ar:look3,wrong,no,"autobiography title, catalogue style"
+006feb11:ar:look4,wrong,no,"TV adaptation title, not the author"
+0492908a:ar:alt1,correct,yes,spelling variant of DiCaprio
+0bc9f1dd:ar:look1,wrong,no,"Maryland Heights, a Missouri city"
+0bc9f1dd:ar:look2,wrong,no,"garbled phrase, not a clean name"
+0df8aad7:ar:alt1,correct,yes,spelling variant of Rushmore
+0df8aad7:ar:alt2,ambiguous,no,"descriptive phrase 'immortal faces', not a known name"
+0fe0cc36:ar:alt1,correct,yes,plausible Arabic rendering of A Clash of Kings
+13e1f561:ar:alt1,correct,yes,spelling variant of Schindler
+13e1f561:ar:alt2,correct,yes,spelling variant of Schindler
+1cb45ced:ar:alt1,correct,yes,spelling variant of Lessing
+1ea0c735:ar:look1,wrong,yes,"New Delhi is part of Delhi, the capital district"
+1ea0c735:ar:look2,wrong,no,"historic imperial assembly, not the city"
+1ea0c735:ar:look3,wrong,yes,Old Delhi is only a part
+1ea0c735:ar:look4,wrong,no,"cricket team, not the city"
+24bc648b:ar:alt1,correct,yes,misspelling of Hepburn
+24bc648b:ar:alt2,correct,yes,misspelling of Hepburn
+24d038ec:ar:alt1,correct,yes,Rocky numbered as the first film
+24d038ec:ar:look1,wrong,no,"garbled string, not a film"
+24d038ec:ar:look2,wrong,no,not the film; Rockies-like phrase
+24d038ec:ar:look3,wrong,no,Colorado baseball team
+26bb76cd:ar:alt1,correct,yes,spelling variant of Missouri
+2ba64f93:ar:alt1,correct,yes,alternate Arabic word for Fellowship
+3a4a1ded:ar:alt1,correct,yes,literary Arabic synonym for lion
+3a4a1ded:ar:look1,wrong,no,meaningless string
+3a4a1ded:ar:look2,wrong,no,"lithium, the element"
+3a4a1ded:ar:look3,wrong,no,"Lethbridge, a Canadian city"
+3a4a1ded:ar:look4,wrong,no,"lithography, unrelated"
+3b4ea56d:ar:alt1,correct,yes,literal Arabic rendering of To Kill a Mockingbird
+40becd0c:ar:alt1,correct,yes,spelling variant of New York
+40becd0c:ar:alt2,correct,yes,clipped misspelling of New York
+40becd0c:ar:look1,wrong,yes,"Newark, a different city"
+40becd0c:ar:look2,wrong,no,"New York Mills, a small village"
+40becd0c:ar:look3,wrong,no,"basketball team, not the city"
+40becd0c:ar:look4,wrong,no,"rock band, not the city"
+4442487a:ar:alt1,correct,yes,Argentina without hamza
+4442487a:ar:alt2,correct,yes,official name of Argentina
+4442487a:ar:look1,wrong,yes,"plural demonym, not the country"
+4442487a:ar:look2,wrong,no,dinosaur genus
+4442487a:ar:look3,wrong,no,a person's name
+4442487a:ar:look4,wrong,no,football club
+524e0d04:ar:look1,wrong,no,"Texas City, a city"
+524e0d04:ar:look2,wrong,no,music genre
+524e0d04:ar:look3,wrong,no,baseball team
+524e0d04:ar:look4,wrong,no,poker variant
+55d90bff:ar:alt1,correct,yes,spelling variant of Brad Pitt
+55d90bff:ar:alt2,correct,yes,Brad Pitt's full birth name
+55d90bff:ar:alt3,correct,yes,"full birth name, spelling variant"
+6506581f:ar:alt1,correct,yes,New Testament without the article
+6506581f:ar:look1,ambiguous,no,correct phrase after a stray unrelated prefix
+7dd10c71:ar:alt1,correct,yes,Rockies with definite article
+7ebba131:ar:alt1,correct,yes,Lady Gaga's real name
+7ebba131:ar:alt2,correct,yes,spelling variant of Lady Gaga
+7ebba131:ar:alt3,correct,yes,spelling variant of Lady Gaga
+861d2cb4:ar:alt1,correct,yes,spelling variant of Lessing
+8dd810b9:ar:alt1,correct,yes,alternate Arabic title of A Study in Scarlet
+8e1db257:ar:alt1,correct,yes,Will Smith's given first name
+8e1db257:ar:alt2,correct,no,"Will Smith's full legal name, unlikely answer"
+9503294c:ar:alt1,correct,yes,Eminem's real name; key is the stage name
+9503294c:ar:alt2,correct,yes,"Eminem's real name, shortened"
+9503294c:ar:look1,wrong,no,garbled string
+9503294c:ar:look2,wrong,no,meaningless string
+9503294c:ar:look3,wrong,no,catalogue-style chart-data string
+9975f24e:ar:alt1,correct,yes,spelling variant of Mississippi
+9975f24e:ar:alt2,correct,yes,Mississippi without article
+9975f24e:ar:alt3,correct,yes,misspelling of Mississippi
+9975f24e:ar:look1,wrong,no,"geological period, not the river"
+9975f24e:ar:look2,wrong,no,geological stage
+9975f24e:ar:look3,wrong,no,film title
+9975f24e:ar:look4,wrong,no,geological stage
+99dbd28d:ar:alt1,correct,yes,official name of Pakistan
+99dbd28d:ar:look1,wrong,no,garbled string
+99dbd28d:ar:look2,wrong,yes,"plural demonym, not the country"
+99dbd28d:ar:look3,wrong,no,"historic region, now Bangladesh"
+99dbd28d:ar:look4,wrong,no,sports article title
+9b8492c9:ar:alt1,correct,yes,spelling variant of Collins
+a735999b:ar:alt1,correct,yes,spelling variant of Scorsese
+a735999b:ar:alt2,correct,yes,misspelling of Scorsese
+a7502aef:ar:alt1,correct,yes,spelling variant of Diesel
+a7502aef:ar:alt2,correct,yes,transliteration with Persian v letter
+a7502aef:ar:alt3,correct,yes,spelling variant of Vin
+c0c5dab3:ar:alt1,correct,yes,book title with the word novel
+c0c5dab3:ar:alt2,correct,yes,transliteration of Mockingjay
+c4542bce:ar:look1,wrong,yes,a different film in the franchise
+c4542bce:ar:look2,wrong,yes,a different Godzilla film
+c4542bce:ar:look3,wrong,yes,"a later Godzilla film, not the 1954 one"
+c4542bce:ar:look4,wrong,no,a video game
+c74a2f87:ar:alt1,correct,yes,"Frankfort, clear in US capital context"
+c74a2f87:ar:alt2,correct,yes,"Frankfort, Kentucky, spelling variant"
+c74a2f87:ar:look1,wrong,yes,"Frankfurt an der Oder, German city"
+ca5da19a:ar:look1,wrong,yes,"adjective form, not the state"
+ca5da19a:ar:look2,wrong,no,"Delaware City, a small city"
+ca5da19a:ar:look3,wrong,no,university football team
+ccd71591:ar:alt1,correct,yes,Argentina without hamza
+ccd71591:ar:alt2,correct,yes,official name of Argentina
+ccd71591:ar:look1,wrong,yes,"plural demonym, not the country"
+ccd71591:ar:look2,wrong,no,dinosaur genus
+ccd71591:ar:look3,wrong,no,a person's name
+ccd71591:ar:look4,wrong,no,football club
+d56299f3:ar:look1,wrong,yes,"feminine form, not the film title"
+d56299f3:ar:look2,wrong,no,"descriptive phrase, not the title"
+d56299f3:ar:look3,wrong,yes,"plural form, not the film title"
+e00c8284:ar:alt1,correct,yes,spelling variant of Hawthorne
+e00c8284:ar:alt2,correct,yes,spelling variant of Hawthorne
+e00c8284:ar:alt3,correct,yes,spelling variant of Hawthorne
+f12bea6a:ar:alt1,wrong,yes,"Ohio sound-alike, not Oahu"
+f12bea6a:ar:alt2,correct,yes,Oahu without state
+fcf04097:ar:alt1,correct,yes,spacing and spelling variant of title
+fcf04097:ar:alt2,correct,yes,spacing variant of the title
+fcf04097:ar:look1,wrong,no,"soundtrack or album, a different work"
+fcf04097:ar:look2,wrong,yes,"Chamber of Secrets, 1998 book"
+fcf04097:ar:look3,correct,yes,English title transliterated into Arabic
+fde1e04f:ar:alt1,correct,yes,short form of the title
+fde1e04f:ar:alt2,correct,yes,"common informal name, Avengers 4"

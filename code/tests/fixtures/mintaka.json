@@ -1,0 +1,7 @@
+[
+  {"_note":"Synthetic Mintaka-format example", "id":"valid", "category":"movies", "complexityType":"generic", "question":"Which film?", "translations":{"fr":"Quel film ?","ar":"أي فيلم؟","de":"Welcher Film?","es":"¿Qué película?"}, "answer":{"answerType":"entity","answer":[{"name":"Q123","label":{"en":"Example","fr":"Exemple","ar":"مثال","de":"Beispiel","es":"Ejemplo"}}]}},
+  {"id":"multiple", "category":"books", "complexityType":"generic", "question":"Which books?", "translations":{"fr":"Quels livres ?","ar":"أي كتب؟","de":"Welche Bücher?","es":"¿Qué libros?"}, "answer":{"answerType":"entity","answer":[{"name":"Q123"},{"name":"Q124"}]}},
+  {"id":"numeric", "category":"geography", "complexityType":"generic", "question":"How many?", "translations":{"fr":"Combien ?","ar":"كم؟","de":"Wie viele?","es":"¿Cuántos?"}, "answer":{"answerType":"numerical","answer":[3]}},
+  {"id":"no-translation", "category":"books", "complexityType":"generic", "question":"Which book?", "translations":{"fr":"Quel livre ?","ar":"أي كتاب؟","de":"Welches Buch?"}, "answer":{"answerType":"entity","answer":[{"name":"Q124"}]}},
+  {"id":"no-label", "category":"books", "complexityType":"generic", "question":"Which book?", "translations":{"fr":"Quel livre ?","ar":"أي كتاب؟","de":"Welches Buch?","es":"¿Qué libro?"}, "answer":{"answerType":"entity","answer":[{"name":"Q124","label":{"en":"Example","fr":"Exemple","ar":"مثال","de":"Beispiel"}}]}}
+]

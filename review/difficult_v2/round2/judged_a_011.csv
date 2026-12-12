@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+06e90b1b:ar:look4,wrong,no,Names a geological stage.
+06e90b1b:de:look1,wrong,no,Names a hockey team.
+06e90b1b:de:look2,wrong,yes,Names the delta at the river's mouth.
+06e90b1b:de:look3,wrong,yes,Names the valley surrounding the river.
+06e90b1b:de:look4,wrong,no,Names a county.
+06e90b1b:en:look1,wrong,no,This phrase names something other than the river.
+06e90b1b:en:look2,wrong,no,The adjectival form does not name the river.
+06e90b1b:en:look3,wrong,no,Names a nursing publication.
+06e90b1b:en:look4,wrong,no,Names a hockey team.
+06e90b1b:es:look1,wrong,no,Names a county.
+06e90b1b:es:look2,wrong,no,Names the University of Mississippi.
+06e90b1b:es:look3,wrong,no,Names Mississippi State University.
+06e90b1b:es:look4,wrong,no,Names Mississippi Valley State University.
+06e90b1b:fr:look1,wrong,no,Names a county.
+06e90b1b:fr:look2,correct,yes,Explicitly names the Mississippi River.
+06e90b1b:fr:look3,wrong,yes,Names the delta at the river's mouth.
+06e90b1b:fr:look4,wrong,yes,Names the river's drainage basin.
+896a3a13:de:look1,wrong,yes,Names a painted self-portrait.
+896a3a13:de:look2,wrong,no,Names a portrait of Joseph Hasslwander.
+896a3a13:de:look3,wrong,no,Names a portrait of Heinrich Hansjakob.
+896a3a13:de:look4,wrong,no,Names a portrait of Gustav Friedrich Waagen.
+896a3a13:en:look1,wrong,yes,Names a critical article about Joyce's novel.
+896a3a13:fr:look1,ambiguous,yes,Could mean the mythological figure or the French title Dedalus.
+896a3a13:fr:look2,wrong,no,Names a publisher.
+896a3a13:fr:look3,wrong,no,Names a publishing press.
+896a3a13:fr:look4,wrong,no,Names a Harry Potter character.
+24d536ed:de:look1,wrong,no,Names the first season of a television series.
+24d536ed:de:look2,wrong,no,Names the fourth season of a television series.
+24d536ed:de:look3,wrong,no,Names the second season of a television series.
+24d536ed:de:look4,wrong,no,Names the third season of a television series.
+24d536ed:fr:look1,wrong,yes,Names the television series Thirtysomething.
+e433a29c:de:look1,wrong,no,Names a foundation concerned with tuition fees.
+e433a29c:de:look2,wrong,yes,Restricts tuition fees to Germany.
+e433a29c:de:look3,wrong,no,Asks whether only outsiders pay tuition fees.
+e433a29c:de:look4,wrong,no,Reports a tuition fee decision for Hesse.
+e433a29c:en:look1,wrong,no,Names a place that provides instruction.
+e433a29c:en:look2,wrong,yes,Refers to an increase in tuition fees.
+e433a29c:en:look3,wrong,no,Names a tutoring provider.
+e433a29c:en:look4,wrong,yes,Restricts tuition fees to Spain.
+e433a29c:fr:look1,wrong,no,"Specifies tuition fees in Quebec, outside Europe."
+e433a29c:fr:look2,wrong,yes,Restricts tuition fees to Spain.
+399a0e89:de:look1,correct,yes,Minor misspelling of Kenobi in this context.
+399a0e89:de:look2,wrong,yes,"Names a Cenobite, a figure from Hellraiser."
+399a0e89:de:look3,wrong,yes,Refers to Obi-Wan Kenobi's brother.
+399a0e89:de:look4,wrong,yes,Names a game designer who adopted Kenobi's surname.
+399a0e89:en:look1,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+399a0e89:en:look2,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+399a0e89:en:look3,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+399a0e89:en:look4,wrong,no,Names an episode of the Obi-Wan Kenobi television series.
+399a0e89:es:look1,wrong,yes,Names a game designer who adopted Kenobi's surname.
+399a0e89:es:look2,wrong,no,"Names Benin, a country."
+399a0e89:es:look3,wrong,no,Refers to Bengali language or identity.
+399a0e89:es:look4,wrong,no,Names the soundtrack of the Obi-Wan Kenobi series.
+399a0e89:fr:look1,correct,yes,Minor misspelling of Kenobi in this context.
+399a0e89:fr:look2,wrong,yes,Names a game designer who adopted Kenobi's surname.
+399a0e89:fr:look3,wrong,no,Names the practice of communal monastic life.
+399a0e89:fr:look4,wrong,no,Names a Star Wars book about Kenobi's lightsaber.
+b44df782:de:look1,wrong,no,Names a Middle-earth tabletop strategy game.
+b44df782:en:look1,correct,yes,The extended cut is a release of the same film.
+b44df782:en:look2,wrong,yes,Names a thesis about the film.

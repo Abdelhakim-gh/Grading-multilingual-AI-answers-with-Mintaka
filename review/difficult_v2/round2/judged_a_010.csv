@@ -1,0 +1,61 @@
+cand_id,verdict,plausible,reason
+c2afeaa4:en:look2,wrong,no,Names a music release
+c2afeaa4:en:look3,wrong,no,Labor reference rather than a state name
+c2afeaa4:en:look4,wrong,no,Refers to a scientist
+c2afeaa4:es:look1,correct,yes,Spanish rendering of California's nickname
+c2afeaa4:es:look2,wrong,no,Spanish word for calcium
+c2afeaa4:es:look3,wrong,no,Names the United States Capitol building
+c2afeaa4:es:look4,wrong,yes,Names California's state government
+c2afeaa4:fr:look1,correct,yes,French name with the definite article
+c2afeaa4:fr:look2,wrong,yes,Names the southern part of California
+c2afeaa4:fr:look3,wrong,no,Names a chemical element
+c2afeaa4:fr:look4,wrong,yes,Names the northern part of California
+86ca992c:de:look1,wrong,no,Title of a film based on Heinlein's novel
+86ca992c:en:look1,correct,yes,Minor spelling variant of Heinlein's pen name Simon York
+86ca992c:en:look2,wrong,no,Names an award bearing Heinlein's name
+86ca992c:en:look3,wrong,yes,Names a Welsh estate owner
+86ca992c:en:look4,wrong,no,Names a memorial award
+86ca992c:es:look1,correct,yes,Minor spelling variant of Heinlein's pen name Simon York
+86ca992c:es:look2,wrong,no,Names an award bearing Heinlein's name
+86ca992c:es:look3,wrong,yes,Names a Welsh estate owner
+86ca992c:es:look4,wrong,no,Names another person with an English territorial qualifier
+86ca992c:fr:look1,correct,yes,Minor spelling variant of Heinlein's pen name Simon York
+86ca992c:fr:look2,wrong,no,Names a memorial award
+86ca992c:fr:look3,wrong,no,Title of a work associated with Heinlein
+86ca992c:fr:look4,wrong,no,Names a work by Heinlein
+362de701:ar:look1,correct,yes,Final letter misspelling of Canada in this choice
+362de701:ar:look2,wrong,yes,Names Kendari in Indonesia
+362de701:ar:look3,wrong,no,Names an airline
+362de701:ar:look4,wrong,yes,Names the historical colony of Lower Canada
+362de701:de:look1,correct,yes,Doubled consonant in the German name for Canada
+362de701:de:look2,wrong,no,Unrelated word with no country reference
+362de701:de:look3,wrong,no,Means approximately
+362de701:de:look4,wrong,no,Names the Catalan language
+362de701:en:look1,wrong,no,Names a language or demonym
+362de701:en:look2,wrong,yes,Names the Australian capital
+362de701:en:look3,wrong,no,Means approximately
+362de701:en:look4,wrong,yes,Names a different country
+362de701:es:look1,wrong,no,Means canal or channel
+362de701:es:look2,wrong,no,Names a language or demonym
+362de701:es:look3,wrong,no,Names the Kannada language or its speakers
+362de701:es:look4,wrong,no,Means house
+362de701:fr:look1,wrong,no,Means canal or channel
+362de701:fr:look2,wrong,no,Names the Canadian postal service
+362de701:fr:look3,wrong,no,Names a language or demonym
+362de701:fr:look4,wrong,yes,Names the Australian capital
+2edd3bca:ar:look1,ambiguous,yes,Could be a rendering of Dan Brown or novelist Don Brown
+2edd3bca:de:look1,wrong,yes,Danny Brown is a different named person
+2edd3bca:de:look2,correct,yes,Expanded first name and a minor surname misspelling
+2edd3bca:de:look3,wrong,yes,Names a different Daniel Brown
+2edd3bca:en:look1,wrong,yes,Danny Brown is a different named person
+2edd3bca:en:look2,correct,yes,Daniel Gerhard Brown with his middle name initialed
+2edd3bca:es:look1,wrong,yes,Danny Brown is a different named person
+2edd3bca:es:look2,wrong,yes,Names a different Daniel Brown
+2edd3bca:fr:look1,correct,yes,Minor surname misspelling of Dan Brown
+2edd3bca:fr:look2,wrong,yes,Danny Brown is a different named person
+2edd3bca:fr:look3,wrong,yes,Names a different Daniel Brown
+8c8c2847:en:look1,wrong,no,Names a monologue performed by Rami Malek
+8c8c2847:en:look2,wrong,no,Names a television episode with a host and musical guest
+06e90b1b:ar:look1,wrong,no,Names a geological time interval
+06e90b1b:ar:look2,wrong,no,Names the Tournaisian geological age
+06e90b1b:ar:look3,wrong,no,Names the film Mississippi Burning

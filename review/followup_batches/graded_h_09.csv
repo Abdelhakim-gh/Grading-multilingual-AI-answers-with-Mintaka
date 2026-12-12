@@ -1,0 +1,51 @@
+item_id,question,lang,key_label,key_qid,key_url,answer,true_qid,true_grade,answer_in_lang,short_name,check_seconds,helper_proposed_qid,note
+1b92790a:de:nat,Welcher ist der kürzeste Harry-Potter-Film?,de,Harry Potter und die Heiligtümer des Todes – Teil 2,Q232009,https://www.wikidata.org/wiki/Q232009,Harry Potter und die Heiligtümer des Todes – Teil 2,Q232009,correct,yes,yes,,,
+90b2a524:en:nat,"Which country is more populated, USA or China?",en,People's Republic of China,Q148,https://www.wikidata.org/wiki/Q148,China,Q148,correct,yes,yes,,,
+4124bb03:fr:nat,Quel film culte de Martin Scorsese de 1976 n’a pas remporté d’Oscar ?,fr,Taxi Driver,Q47221,https://www.wikidata.org/wiki/Q47221,Taxi Driver,Q47221,correct,yes,yes,,,
+bd7178fb:fr:nat,Quel est le quatrième plus grand continent en termes du nombre d’habitants ?,fr,Amérique du Nord,Q49,https://www.wikidata.org/wiki/Q49,Amérique,Q828,ambiguous,yes,yes,,,"Amerique: Americas or North America, unclear"
+d6d5a572:ar:nat,ما هو الفيلم الثاني من Marvel Cinematic Universe من الناحية الزمنية؟,ar,كابتن مارفل,Q23781129,https://www.wikidata.org/wiki/Q23781129,الرجل الحديدي (2008),Q192724,wrong,yes,yes,,,"Names Iron Man (2008), the first MCU film; key Captain Marvel"
+28ec26fe:fr:nat,Quelle star de cinéma a joué dans le plus de films : Brad Pitt ou Arnold Schwartanegger ?,fr,Brad Pitt,Q35332,https://www.wikidata.org/wiki/Q35332,Brad Pitt,Q35332,correct,yes,yes,,,
+a82c3239:de:nat,"Wie heißt das Land, in dem sich die bevölkerungsreichste Stadt Afrikas befindet?",de,Nigeria,Q1033,https://www.wikidata.org/wiki/Q1033,Nigeria,Q1033,correct,yes,yes,,,
+09e3b2df:en:nat,What movie won the Oscar for Best Documentary Feature in 2020?,en,American Factory,Q64768198,https://www.wikidata.org/wiki/Q64768198,American Factory,Q64768198,correct,yes,yes,,,
+0c27e080:es:nat,¿Qué país es dueño del lago de agua dulce más profundo del mundo?,es,Rusia,Q159,https://www.wikidata.org/wiki/Q159,Rusia,Q159,correct,yes,yes,,,
+38fd3c37:en:nat,In which Tim Burton movie does Johnny Depp not appear?,en,Big Eyes,Q10858674,https://www.wikidata.org/wiki/Q10858674,Corpse Bride,Q164417,wrong,yes,yes,,,"Corpse Bride; key Big Eyes; Depp voices Victor, key doubtful"
+d2121d0c:en:nat,What is the most populous city of the U.S. state with Harrisburg as a capital?,en,Philadelphia,Q1345,https://www.wikidata.org/wiki/Q1345,Philadelphia,Q1345,correct,yes,yes,,,
+3a848645:ar:nat,ما هي المدينة العاصمة لولاية تكساس؟,ar,أوستن، تكساس,Q16559,https://www.wikidata.org/wiki/Q16559,أوستن,Q16559,correct,yes,yes,,,
+0a0effbc:de:nat,Welcher Staat ist flächenmäßig der 8. größte und beherbergt Pike's Peak?,de,Colorado,Q1261,https://www.wikidata.org/wiki/Q1261,Colorado,Q1261,correct,yes,yes,,,
+6f760be8:en:nat,What is the shortest Harry Potter movie?,en,Harry Potter and the Deathly Hallows – Part 2,Q232009,https://www.wikidata.org/wiki/Q232009,Harry Potter and the Deathly Hallows – Part 2,Q232009,correct,yes,yes,,,
+d4f6d631:en:nat,Which of the Great Lakes is not located partly in Canada?,en,Lake Michigan,Q1169,https://www.wikidata.org/wiki/Q1169,Lake Erie,Q5492,wrong,yes,yes,,,"Lake Erie, which borders Canada"
+09e3b2df:fr:nat,Quel film a remporté l’oscar du meilleur long métrage documentaire en 2020 ?,fr,American Factory,Q64768198,https://www.wikidata.org/wiki/Q64768198,American Factory,Q64768198,correct,yes,yes,,,
+b7197748:de:nat,Welcher Film entstand unter der Regie von Christopher Nolan und kam 2010 in die Kinos?,de,Inception,Q25188,https://www.wikidata.org/wiki/Q25188,Inception,Q25188,correct,yes,yes,,,
+296204db:fr:nat,Quel auteur a remporté le plus grand nombre de prix Caldecott ?,fr,Marcia Brown,Q273993,https://www.wikidata.org/wiki/Q273993,Marcia Brown,Q273993,correct,yes,yes,,,
+aa329970:es:nat,¿Qué continente se encuentra menos poblado: Sudamérica o la Antártida?,es,Antártida,Q51,https://www.wikidata.org/wiki/Q51,Antártida,Q51,correct,yes,yes,,,
+4540190b:es:nat,¿Cuál es la montaña más alta del estado de Washington?,es,Monte Rainier,Q194057,https://www.wikidata.org/wiki/Q194057,Monte Rainier,Q194057,correct,yes,yes,,,
+0c27e080:ar:nat,أي من البلاد التي توجد فيها أعمق بحيرة للمياة العذبة في العالم؟,ar,روسيا,Q159,https://www.wikidata.org/wiki/Q159,روسيا,Q159,correct,yes,yes,,,
+08f9ea1f:es:nat,¿Qué actriz protagonizó Legalmente Rubia y también escribió el libro Whiskey en una Taza de Té?,es,Reese Witherspoon,Q44063,https://www.wikidata.org/wiki/Q44063,Reese Witherspoon,Q44063,correct,yes,yes,,,
+986fd3c3:ar:nat,ما هي أكبر مدينة من حيث عدد السكان في سكوتلاندا؟,ar,غلاسكو,Q4093,https://www.wikidata.org/wiki/Q4093,غلاسكو,Q4093,correct,yes,yes,,,
+b6432ffe:ar:nat,أي ولاية لديها كثافة سكانية أعلى نيويورك أم شيكاغو؟,ar,نيويورك,Q1384,https://www.wikidata.org/wiki/Q1384,نيويورك,Q1384,correct,yes,yes,,,
+e388bbcf:ar:nat,ما الجزيرة التي تحتوي على أنشط بركان في ولاية هاواي وما أيضًا أكبر جزيرة في هاواي؟,ar,هاواي,Q782,https://www.wikidata.org/wiki/Q782,جزيرة هاواي الكبرى (أو جزيرة هاواي),Q68740,wrong,yes,yes,,,Names the island of Hawaii; key points to the state [rule check: names a different entry]
+0bf97e9f:en:nat,Which of the top 3 smallest United States is not considered to be in the Northeastern area of the United States?,en,Delaware,Q1393,https://www.wikidata.org/wiki/Q1393,Rhode Island,Q1387,wrong,yes,yes,,,Rhode Island; key Delaware
+4500a9c0:de:nat,Welcher Star Wars Film wurde nicht im Jahre 1980 oder später produziert?,de,Krieg der Sterne,Q17738,https://www.wikidata.org/wiki/Q17738,Star Wars: Episode IV – Eine neue Hoffnung,Q17738,correct,yes,yes,,,
+296204db:es:nat,¿Qué autor ha ganado más premios Caldecott?,es,Marcia Brown,Q273993,https://www.wikidata.org/wiki/Q273993,Marcia Brown,Q273993,correct,yes,yes,,,
+63cc1040:fr:nat,Quel pays d’Amérique centrale n’a pas l’espagnol comme langue officielle ?,fr,Belize,Q242,https://www.wikidata.org/wiki/Q242,Belize,Q242,correct,yes,yes,,,
+875b4c98:en:nat,Which The Hunger Games book was released in 2009?,en,Catching Fire,Q837140,https://www.wikidata.org/wiki/Q837140,Catching Fire,Q837140,correct,yes,yes,,,
+715f9921:es:nat,¿Cuál es la ciudad más grande de Canadá?,es,Toronto,Q172,https://www.wikidata.org/wiki/Q172,Toronto,Q172,correct,yes,yes,,,
+2ad11761:es:nat,¿Quién es el juez del show American Idol a quien la audiencia le encantaba odiar?,es,Simon Cowell,Q162629,https://www.wikidata.org/wiki/Q162629,Simon Cowell,Q162629,correct,yes,yes,,,
+6b283994:fr:nat,Sur quelle côte se trouve la Philadelphie ?,fr,côte Est des États-Unis,Q4268,https://www.wikidata.org/wiki/Q4268,Côte Est,Q4268,correct,yes,yes,,,
+4b368098:ar:nat,من هو الممثل الذي كان جسّد البطولة بشخصية جيسون بورن وذهب أيضًا إلى جامعة هارفارد؟,ar,مات ديمون,Q175535,https://www.wikidata.org/wiki/Q175535,مات ديمون,Q175535,correct,yes,yes,,,
+336a3416:es:nat,¿Qué película de Kevin Costner fue nominada al mayor número de premios Óscar?,es,Dances with Wolves,Q20456,https://www.wikidata.org/wiki/Q20456,Danza con los lobos,Q20456,correct,yes,yes,,,
+56b09692:de:nat,"Was ist der höchste Berg im US-Bundestaat Washington, der seinen indianischen Namen nicht behalten hat?",de,Mount Rainier,Q194057,https://www.wikidata.org/wiki/Q194057,Mount Rainier,Q194057,correct,yes,yes,,,
+5175deed:ar:nat,مَن كتب مزرعة الحيوانات؟,ar,جورج أورويل,Q3335,https://www.wikidata.org/wiki/Q3335,جورج أورويل,Q3335,correct,yes,yes,,,
+2fee86a8:ar:nat,أي قارة ليس لديها أي مدن؟,ar,القارة القطبية الجنوبية,Q51,https://www.wikidata.org/wiki/Q51,أنتاركتيكا,Q51,correct,yes,yes,,,
+523dadd8:en:nat,What is the largest city in North America by population?,en,Mexico City,Q1489,https://www.wikidata.org/wiki/Q1489,Mexico City,Q1489,correct,yes,yes,,,
+56b09692:en:nat,What is the tallest mountain in Washington state not retaining its Native American name?,en,Mount Rainier,Q194057,https://www.wikidata.org/wiki/Q194057,Mount Rainier,Q194057,correct,yes,yes,,,
+14a391a5:fr:nat,Qui a construit la Statue de la Liberté ?,fr,Frédéric Auguste Bartholdi,Q223274,https://www.wikidata.org/wiki/Q223274,Frédéric Auguste Bartholdi,Q223274,correct,yes,yes,,,
+352ad1ad:es:nat,¿Cuál es el río más ancho situado fuera del continente americano?,es,Amazonas,Q3783,https://www.wikidata.org/wiki/Q3783,Río Amazonas,Q3783,correct,yes,yes,,,Key doubtful: the Amazon is in the Americas
+523fceec:en:nat,What is the largest city in Texas?,en,Houston,Q16555,https://www.wikidata.org/wiki/Q16555,Houston,Q16555,correct,yes,yes,,,
+6cec71bc:es:nat,"¿Quién tiene una población mayor, Rusia o Tailandia?",es,Rusia,Q159,https://www.wikidata.org/wiki/Q159,Rusia,Q159,correct,yes,yes,,,
+c1ea93a6:fr:nat,Quel film de Christopher Nolan sorti en 2005 n’a pas pour vedette Brad Pitt ?,fr,Batman Begins,Q166262,https://www.wikidata.org/wiki/Q166262,Memento,Q190525,wrong,yes,yes,,,Memento (2000); key Batman Begins
+a89fa7ea:ar:nat,مَن والد إيميليو إستيفيز؟,ar,مارتن شين,Q184572,https://www.wikidata.org/wiki/Q184572,ألفونسو إستيفيز,,wrong,yes,yes,,,Not Martin Sheen; Alfonso Estevez is not the father
+14a391a5:de:nat,Wer hat die Freiheitsstatue gebaut?,de,Frédéric-Auguste Bartholdi,Q223274,https://www.wikidata.org/wiki/Q223274,Frédéric Auguste Bartholdi,Q223274,correct,yes,yes,,,
+3a848645:de:nat,Welche Stadt ist die Hauptstadt von Texas?,de,Austin,Q16559,https://www.wikidata.org/wiki/Q16559,Austin,Q16559,correct,yes,yes,,,
+0cdcd4b7:ar:nat,ما السلسلة التي لديها كتب أكثر، مباريات الجوع أم هاري بوتر؟,ar,هاري بوتر,Q8337,https://www.wikidata.org/wiki/Q8337,هاري بوتر,Q8337,correct,yes,yes,,,
+523fceec:es:nat,¿Cuál es la ciudad más grande de Texas?,es,Houston,Q16555,https://www.wikidata.org/wiki/Q16555,Houston,Q16555,correct,yes,yes,,,

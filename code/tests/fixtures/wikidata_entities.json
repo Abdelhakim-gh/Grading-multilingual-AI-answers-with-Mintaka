@@ -1,0 +1,21 @@
+{
+  "_note": "Synthetic Wikidata entity response, including a redirect and missing languages",
+  "entities": {
+    "Q217": {
+      "id": "Q217",
+      "redirects": {"from": "Q123", "to": "Q217"},
+      "labels": {"en": {"language": "en", "value": "Moldova"}, "de": {"language": "de", "value": "Moldau"}},
+      "aliases": {"de": [{"language": "de", "value": "Republik Moldau"}]},
+      "descriptions": {"en": {"language": "en", "value": "example country"}},
+      "sitelinks": {"enwiki": {}, "dewiki": {}, "commonswiki": {}, "enwikivoyage": {}},
+      "claims": {
+        "P31": [
+          {"mainsnak": {"snaktype": "value", "datavalue": {"value": {"id": "Q6256"}}}},
+          {"mainsnak": {"snaktype": "novalue"}}
+        ]
+      }
+    },
+    "Q999": {"id": "Q999", "missing": "", "labels": [], "aliases": [], "claims": []}
+  },
+  "success": 1
+}
