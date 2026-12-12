@@ -26,7 +26,7 @@ Decision: **full design**, as the gate rule says. All three models write and mar
 - **Error limit for H1:** Marker 4 may add at most 1 wrong approval per 100 answers compared with Marker 3, judged on the upper end of the bootstrap range. The limit was set before the trial.
 - **True grade (author decision):**
   - Grader A sets the true grade of the 300 review answers. It is blind to all marker verdicts and follows the written grading rules used in the trial.
-  - Grader B grades 50 of the same answers blind, as a second grader. Agreement is reported.
+  - Grader B grades 50 of the same answers without seeing the first grades. Agreement is reported.
   - Hedge rule: an answer offering two different entries is wrong.
   - Gloss rule: a name with the same name in brackets in another language is graded on the entry a reader would take it to name. The trial case `فتاة مع المشاكسين (Mean Girls)` was graded correct under this rule.
 

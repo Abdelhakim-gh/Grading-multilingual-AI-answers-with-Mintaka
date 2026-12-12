@@ -57,7 +57,7 @@ names:
 
 review:
   sample_size: 300
-  checker: graders            # true grades by Grader A, blind; Grader B grades 50
+  checker: graders            # true grades by Grader A; Grader B grades 50 without seeing them
   min_all_agree_share: 0.25
   bootstrap_draws: 10000
 
